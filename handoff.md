@@ -13,16 +13,20 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
    - All intercity rail legs are now **morning (AM)** except **Quanzhou → Guangzhou on Sat Jan 2**, which is **afternoon (PM)**.
 2. **Xiamen Tue Dec 29 finalized:**
    - **Dropped Gulangyu Island** and **dropped Xiamen University** (no Dec 15 ferry booking or Yujian mini-program needed).
-   - Moved the south-coast walking cluster (**Nanputuo Temple → Shapowei → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village**, with **Huaxin Road** as an optional maybe) onto **Tue Dec 29**.
+   - Moved the south-coast walking cluster (**Bashi Market `八市` breakfast → Nanputuo Temple → Shapowei → DiDi to Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village**, with **Huaxin Road** as an optional maybe) onto **Tue Dec 29**.
 3. **Xiamen hotel booked:**
    - **Xiamen Yilu Shuyuan Hotel** (`厦门一鹿书院酒店` / `厦门驿鹭舒苑酒店`, Zhongshan Rd / Siming — `福建省厦门市思明区恭公路13-2-2号`; verify exact address against the confirmation PDF in Drive).
 4. **Recalculated 15-day booking windows (all China time):**
    - First booking drop is now **Wed Dec 16** (12306 rail, Xiamen → Fuzhou).
    - **Shenzhen → Hong Kong (Jan 6 AM, opens Wed Dec 23)** is now the onward-travel proof for the 240-hour visa-free transit.
-5. **Added local transport plan & zero-backtracking route optimizations (Dec 5):**
+5. **Added local transport plan, zero-backtracking route optimizations & stop time estimates (Dec 5):**
    - Group preference: **walking (≤ 30 min between stops), DiDi (2 standard cars 4+4 for 8), or Metro/MTR**.
-   - Reordered **Fuzhou Wed Dec 30** (`West Lake → Sanfang Qixiang → Yushan/White Pagoda`), **Guangzhou Mon Jan 4** (`Shamian → Yongqing Fang → Lychee Bay → Liurong`), and **Xiamen Tue Dec 29** (Option B: `Nanputuo early → Shapowei lunch → 6–8 min DiDi to Baicheng Beach → Trail → Zengcuoan`; Grant wants to discuss Xiamen Dec 29 further later).
-6. **Built interactive local web app (`trip-app/`):**
+   - Reordered **Fuzhou Wed Dec 30** (`West Lake → Sanfang Qixiang → Yushan/White Pagoda`), **Guangzhou Mon Jan 4** (`Shamian → Yongqing Fang → Lychee Bay → Liurong`), and **Xiamen Tue Dec 29** (Option B: `Bashi Market breakfast → Nanputuo → Shapowei lunch → 6–8 min DiDi to Baicheng Beach → Trail → Zengcuoan`; Grant wants to discuss Xiamen Dec 29 further later).
+   - Added rough **time-at-each-stop estimates** across all 6 cities (open to review after Grant runs them by the family).
+6. **Redesigned & synced private Google Sheet (`December China Trip - Itinerary & Bookings`):**
+   - Added a new **`Overview`** dashboard tab (tab #1) with live KPI formulas (Days to Takeoff, Total Nights, Hotels Booked, Bookings Done, Travellers, Rooms), a 6-City Route table, and an Upcoming Deadlines box (flagging **Mon Dec 8 Hong Kong Peak Tram**).
+   - Synced **`Itinerary`**, **`Bookings`** (preserving MF868 Agoda PNR, CX777, and Peak Tram Dec 8), **`Hotels`** (Xiamen booked, Shenzhen added, live Nights & USD totals), and **`Travellers`** (Room 1–4 pairs) with deep-teal headers, frozen rows, status dropdowns, and green/amber/blue conditional formatting pills.
+7. **Built interactive local web app (`trip-app/`):**
    - Created a zero-dependency Trip Hub ([trip-app/index.html](trip-app/index.html)) with custom generated travel poster art ([trip-app/assets/hero-china-trip.jpg](trip-app/assets/hero-china-trip.jpg)), interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards** (bilingual Chinese/English pocket taxi & landmark cards for the crew when split up from Mama & Papa), and a 4-room hotel budget estimator.
 
 ---
@@ -52,7 +56,8 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 ## 4. Open Items for Next Session / Muse
 
-- [ ] **Revisit Xiamen Tue Dec 29 pacing/order** (currently Option B: Nanputuo early → Shapowei lunch → DiDi to Baicheng → Trail → Zengcuoan, with Huaxin Rd as an optional maybe).
+- [ ] **Mon Dec 8 (in 3 days!):** Book **Hong Kong Peak Tram** timed return tickets for Thu Jan 7 (`https://webstore.thepeak.com.hk` — official webstore only).
+- [ ] **Revisit Xiamen Tue Dec 29 pacing/order & stop duration estimates** after Grant runs them by the family (currently Option B: Bashi Market breakfast → Nanputuo → Shapowei lunch → DiDi to Baicheng → Trail → Zengcuoan, with Huaxin Rd as an optional maybe).
 - [ ] **Book remaining 5 hotels** (update night counts in Drive sheet: Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n) and add confirmed Chinese hotel addresses to the **Kiddo Cards** in `trip-app/index.html`.
 - [ ] **Pick exact train numbers** for the shifted dates — especially a **Sat Jan 2 PM** train for Quanzhou → Guangzhou (previous `D3319` was AM) and the Jan 5–6 Shenzhen legs.
 - [ ] **Plan Shenzhen (Tue Jan 5):** pick hotel area (Futian Station gives a ~14-min HSR hop to HK West Kowloon on Jan 6 AM) and day sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft).
