@@ -29,6 +29,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 7. **Launched live web app on GitHub Pages (`docs/`):**
    - Live URL: `https://grantbuildswithai.com/dec-china-trip/`
    - Source: [docs/index.html](docs/index.html) and [docs/assets/hero-china-trip.jpg](docs/assets/hero-china-trip.jpg) — interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards**, and a 4-room hotel budget estimator.
+   - **Privacy & access:** Audited for zero private data (no PNRs, last names, passport numbers, or emails); protected by a **salted SHA-256 4-digit family PIN lock screen** (`noindex, nofollow` enabled; Grant/Sherly hold the PIN — never commit plaintext PIN to this public repo).
 
 ---
 
