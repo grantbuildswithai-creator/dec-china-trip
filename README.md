@@ -49,7 +49,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 **Xiamen — 2 nights (Dec 28–29), booked: Xiamen Yilu Shuyuan Hotel (Siming / Zhongshan Rd)**
 - **Mon Dec 28** — Arrive 20:05 (MF868). Evening only: Zhongshan Road, walk and eat.
-- **Tue Dec 29** — South-coast cluster, all on foot: Nanputuo Temple (early) → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island and Xiamen University dropped.)*
+- **Tue Dec 29** — South-coast cluster: *(optional quick early stop: Huaxin Road old villas)* → Nanputuo Temple (early) → **Shapowei** (historic harbor, street food & indie shops for lunch) → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island and Xiamen University dropped.)*
 
 **Fuzhou — 2 nights (Dec 30–31), stay in Gulou, near Sanfang Qixiang**
 - **Wed Dec 30** — **AM** high-speed train Xiamen → Fuzhou *(re-confirm train # for Dec 30)*. Afternoon: Sanfang Qixiang + Yushan / White Pagoda (central cluster). West Lake Park late afternoon.

@@ -13,7 +13,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
    - All intercity rail legs are now **morning (AM)** except **Quanzhou → Guangzhou on Sat Jan 2**, which is **afternoon (PM)**.
 2. **Xiamen Tue Dec 29 finalized:**
    - **Dropped Gulangyu Island** and **dropped Xiamen University** (no Dec 15 ferry booking or Yujian mini-program needed).
-   - Moved the south-coast walking cluster (**Nanputuo Temple → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village**) onto **Tue Dec 29**.
+   - Moved the south-coast walking cluster (**Nanputuo Temple → Shapowei → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village**, with **Huaxin Road** as an optional maybe) onto **Tue Dec 29**.
 3. **Xiamen hotel booked:**
    - **Xiamen Yilu Shuyuan Hotel** (`厦门一鹿书院酒店` / `厦门驿鹭舒苑酒店`, Zhongshan Rd / Siming — `福建省厦门市思明区恭公路13-2-2号`; verify exact address against the confirmation PDF in Drive).
 4. **Recalculated 15-day booking windows (all China time):**
