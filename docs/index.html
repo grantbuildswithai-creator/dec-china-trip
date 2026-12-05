@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>December China Trip · Dec 28, 2026 – Jan 9, 2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -520,9 +521,90 @@
       font-weight: 600;
     }
 
+    /* Passcode Lock Screen */
+    #pin-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: linear-gradient(135deg, #0d2f35 0%, #175c63 55%, #8f2d20 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    #pin-gate.unlocked { display: none; }
+    .pin-card {
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--ink);
+      width: 100%;
+      max-width: 380px;
+      border-radius: 22px;
+      padding: 32px 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .pin-card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 26px;
+      margin: 8px 0 6px;
+      color: var(--teal);
+    }
+    .pin-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .pin-input {
+      width: 100%;
+      font-size: 26px;
+      letter-spacing: 0.35em;
+      text-align: center;
+      padding: 12px 16px;
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 700;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .pin-input:focus { border-color: var(--teal); }
+    .pin-btn {
+      width: 100%;
+      margin-top: 14px;
+      background: var(--teal);
+      color: #fff;
+      border: none;
+      padding: 13px 18px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pin-btn:hover { opacity: 0.93; }
+    .pin-remember {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .pin-error {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 20px;
+      margin-top: 10px;
+    }
+    body.locked { overflow: hidden; }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-7px); }
+      40%, 80% { transform: translateX(7px); }
+    }
+    .shake { animation: shake 0.32s ease; }
+
     /* Print Styles for Mama & Papa Cards */
     @media print {
-      .hero, .nav-bar, .mp-intro, #tab-itinerary, #tab-bookings, #tab-budget { display: none !important; }
+      #pin-gate, .hero, .nav-bar, .mp-intro, #tab-itinerary, #tab-bookings, #tab-budget { display: none !important; }
       #tab-cards { display: block !important; }
       body { background: #fff; }
       .container { padding: 0; max-width: 100%; }
@@ -531,7 +613,22 @@
     }
   </style>
 </head>
-<body>
+<body class="locked">
+  <div id="pin-gate" role="dialog" aria-modal="true" aria-labelledby="pin-title">
+    <form class="pin-card" id="pin-form" onsubmit="verifyPin(event)">
+      <div style="font-size:34px;">🚄🏮</div>
+      <h2 id="pin-title">December China Trip</h2>
+      <p>Enter the family 4-digit PIN to open the itinerary &amp; Kiddo Cards.</p>
+      <input id="pin-input" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" placeholder="••••" autocomplete="off" autofocus />
+      <button type="submit" class="pin-btn">Unlock Trip Hub</button>
+      <label class="pin-remember">
+        <input type="checkbox" id="pin-remember" checked />
+        <span>Remember on this device</span>
+      </label>
+      <div class="pin-error" id="pin-error"></div>
+    </form>
+  </div>
+
   <header class="hero">
     <img src="assets/hero-china-trip.jpg" alt="December China Trip Illustration" class="hero-img" onerror="this.style.display='none'" />
     <div class="hero-overlay"></div>
@@ -1090,6 +1187,53 @@
     document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.addEventListener('click', () => switchTab(btn.dataset.tab));
     });
+
+    const PIN_SALT = 'china-trip-2026:';
+    const PIN_HASH = 'c5e342d712b7f1141302dfaad018f519631927bbd7bd6946bef0e29d0a53c925';
+    const PIN_STORAGE_KEY = 'china_trip_unlocked_v1';
+
+    function unlockApp() {
+      document.getElementById('pin-gate').classList.add('unlocked');
+      document.body.classList.remove('locked');
+    }
+
+    async function sha256Hex(str) {
+      const buf = new TextEncoder().encode(str);
+      const hash = await crypto.subtle.digest('SHA-256', buf);
+      return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    async function verifyPin(e) {
+      e.preventDefault();
+      const input = document.getElementById('pin-input');
+      const err = document.getElementById('pin-error');
+      const card = document.getElementById('pin-form');
+      const val = (input.value || '').trim();
+      if (!val) return;
+      try {
+        const digest = await sha256Hex(PIN_SALT + val);
+        if (digest === PIN_HASH) {
+          if (document.getElementById('pin-remember').checked) {
+            localStorage.setItem(PIN_STORAGE_KEY, PIN_HASH);
+          }
+          err.textContent = '';
+          unlockApp();
+        } else {
+          err.textContent = 'Wrong PIN — please try again.';
+          input.value = '';
+          card.classList.remove('shake');
+          void card.offsetWidth;
+          card.classList.add('shake');
+          input.focus();
+        }
+      } catch (ex) {
+        err.textContent = 'Please open via https:// or localhost to unlock.';
+      }
+    }
+
+    if (localStorage.getItem(PIN_STORAGE_KEY) === PIN_HASH) {
+      unlockApp();
+    }
 
     renderHeroCountdown();
     renderRouteNodes();
