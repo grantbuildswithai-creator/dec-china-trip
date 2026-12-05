@@ -1,6 +1,6 @@
 # AGENTS.md — working brief for Muse (and any AI agent) on this trip
 
-Read this first, then `README.md`. The README is the human-facing plan and the source of truth for the itinerary; this file is how to work on it.
+Read this first, then `README.md` (and `handoff.md` for the latest Dec 5 session handoff). The README is the human-facing plan and the source of truth for the itinerary; this file is how to work on it.
 
 ## The project
 
@@ -15,9 +15,9 @@ Read this first, then `README.md`. The README is the human-facing plan and the s
 
 ## Where things live
 
-- **This repo** (`grantbuildswithai-creator/dec-china-trip`): the plan. GitHub is where changes are tracked.
-- **Google Drive folder "December China Trip"**: tickets, hotel confirmations, booking PDFs — the private logistics. Grant is sharing it with Sherly.
-- **Chat:** all work happens in Grant's "Christmas china trip" side chat with Muse.
+- **This repo** (`grantbuildswithai-creator/dec-china-trip`): the plan (`README.md`, `AGENTS.md`, `handoff.md`) plus the interactive local web companion (`trip-app/index.html` + `trip-app/assets/hero-china-trip.jpg`, including printable **Kiddo Cards**). GitHub is where changes are tracked.
+- **Google Drive folder "December China Trip"**: tickets, hotel confirmations, booking PDFs, and the redesigned private tracker sheet **`December China Trip - Itinerary & Bookings`** (`Overview` dashboard + `Itinerary`, `Bookings`, `Hotels`, `Travellers`) — the private logistics. Grant is sharing it with Sherly.
+- **Chat:** Grant works on this trip with both Muse ("Christmas china trip" chat) and Antigravity — keep `README.md`, `handoff.md`, `trip-app/index.html`, and the Drive sheet in sync.
 
 ## Hard rules
 
@@ -57,4 +57,4 @@ China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dro
 - Nov 13: Booking windows checked — nothing bookable yet; prep items identified.
 - Nov 19: Repo and Drive folder created by Grant; this brief and the README committed as the starting record.
 - Nov 23: Itinerary finalized (Gulangyu in, Qingyuan picked, Hong Kong plan set, TST base). Fujian order switched to geographic (D6522 / D6204 / G1609), then switched back to Fuzhou-first the same day with trains G1654 / D2301 / D3319.
-- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and Xiamen University, moving Xiamen's south-coast cluster to Tue Dec 29; 15-day booking windows recalculated.
+- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and Xiamen University; booked Xiamen Yilu Shuyuan Hotel; added Bashi Market breakfast + Shapowei (Huaxin Rd optional), Walk ≤30m / DiDi / Metro transport notes, zero-backtracking route optimizations, and rough stop durations; built `trip-app/` (with Kiddo Cards), redesigned the private Google Sheet (`Overview` dashboard + synced tabs), and added `handoff.md`.
