@@ -27,7 +27,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
    - Added a new **`Overview`** dashboard tab (tab #1) with live KPI formulas (Days to Takeoff, Total Nights, Hotels Booked, Bookings Done, Travellers, Rooms), a 6-City Route table, and an Upcoming Deadlines box (flagging **Mon Dec 8 Hong Kong Peak Tram**).
    - Synced **`Itinerary`**, **`Bookings`** (preserving MF868 Agoda PNR, CX777, and Peak Tram Dec 8), **`Hotels`** (Xiamen booked, Shenzhen added, live Nights & USD totals), and **`Travellers`** (Room 1–4 pairs) with deep-teal headers, frozen rows, status dropdowns, and green/amber/blue conditional formatting pills.
 7. **Launched live web app on GitHub Pages (`docs/`):**
-   - Live URL: `https://grantbuildswithai-creator.github.io/dec-china-trip/`
+   - Live URL: `https://grantbuildswithai.com/dec-china-trip/`
    - Source: [docs/index.html](docs/index.html) and [docs/assets/hero-china-trip.jpg](docs/assets/hero-china-trip.jpg) — interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards**, and a 4-room hotel budget estimator.
 
 ---
@@ -49,7 +49,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 ## 3. Live Trip Hub (`docs/` → GitHub Pages)
 
-- **Live site:** `https://grantbuildswithai-creator.github.io/dec-china-trip/`
+- **Live site:** `https://grantbuildswithai.com/dec-china-trip/`
 - **Files:** `docs/index.html` and `docs/assets/hero-china-trip.jpg`
 - **Run locally:** `python -m http.server 8765 --directory docs` → open `http://localhost:8765`
 - **Note for Muse:** Whenever `README.md` is updated (new booked hotels, train numbers, or sight changes), update the `cities` and `bookings` arrays in `docs/index.html` and push to `main` — GitHub Pages auto-redeploys in ~30 seconds.

@@ -4,6 +4,8 @@ Family trip to China after Christmas, planned by Grant Taylor and his sister-in-
 
 **Mon Dec 28, 2026 – Sat Jan 9, 2027** · Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong
 
+🌐 **Live Interactive Trip Hub & Printable Kiddo Cards:** https://grantbuildswithai.com/dec-china-trip/
+
 > ⚠️ **This repo is public.** It holds the plan only — no confirmation numbers, booking references, passport details, or payment info here. Tickets and confirmations live in the private Google Drive folder: [December China Trip](https://drive.google.com/drive/folders/1MRBzAh55KP-ZOw2xOjt8ZKFysN9_8DzH)
 
 ## At a glance
