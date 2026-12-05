@@ -49,7 +49,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 **Xiamen — 2 nights (Dec 28–29), stay near Zhongshan Road / Siming**
 - **Mon Dec 28** — Arrive 20:05 (MF868). Evening only: Zhongshan Road, walk and eat.
-- **Tue Dec 29** — Gulangyu Island: first ferry out, core loop in about half a day, back mid-afternoon. Late afternoon / evening: Zengcuoan Village or south-coast stroll (Nanputuo Temple / Mountain-to-Sea Trail if energy allows — note Xiamen dropped from 3 nights to 2).
+- **Tue Dec 29** — South-coast cluster, all on foot: Nanputuo Temple (early) → Xiamen University *(maybe, lottery entry — bonus, not a guarantee)* → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island dropped.)*
 
 **Fuzhou — 2 nights (Dec 30–31), stay in Gulou, near Sanfang Qixiang**
 - **Wed Dec 30** — **AM** high-speed train Xiamen → Fuzhou *(re-confirm train # for Dec 30)*. Afternoon: Sanfang Qixiang + Yushan / White Pagoda (central cluster). West Lake Park late afternoon.
@@ -75,29 +75,29 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 ## Booking windows (updated Dec 5, 2026)
 
-China rail and the Gulangyu ferry both sell **15 days ahead** (travel day counted). All times China time.
+China rail (12306) sells **15 days ahead** (travel day counted). All times China time. *(Gulangyu ferry dropped.)*
 
 | Booking | Opens | How |
 |---|---|---|
-| Gulangyu ferry (for Tue Dec 29) | **Tue Dec 15, 2026, 09:00** | Yujian Xiamen mini-program in WeChat/Alipay |
 | Train Xiamen → Fuzhou (Wed Dec 30 AM) | **Wed Dec 16** | 12306 |
 | Train Fuzhou → Quanzhou (Fri Jan 1 AM) | **Fri Dec 18** | 12306 |
 | Train Quanzhou → Guangzhou (Sat Jan 2 PM) | **Sat Dec 19** | 12306 |
 | Train Guangzhou → Shenzhen (Tue Jan 5 AM) | **Tue Dec 22** | 12306 |
 | Train Shenzhen → Hong Kong (Wed Jan 6 AM) | **Wed Dec 23** | 12306 / MTR — cross-border onward-travel proof for 240h transit |
+| Xiamen University entry (for Tue Dec 29, bonus only) | Register **Sat Dec 26**; lottery draw **Mon Dec 28, 16:00** *(re-verify window)* | University visitor system — passport-holder route unclear; day works without it |
 
-**Prep worth doing now:** register on 12306 with passports and get verified, and set up the Yujian Xiamen mini-program — that makes Dec 15 painless.
+**Prep worth doing now:** register on 12306 with passports and get verified — that makes Dec 16 painless.
 
 ## Open decisions / to do
 
 - [ ] Hotels — pick one per city from the shortlist in the sheet and book (update night counts for Xiamen 2, Quanzhou 1, Guangzhou 3, and add **Shenzhen 1 night**; 4 rooms of 2 and room-only vs breakfast still to settle)
 - [ ] Pick exact train numbers for the updated dates — especially the **Sat Jan 2 PM** Quanzhou → Guangzhou train and **Jan 5–6** Shenzhen legs
-- [ ] Decide Xiamen Tue Dec 29 afternoon (Gulangyu + Zengcuoan vs Nanputuo) and Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
+- [ ] Decide Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
 - [ ] Pick Shenzhen hotel area & Jan 5 sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft)
-- [x] Gulangyu Island — going, Tue Dec 29 (finalized Nov 23)
+- [x] Xiamen Tue Dec 29 — Gulangyu Island dropped; south-coast cluster (Nanputuo → Baicheng → Mountain-to-Sea Trail → Zengcuoan) moved to Dec 29 (updated Dec 5)
 - [x] Hong Kong plan (Jan 6–8) and Tsim Sha Tsui base — finalized Nov 23
 - [x] Record flight details — MF868 out, CX777 back; refs in the Drive sheet
-- [ ] 12306 registration + verification; Yujian Xiamen mini-program setup
+- [ ] 12306 registration + verification
 - [ ] Grant to share the Drive folder with Sherly
 
 ## How this project works

@@ -37,17 +37,17 @@ When Grant drops new material into the chat (a confirmation, a change from Sherl
 
 ## Booking windows (updated Dec 5, 2026 — re-verify before acting)
 
-China rail (12306) and the Gulangyu ferry sell 15 days ahead, travel day counted.
+China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dropped.)*
 
-- Gulangyu ferry (Dec 29): opens **Tue Dec 15, 2026, 09:00 China time**, Yujian Xiamen mini-program (WeChat/Alipay).
 - Trains open: Xiamen→Fuzhou (Dec 30 AM) **Wed Dec 16** · Fuzhou→Quanzhou (Jan 1 AM) **Fri Dec 18** · Quanzhou→Guangzhou (Jan 2 PM) **Sat Dec 19** · Guangzhou→Shenzhen (Jan 5 AM) **Tue Dec 22** · Shenzhen→Hong Kong (Jan 6 AM) **Wed Dec 23** (cross-border may differ — verify on 12306/MTR).
-- Prep: 12306 passport registration/verification and Yujian mini-program setup, done ahead of Dec 15.
+- Xiamen University (Tue Dec 29, bonus only): register ~**Sat Dec 26**; lottery draw **Mon Dec 28, 16:00** *(re-verify window)*. Day works without it.
+- Prep: 12306 passport registration/verification done ahead of Dec 16.
 
 ## Open threads
 
 - Hotels: none booked yet; shortlists (best value + safest per original city) are in the sheet's Hotels tab. Update night counts for Xiamen (2), Quanzhou (1), Guangzhou (3), and add Shenzhen (1 night, area TBD). Still to settle: 4 rooms of 2 split, room-only vs breakfast.
 - Train numbers: need exact AM trains for Dec 30, Jan 1, Jan 5, Jan 6 and a **PM** train for Jan 2 Quanzhou→Guangzhou.
-- Sights to trim/add: Xiamen dropped to 1 full day (Dec 29); Quanzhou is 1.5 days (Jan 1 PM + Jan 2 AM); Guangzhou gained a full day (3 nights); Shenzhen (Jan 5) needs sights picked.
+- Sights to trim/add: Xiamen Tue Dec 29 is now set (Gulangyu dropped; south-coast cluster moved to Dec 29); Quanzhou is 1.5 days (Jan 1 PM + Jan 2 AM); Guangzhou gained a full day (3 nights); Shenzhen (Jan 5) needs sights picked.
 - Flight details: both legs recorded (see anchors). Nothing outstanding; the CX777 document itself isn't on file, only its details.
 - Master logistics doc (tickets/confirmations as they land): lives in Drive, not here.
 
@@ -58,4 +58,4 @@ China rail (12306) and the Gulangyu ferry sell 15 days ahead, travel day counted
 - Nov 13: Booking windows checked — nothing bookable yet; prep items identified.
 - Nov 19: Repo and Drive folder created by Grant; this brief and the README committed as the starting record.
 - Nov 23: Itinerary finalized (Gulangyu in, Qingyuan picked, Hong Kong plan set, TST base). Fujian order switched to geographic (D6522 / D6204 / G1609), then switched back to Fuzhou-first the same day with trains G1654 / D2301 / D3319.
-- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; 15-day booking windows recalculated.
+- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and moved Xiamen's south-coast cluster to Tue Dec 29; 15-day booking windows recalculated.
