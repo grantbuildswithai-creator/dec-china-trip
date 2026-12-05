@@ -2,7 +2,7 @@
 
 Family trip to China after Christmas, planned by Grant Taylor and his sister-in-law Sherly.
 
-**Mon Dec 28, 2026 – Sat Jan 9, 2027** · Xiamen → Fuzhou → Quanzhou → Guangzhou → Hong Kong
+**Mon Dec 28, 2026 – Sat Jan 9, 2027** · Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong
 
 > ⚠️ **This repo is public.** It holds the plan only — no confirmation numbers, booking references, passport details, or payment info here. Tickets and confirmations live in the private Google Drive folder: [December China Trip](https://drive.google.com/drive/folders/1MRBzAh55KP-ZOw2xOjt8ZKFysN9_8DzH)
 
@@ -11,12 +11,12 @@ Family trip to China after Christmas, planned by Grant Taylor and his sister-in-
 | | |
 |---|---|
 | Arrive | Xiamen, Mon Dec 28, 2026 at 20:05 |
-| Route | Xiamen → Fuzhou → Quanzhou → Guangzhou → Hong Kong |
-| Nights | Xiamen 3 (Dec 28–30) · Fuzhou 2 (Dec 31–Jan 1) · Quanzhou 2 (Jan 2–3) · Guangzhou 2 (Jan 4–5) · Hong Kong 3 (Jan 6–8) |
+| Route | Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong |
+| Nights | Xiamen 2 (Dec 28–29) · Fuzhou 2 (Dec 30–31) · Quanzhou 1 (Jan 1) · Guangzhou 3 (Jan 2–4) · Shenzhen 1 (Jan 5) · Hong Kong 3 (Jan 6–8) |
 | Depart | Hong Kong, Sat Jan 9, 2027 at 09:15 — CX777 (Cathay Pacific) → Jakarta, arrives 13:20 (HKG T1 → CGK T3), Economy Light |
 | Flights | In: MF868 Xiamen Airlines, Jakarta 13:35 → Xiamen 20:05, Mon Dec 28 (direct, all 8 ticketed). Out: CX777 (above). Booking refs live in the Drive sheet, not here |
-| Entry | 240-hour visa-free transit via Xiamen (US + Indonesian passports eligible). The Guangzhou → Hong Kong train ticket is the onward-travel proof — buy it Dec 23, before flying |
-| Hotels | None booked yet — 4 options shortlisted per city (totals for 4 rooms, as checked Nov 19–21; re-verify price, cancellation and passport acceptance at booking). Best-value picks: Xiamen Melody of Sea $522 · Fuzhou Yue Hotel $611 · Quanzhou Atour Shengshi Plaza $795 · Guangzhou Rezen Select $323 · Hong Kong Empire Kowloon $1,558. Full shortlist is in the Drive sheet (Hotels tab). |
+| Entry | 240-hour visa-free transit via Xiamen (US + Indonesian passports eligible). The Shenzhen → Hong Kong train ticket (Jan 6 AM) is the onward-travel proof — buy it Dec 23, before flying |
+| Hotels | None booked yet — 4 options shortlisted per original city (totals for 4 rooms, as checked Nov 19–21; re-verify price, cancellation, passport acceptance, and updated night counts at booking). Best-value picks: Xiamen Melody of Sea · Fuzhou Yue Hotel · Quanzhou Atour Shengshi Plaza · Guangzhou Rezen Select · Shenzhen *(TBD — new stop)* · Hong Kong Empire Kowloon. Full shortlist is in the Drive sheet (Hotels tab). |
 
 ## Who's going — 8 people
 
@@ -43,52 +43,57 @@ Mama and Papa are the group's Mandarin speakers, but all the tech — bookings, 
 
 ## Why this order?
 
-Fuzhou first, then Quanzhou — the original order, restored Nov 23, 2026 with Sherly's trains: G1654 Xiamen → Fuzhou (1h46), D2301 Fuzhou → Quanzhou (1h24), D3319 Quanzhou → Guangzhou East (4h49). Quanzhou sits between Xiamen and Fuzhou on the map, so the first train passes it and we come back — accepted, as chosen. Note: with these specific trains the total rail time is ~7h59 and Guangzhou arrival is 13:52, so the old order's original time advantage doesn't hold here; D3319 is a slower D-series service (faster Quanzhou → Guangzhou options around 4h existed in the earlier timetable checks, if that leg is ever revisited).
+Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightened to 2 nights in Xiamen and 1 night in Quanzhou to give Guangzhou 3 full nights and add a 1-night Shenzhen stop before Hong Kong. All intercity legs are **morning (AM)** except **Quanzhou → Guangzhou on Sat Jan 2**, which is **afternoon (PM)** so you get a morning in Quanzhou before the long rail leg. *(Previous train numbers G1654 / D2301 / D3319 were checked for the old dates; re-confirm exact train numbers for the shifted dates, especially an afternoon train for Quanzhou → Guangzhou on Jan 2.)*
 
 ## Day by day (sights grouped by neighbourhood)
 
-**Xiamen — stay near Zhongshan Road / Siming**
-- **Mon Dec 28** — Arrive 20:05. Evening only: Zhongshan Road, walk and eat.
-- **Tue Dec 29** — Gulangyu Island: first ferry out, core loop in about half a day, back mid-afternoon.
-- **Wed Dec 30** — South-coast cluster, all on foot: Nanputuo Temple (early) → Xiamen University *(maybe, lottery entry — bonus, not a guarantee)* → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner.
+**Xiamen — 2 nights (Dec 28–29), stay near Zhongshan Road / Siming**
+- **Mon Dec 28** — Arrive 20:05 (MF868). Evening only: Zhongshan Road, walk and eat.
+- **Tue Dec 29** — Gulangyu Island: first ferry out, core loop in about half a day, back mid-afternoon. Late afternoon / evening: Zengcuoan Village or south-coast stroll (Nanputuo Temple / Mountain-to-Sea Trail if energy allows — note Xiamen dropped from 3 nights to 2).
 
-**Fuzhou — stay in Gulou, near Sanfang Qixiang**
-- **Thu Dec 31** — Train G1654 from Xiamen, 08:51 → 10:37. Afternoon: Sanfang Qixiang + Yushan / White Pagoda (central cluster). West Lake Park late afternoon.
-- **Fri Jan 1** — Morning: Fudao Entrance 3 + Fuzhou National Forest Park (one northern outing). Evening: Shangxiahang (southern district, best at night).
+**Fuzhou — 2 nights (Dec 30–31), stay in Gulou, near Sanfang Qixiang**
+- **Wed Dec 30** — **AM** high-speed train Xiamen → Fuzhou *(re-confirm train # for Dec 30)*. Afternoon: Sanfang Qixiang + Yushan / White Pagoda (central cluster). West Lake Park late afternoon.
+- **Thu Dec 31 (NYE)** — Morning: Fudao Entrance 3 + Fuzhou National Forest Park (northern outing). Evening: Shangxiahang (southern district, great for New Year's Eve atmosphere).
 
-**Quanzhou — stay in the old city near West Street (Licheng)**
-- **Sat Jan 2** — Train D2301 from Fuzhou, 08:47 → 10:11. Afternoon: West Street + Kaiyuan Temple (Kaiyuan is at the west end of West Street).
-- **Sun Jan 3** — Morning temple arc: Yuanmiao Temple → Guandi Temple → Heavenly Empress Palace (Tianhou). Afternoon: Mount Qingyuan + Quanzhou West Lake Park.
+**Quanzhou — 1 night (Jan 1), stay in the old city near West Street (Licheng)**
+- **Fri Jan 1** — **AM** high-speed train Fuzhou → Quanzhou *(re-confirm train # for Jan 1)*. Afternoon: West Street + Kaiyuan Temple (at the west end of West Street) + evening food stroll.
+- **Sat Jan 2** — Morning: choose either the temple arc (Yuanmiao → Guandi → Tianhou) or Mount Qingyuan + West Lake Park. **PM (afternoon)** high-speed train Quanzhou → Guangzhou *(new afternoon train needed; D3319 was a morning train)*.
 
-**Guangzhou — stay near Beijing Road / Yuexiu**
-- **Mon Jan 4** — Train D3319 from Quanzhou, 09:03 → Guangzhou East 13:52. Afternoon: Beijing Road + Dafo Temple. Evening: Huacheng Square (modern skyline, best after dark).
-- **Tue Jan 5** — Liwan (west) day: Shamian Island (morning) → Lychee Bay → Yongqing Fang. Liurong Temple on the way back — it's central, near Beijing Road.
-- **Wed Jan 6** — Slow morning, then afternoon high-speed train Guangzhou → Hong Kong (West Kowloon). Target: G6521, 14:00 from Guangzhou South → 14:53 (to confirm when sales open Dec 23).
+**Guangzhou — 3 nights (Jan 2–4), stay near Beijing Road / Yuexiu**
+- **Sat Jan 2** — Arrive Guangzhou in the evening from Quanzhou. Light walk/dinner around Beijing Road.
+- **Sun Jan 3** — Central & modern day: Beijing Road + Dafo Temple + Tianhe shopping (clothes/electronics). Evening: Huacheng Square (modern skyline, best after dark).
+- **Mon Jan 4** — Liwan (west) day: Shamian Island (morning) → Lychee Bay → Yongqing Fang. Liurong Temple on the way back (central, near Beijing Road). *(Extra breathing room with 3 nights here.)*
 
-**Hong Kong — 3 nights, base Tsim Sha Tsui**
-- **Wed Jan 6** — Arrive West Kowloon by train, mid-afternoon. Evening: Tsim Sha Tsui Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free).
+**Shenzhen — 1 night (Jan 5), area TBD (Futian / Nanshan / Huaqiangbei)**
+- **Tue Jan 5** — **AM** high-speed train Guangzhou → Shenzhen. Day/evening: electronics & tech shopping (Huaqiangbei), Shenzhen Bay Park / OCT Loft, or city highlights *(sights and hotel area TBD)*.
+
+**Hong Kong — 3 nights (Jan 6–8), base Tsim Sha Tsui**
+- **Wed Jan 6** — **AM** high-speed train Shenzhen → Hong Kong (West Kowloon). Afternoon: settle into Tsim Sha Tsui / explore Harbourfront. Evening: Tsim Sha Tsui Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free).
 - **Thu Jan 7** — Star Ferry to Central, Peak Tram up, Victoria Peak Circle Walk (3.5 km, ~1 hr, easy). Afternoon: Kowloon Park / museums. Evening option: Temple Street night market.
 - **Fri Jan 8** — Shopping day: Harbour City / K11 MUSEA / Nathan & Canton Road (clothes and electronics; watches lowest priority).
 - **Sat Jan 9** — CX777: Hong Kong 09:15 → Jakarta 13:20 (T1 → T3), Economy Light. **Departure note:** the Airport Express leaves from Kowloon Station, NOT West Kowloon Station where you arrive Jan 6 — plan an early taxi/MTR hop or the A21/A25 airport bus.
 
-## Booking windows — nothing was bookable yet as of Nov 13
+## Booking windows (updated Dec 5, 2026)
 
 China rail and the Gulangyu ferry both sell **15 days ahead** (travel day counted). All times China time.
 
 | Booking | Opens | How |
 |---|---|---|
 | Gulangyu ferry (for Tue Dec 29) | **Tue Dec 15, 2026, 09:00** | Yujian Xiamen mini-program in WeChat/Alipay |
-| Train Xiamen → Fuzhou G1654 (travel Dec 31) | **Thu Dec 17** | 12306 |
-| Train Fuzhou → Quanzhou D2301 (travel Jan 2) | **Sat Dec 19** | 12306 |
-| Train Quanzhou → Guangzhou D3319 (travel Jan 4) | **Mon Dec 21** | 12306 |
-| Train Guangzhou → Hong Kong (travel Jan 6) | **Wed Dec 23** | 12306 / MTR — cross-border ticketing may differ, verify at the time |
-| Xiamen University entry (for Dec 30) | Register **Sun Dec 27**; lottery draw **Tue Dec 29, 16:00**, results 20:00 | University visitor system — passport-holder route unclear; treat as a bonus |
+| Train Xiamen → Fuzhou (Wed Dec 30 AM) | **Wed Dec 16** | 12306 |
+| Train Fuzhou → Quanzhou (Fri Jan 1 AM) | **Fri Dec 18** | 12306 |
+| Train Quanzhou → Guangzhou (Sat Jan 2 PM) | **Sat Dec 19** | 12306 |
+| Train Guangzhou → Shenzhen (Tue Jan 5 AM) | **Tue Dec 22** | 12306 |
+| Train Shenzhen → Hong Kong (Wed Jan 6 AM) | **Wed Dec 23** | 12306 / MTR — cross-border onward-travel proof for 240h transit |
 
 **Prep worth doing now:** register on 12306 with passports and get verified, and set up the Yujian Xiamen mini-program — that makes Dec 15 painless.
 
 ## Open decisions / to do
 
-- [ ] Hotels — pick one per city from the shortlist in the sheet and book (4 rooms of 2, and room-only vs breakfast, still to settle)
+- [ ] Hotels — pick one per city from the shortlist in the sheet and book (update night counts for Xiamen 2, Quanzhou 1, Guangzhou 3, and add **Shenzhen 1 night**; 4 rooms of 2 and room-only vs breakfast still to settle)
+- [ ] Pick exact train numbers for the updated dates — especially the **Sat Jan 2 PM** Quanzhou → Guangzhou train and **Jan 5–6** Shenzhen legs
+- [ ] Decide Xiamen Tue Dec 29 afternoon (Gulangyu + Zengcuoan vs Nanputuo) and Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
+- [ ] Pick Shenzhen hotel area & Jan 5 sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft)
 - [x] Gulangyu Island — going, Tue Dec 29 (finalized Nov 23)
 - [x] Hong Kong plan (Jan 6–8) and Tsim Sha Tsui base — finalized Nov 23
 - [x] Record flight details — MF868 out, CX777 back; refs in the Drive sheet
@@ -101,4 +106,4 @@ China rail and the Gulangyu ferry both sell **15 days ahead** (travel day counte
 - **Drive folder** ([December China Trip](https://drive.google.com/drive/folders/1MRBzAh55KP-ZOw2xOjt8ZKFysN9_8DzH)) = the private stuff: tickets, hotel confirmations, booking PDFs.
 - **Workflow:** Sherly sends material to Grant on WhatsApp → Grant drops it into the "Christmas china trip" chat with Muse → Muse files it, updates this plan, and drafts anything that needs to go back to Sherly for Grant to send.
 
-*Last updated: Nov 23, 2026 — Fujian order switched back to Xiamen → Fuzhou → Quanzhou → Guangzhou with Sherly's trains (G1654 / D2301 / D3319); sights and night counts unchanged.*
+*Last updated: Dec 5, 2026 — Route updated to add Shenzhen (Jan 5, 1 night); shifted travel dates (Xiamen→Fuzhou Dec 30 AM, Fuzhou→Quanzhou Jan 1 AM, Quanzhou→Guangzhou Jan 2 PM, Guangzhou→Shenzhen Jan 5 AM, Shenzhen→HK Jan 6 AM); recalculated 15-day booking windows.*
