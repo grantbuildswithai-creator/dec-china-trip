@@ -40,6 +40,7 @@ Mama and Papa are the group's Mandarin speakers, but all the tech — bookings, 
 - **Shopping** — mainly clothes and electronics. Best stops on this route: Zhongshan Road (Xiamen), Beijing Road + Tianhe (Guangzhou), and Hong Kong. Watches are the lowest shopping priority — just Grant, noted only.
 - **Walking is fine** — everyone in the group walks well, including Mama and Papa at 72. Walking-heavy days and hikes (Fudao, Qingyuan Mountain) are on the table.
 - **Food: local and inexpensive** — street food, local restaurants, food streets (Zengcuoan, Shangxiahang, Liwan in Guangzhou). No fancy-restaurant planning needed; Mama and Papa's Mandarin makes ordering local easy.
+- **Local transport: walking (≤ 30 min), DiDi, or Metro** — happy to walk when stops are under ~30 minutes apart; otherwise hop in **DiDi** (2 standard cars split 4+4 via Grant & Sherly's Alipay/WeChat is fastest for 8) or **Metro / MTR**. *(Note: Quanzhou has no metro — use DiDi + walking; Hong Kong uses MTR, Star Ferry, and taxis/Uber instead of mainland DiDi.)*
 
 ## Why this order?
 
@@ -48,30 +49,30 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 ## Day by day (sights grouped by neighbourhood)
 
 **Xiamen — 2 nights (Dec 28–29), booked: Xiamen Yilu Shuyuan Hotel (Siming / Zhongshan Rd)**
-- **Mon Dec 28** — Arrive 20:05 (MF868). Evening only: Zhongshan Road, walk and eat.
-- **Tue Dec 29** — South-coast cluster: *(optional quick early stop: Huaxin Road old villas)* → Nanputuo Temple (early) → **Shapowei** (historic harbor, street food & indie shops for lunch) → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island and Xiamen University dropped.)*
+- **Mon Dec 28** — Arrive 20:05 (MF868). **DiDi (~25–30 min, 2 cars)** from airport to hotel. Evening: **walk** Zhongshan Road right outside the hotel for dinner/snacks.
+- **Tue Dec 29** — South-coast cluster: *(optional quick early stop: **DiDi ~10 min** to Huaxin Road old villas, then **DiDi ~12 min** to Nanputuo)* → **DiDi (~10–15 min)** from hotel to Nanputuo Temple (early) → **walk (~15–20 min)** or **DiDi (~5 min)** to **Shapowei** (harbor, street food & indie shops for lunch) → **walk (~20–25 min)** or **DiDi (~8 min)** to Baicheng Beach → **walk** Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner → **DiDi (~15–20 min)** back to hotel. *(Gulangyu Island and Xiamen University dropped.)*
 
 **Fuzhou — 2 nights (Dec 30–31), stay in Gulou, near Sanfang Qixiang**
-- **Wed Dec 30** — **AM** high-speed train Xiamen → Fuzhou *(re-confirm train # for Dec 30)*. Afternoon: Sanfang Qixiang + Yushan / White Pagoda (central cluster). West Lake Park late afternoon.
-- **Thu Dec 31 (NYE)** — Morning: Fudao Entrance 3 + Fuzhou National Forest Park (northern outing). Evening: Shangxiahang (southern district, great for New Year's Eve atmosphere).
+- **Wed Dec 30** — **DiDi** to Xiamen rail station (~15 min to Xiamen Stn / ~35–45 min to Xiamen North) → **AM** high-speed train Xiamen → Fuzhou. **DiDi (~20 min)** or **Metro Line 1** (to Dongjiekou) to hotel. Afternoon: **walk** Sanfang Qixiang ↔ Yushan / White Pagoda (~15–20 min); **walk (~20–25 min)** or **DiDi (~8 min)** to West Lake Park.
+- **Thu Dec 31 (NYE)** — Morning: **DiDi (~15–20 min)** to Fudao Entrance 3 → **DiDi (~20–25 min)** to Fuzhou National Forest Park → **DiDi (~25–30 min)** back toward city. Evening: **DiDi (~10–15 min)** to Shangxiahang (walkable lantern waterfront), **DiDi** back to hotel.
 
-**Quanzhou — 1 night (Jan 1), stay in the old city near West Street (Licheng)**
-- **Fri Jan 1** — **AM** high-speed train Fuzhou → Quanzhou *(re-confirm train # for Jan 1)*. Afternoon: West Street + Kaiyuan Temple (at the west end of West Street) + evening food stroll.
-- **Sat Jan 2** — Morning: choose either the temple arc (Yuanmiao → Guandi → Tianhou) or Mount Qingyuan + West Lake Park. **PM (afternoon)** high-speed train Quanzhou → Guangzhou *(new afternoon train needed; D3319 was a morning train)*.
+**Quanzhou — 1 night (Jan 1), stay in the old city near West Street (Licheng)** *(no metro — walk + DiDi)*
+- **Fri Jan 1** — **DiDi / Metro** to Fuzhou rail station → **AM** high-speed train Fuzhou → Quanzhou. **DiDi (~20–25 min)** from Quanzhou Station to Old City hotel. Afternoon: **walk (5–10 min)** West Street ↔ Kaiyuan Temple + evening food stroll.
+- **Sat Jan 2** — Morning: either **walk** the Old Town temple arc (Yuanmiao → Guandi → Tianhou, ~10–15 min between stops) OR **DiDi (~15–20 min)** to Mount Qingyuan + West Lake Park. **DiDi (~20–25 min)** to Quanzhou Station for **PM (afternoon)** high-speed train Quanzhou → Guangzhou.
 
-**Guangzhou — 3 nights (Jan 2–4), stay near Beijing Road / Yuexiu**
-- **Sat Jan 2** — Arrive Guangzhou in the evening from Quanzhou. Light walk/dinner around Beijing Road.
-- **Sun Jan 3** — Central & modern day: Beijing Road + Dafo Temple + Tianhe shopping (clothes/electronics). Evening: Huacheng Square (modern skyline, best after dark).
-- **Mon Jan 4** — Liwan (west) day: Shamian Island (morning) → Lychee Bay → Yongqing Fang. Liurong Temple on the way back (central, near Beijing Road). *(Extra breathing room with 3 nights here.)*
+**Guangzhou — 3 nights (Jan 2–4), stay near Beijing Road / Yuexiu** *(great Metro + DiDi)*
+- **Sat Jan 2** — Arrive Guangzhou evening; **Metro** (Line 1 from GZ East or Line 2 from GZ South → Gongyuanqian) or **DiDi (~20–35 min)** to hotel. **Walk (5 min)** around Beijing Road & Dafo Temple for dinner.
+- **Sun Jan 3** — **Metro Line 1** (Gongyuanqian → Tiyu Xilu, ~15 min) or **DiDi (~20 min)** to Tianhe shopping → **walk (~15–20 min)** or **DiDi (~10 min)** to Huacheng Square for night skyline → **Metro or DiDi (~20 min)** back.
+- **Mon Jan 4** — Liwan day: **Metro Line 1** (to Huangsha, ~15 min) or **DiDi (~15 min)** to Shamian Island → **walk (~15–20 min)** to Lychee Bay & Yongqing Fang → **Metro Line 1** or **DiDi (~12 min)** to Liurong Temple → **walk (~10–15 min)** back to Beijing Rd.
 
-**Shenzhen — 1 night (Jan 5), area TBD (Futian / Nanshan / Huaqiangbei)**
-- **Tue Jan 5** — **AM** high-speed train Guangzhou → Shenzhen. Day/evening: electronics & tech shopping (Huaqiangbei), Shenzhen Bay Park / OCT Loft, or city highlights *(sights and hotel area TBD)*.
+**Shenzhen — 1 night (Jan 5), area TBD (Futian / Nanshan / Huaqiangbei)** *(great Metro + DiDi)*
+- **Tue Jan 5** — **Metro or DiDi (~25–35 min)** to Guangzhou station → **AM** high-speed train Guangzhou → Shenzhen. **Metro or DiDi (~10–25 min)** to hotel. Day/evening: **Metro/DiDi (~10–15 min)** to Huaqiangbei electronics; **Metro or DiDi (~20–25 min)** to Shenzhen Bay Park / OCT Loft *(sights & hotel area TBD)*.
 
-**Hong Kong — 3 nights (Jan 6–8), base Tsim Sha Tsui**
-- **Wed Jan 6** — **AM** high-speed train Shenzhen → Hong Kong (West Kowloon). Afternoon: settle into Tsim Sha Tsui / explore Harbourfront. Evening: Tsim Sha Tsui Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free).
-- **Thu Jan 7** — Star Ferry to Central, Peak Tram up, Victoria Peak Circle Walk (3.5 km, ~1 hr, easy). Afternoon: Kowloon Park / museums. Evening option: Temple Street night market.
-- **Fri Jan 8** — Shopping day: Harbour City / K11 MUSEA / Nathan & Canton Road (clothes and electronics; watches lowest priority).
-- **Sat Jan 9** — CX777: Hong Kong 09:15 → Jakarta 13:20 (T1 → T3), Economy Light. **Departure note:** the Airport Express leaves from Kowloon Station, NOT West Kowloon Station where you arrive Jan 6 — plan an early taxi/MTR hop or the A21/A25 airport bus.
+**Hong Kong — 3 nights (Jan 6–8), base Tsim Sha Tsui** *(MTR, Star Ferry, walking & taxis/Uber)*
+- **Wed Jan 6** — **DiDi / Metro (~10–20 min)** to Futian / Shenzhen North Station → **AM** high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min). **2 taxis/Uber (~5–10 min)** with luggage (or 15–20 min walk) to TST hotel. Evening: **walk (~10–15 min)** to TST Promenade / Avenue of Stars + Symphony of Lights (8:00 PM).
+- **Thu Jan 7** — **Walk (~10–15 min)** to Star Ferry → ferry to Central → **walk (~15 min)** or **bus 15C/taxi** to Peak Tram → Victoria Peak Circle Walk (3.5 km, ~1 hr scenic loop). Afternoon: **MTR** or **walk (~15–20 min)** around Kowloon Park / Temple Street night market.
+- **Fri Jan 8** — Shopping day: Harbour City, K11 MUSEA, Nathan & Canton Road — all **walkable (~5–15 min)** from TST base.
+- **Sat Jan 9** — CX777: Hong Kong 09:15 → Jakarta 13:20 (T1 → T3). **Airport transfer:** **2 taxis/Uber (~10 min)** to Kowloon Station + **Airport Express (~24 min)**, OR **A21/A25 airport bus (~45–55 min)**, OR **2 direct taxis/Uber (~35–40 min)**. *(Airport Express leaves from Kowloon Station, NOT West Kowloon Station.)*
 
 ## Booking windows (updated Dec 5, 2026)
 
