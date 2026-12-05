@@ -61,9 +61,9 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 - [ ] **Mon Dec 8 (in 3 days!):** Book **Hong Kong Peak Tram** timed return tickets for Thu Jan 7 (`https://webstore.thepeak.com.hk` — official webstore only).
 - [ ] **Revisit Xiamen Tue Dec 29 pacing/order & stop duration estimates** after Grant runs them by the family (currently Option B: Bashi Market breakfast → Nanputuo → Shapowei lunch → DiDi to Baicheng → Trail → Zengcuoan, with Huaxin Rd as an optional maybe).
-- [ ] **Book remaining 5 hotels** (update night counts in Drive sheet: Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n) and add confirmed Chinese hotel addresses to the **Kiddo Cards** in `trip-app/index.html`.
+- [ ] **Book remaining 5 hotels** (Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n) — record private confirmation numbers/prices in the Drive sheet and add confirmed Chinese hotel addresses to `docs/trip-data.json` (which auto-updates the **Kiddo Cards** & `README.md`).
 - [ ] **Pick exact train numbers** for the shifted dates — especially a **Sat Jan 2 PM** train for Quanzhou → Guangzhou (previous `D3319` was AM) and the Jan 5–6 Shenzhen legs.
 - [ ] **Plan Shenzhen (Tue Jan 5):** pick hotel area (Futian Station gives a ~14-min HSR hop to HK West Kowloon on Jan 6 AM) and day sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft).
 - [ ] **Decide Quanzhou Sat Jan 2 morning:** Old Town temple arc vs. Mount Qingyuan + West Lake Park before the afternoon train.
 - [ ] **12306 prep:** complete passport registration & verification ahead of **Wed Dec 16**.
-- [ ] *(Optional)* Enable **GitHub Pages** for `trip-app/` so the whole family can open the itinerary and Kiddo Cards on their phones.
+- [x] Enable **GitHub Pages** (`docs/`) — live & PIN-protected at `https://grantbuildswithai.com/dec-china-trip/`.

@@ -25,7 +25,7 @@ Read this first, then `docs/trip-data.json` (the single source of truth for the 
 
 - **This repo** (`grantbuildswithai-creator/dec-china-trip`): the plan (`README.md`, `AGENTS.md`, `handoff.md`) plus the live GitHub Pages web app (`docs/index.html` + `docs/assets/hero-china-trip.jpg`, live at `https://grantbuildswithai.com/dec-china-trip/`, including printable **Kiddo Cards**). GitHub is where changes are tracked.
 - **Google Drive folder "December China Trip"**: tickets, hotel confirmations, booking PDFs, and the redesigned private tracker sheet **`December China Trip - Itinerary & Bookings`** (`Overview` dashboard + `Itinerary`, `Bookings`, `Hotels`, `Travellers`) — the private logistics. Grant is sharing it with Sherly.
-- **Chat:** Grant works on this trip with both Muse ("Christmas china trip" chat) and Antigravity — keep `README.md`, `handoff.md`, `docs/index.html`, and the Drive sheet in sync.
+- **Chat:** Grant works on this trip with both Muse ("Christmas china trip" chat) and Antigravity — follow the Source of Truth workflow (`docs/trip-data.json` → `python scripts/sync_readme.py` → `handoff.md`, plus the private Drive sheet for bookings/PNRs).
 
 ## Hard rules
 
@@ -38,10 +38,11 @@ Read this first, then `docs/trip-data.json` (the single source of truth for the 
 
 When Grant drops new material into the chat (a confirmation, a change from Sherly, a decision):
 
-1. Extract the facts; flag anything that conflicts with the README rather than silently overwriting.
-2. Update `README.md` (status, day plan, open items) and this file's open threads if they change.
-3. Commit with a clear message and read the files back on GitHub to verify the push landed.
-4. Tell Grant what changed, briefly. If a reply to Sherly is needed, draft it ready to paste.
+1. Extract the facts; flag anything that conflicts with `docs/trip-data.json` rather than silently overwriting.
+2. **Plan changes (public):** Update `docs/trip-data.json` (single source of truth), run `python scripts/sync_readme.py` to regenerate `README.md`, and update `handoff.md` (plus this file's open threads if they change).
+3. **Private booking details (PNRs, confirmations, paid totals):** Record in the private Google Sheet (`December China Trip - Itinerary & Bookings`) only — never commit them to this repo.
+4. Commit with a clear message and push to `main` (GitHub Pages auto-redeploys `https://grantbuildswithai.com/dec-china-trip/` in ~30s).
+5. Tell Grant what changed, briefly. If a reply to Sherly is needed, draft it ready to paste.
 
 ## Booking windows (updated Dec 5, 2026 — re-verify before acting)
 
@@ -65,4 +66,4 @@ China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dro
 - Nov 13: Booking windows checked — nothing bookable yet; prep items identified.
 - Nov 19: Repo and Drive folder created by Grant; this brief and the README committed as the starting record.
 - Nov 23: Itinerary finalized (Gulangyu in, Qingyuan picked, Hong Kong plan set, TST base). Fujian order switched to geographic (D6522 / D6204 / G1609), then switched back to Fuzhou-first the same day with trains G1654 / D2301 / D3319.
-- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and Xiamen University; booked Xiamen Yilu Shuyuan Hotel; added Bashi Market breakfast + Shapowei (Huaxin Rd optional), Walk ≤30m / DiDi / Metro transport notes, zero-backtracking route optimizations, and rough stop durations; built `trip-app/` (with Kiddo Cards), redesigned the private Google Sheet (`Overview` dashboard + synced tabs), and added `handoff.md`.
+- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and Xiamen University; booked Xiamen Yilu Shuyuan Hotel; added Bashi Market breakfast + Shapowei (Huaxin Rd optional), Walk ≤30m / DiDi / Metro transport notes, zero-backtracking route optimizations, and rough stop durations; launched PIN-protected GitHub Pages site (`docs/` at `https://grantbuildswithai.com/dec-china-trip/`), adopted `docs/trip-data.json` + `scripts/sync_readme.py` as Single Source of Truth, redesigned the private Google Sheet (`Overview` dashboard + synced tabs), and added `handoff.md`.
