@@ -15,9 +15,9 @@ Read this first, then `README.md` (and `handoff.md` for the latest Dec 5 session
 
 ## Where things live
 
-- **This repo** (`grantbuildswithai-creator/dec-china-trip`): the plan (`README.md`, `AGENTS.md`, `handoff.md`) plus the interactive local web companion (`trip-app/index.html` + `trip-app/assets/hero-china-trip.jpg`, including printable **Kiddo Cards**). GitHub is where changes are tracked.
+- **This repo** (`grantbuildswithai-creator/dec-china-trip`): the plan (`README.md`, `AGENTS.md`, `handoff.md`) plus the live GitHub Pages web app (`docs/index.html` + `docs/assets/hero-china-trip.jpg`, live at `https://grantbuildswithai-creator.github.io/dec-china-trip/`, including printable **Kiddo Cards**). GitHub is where changes are tracked.
 - **Google Drive folder "December China Trip"**: tickets, hotel confirmations, booking PDFs, and the redesigned private tracker sheet **`December China Trip - Itinerary & Bookings`** (`Overview` dashboard + `Itinerary`, `Bookings`, `Hotels`, `Travellers`) — the private logistics. Grant is sharing it with Sherly.
-- **Chat:** Grant works on this trip with both Muse ("Christmas china trip" chat) and Antigravity — keep `README.md`, `handoff.md`, `trip-app/index.html`, and the Drive sheet in sync.
+- **Chat:** Grant works on this trip with both Muse ("Christmas china trip" chat) and Antigravity — keep `README.md`, `handoff.md`, `docs/index.html`, and the Drive sheet in sync.
 
 ## Hard rules
 

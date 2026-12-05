@@ -26,8 +26,9 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 6. **Redesigned & synced private Google Sheet (`December China Trip - Itinerary & Bookings`):**
    - Added a new **`Overview`** dashboard tab (tab #1) with live KPI formulas (Days to Takeoff, Total Nights, Hotels Booked, Bookings Done, Travellers, Rooms), a 6-City Route table, and an Upcoming Deadlines box (flagging **Mon Dec 8 Hong Kong Peak Tram**).
    - Synced **`Itinerary`**, **`Bookings`** (preserving MF868 Agoda PNR, CX777, and Peak Tram Dec 8), **`Hotels`** (Xiamen booked, Shenzhen added, live Nights & USD totals), and **`Travellers`** (Room 1–4 pairs) with deep-teal headers, frozen rows, status dropdowns, and green/amber/blue conditional formatting pills.
-7. **Built interactive local web app (`trip-app/`):**
-   - Created a zero-dependency Trip Hub ([trip-app/index.html](trip-app/index.html)) with custom generated travel poster art ([trip-app/assets/hero-china-trip.jpg](trip-app/assets/hero-china-trip.jpg)), interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards** (bilingual Chinese/English pocket taxi & landmark cards for the crew when split up from Mama & Papa), and a 4-room hotel budget estimator.
+7. **Launched live web app on GitHub Pages (`docs/`):**
+   - Live URL: `https://grantbuildswithai-creator.github.io/dec-china-trip/`
+   - Source: [docs/index.html](docs/index.html) and [docs/assets/hero-china-trip.jpg](docs/assets/hero-china-trip.jpg) — interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards**, and a 4-room hotel budget estimator.
 
 ---
 
@@ -46,11 +47,12 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 ---
 
-## 3. Interactive Trip Hub (`trip-app/`)
+## 3. Live Trip Hub (`docs/` → GitHub Pages)
 
-- **Files:** `trip-app/index.html` and `trip-app/assets/hero-china-trip.jpg`
-- **Run locally:** `python -m http.server 8765 --directory trip-app` → open `http://localhost:8765`
-- **Note for Muse:** Whenever `README.md` is updated (new booked hotels, train numbers, or sight changes), update the `cities` and `bookings` arrays in `trip-app/index.html` so the **Route & Day Plan**, **Booking Windows**, and **Kiddo Cards** stay in sync.
+- **Live site:** `https://grantbuildswithai-creator.github.io/dec-china-trip/`
+- **Files:** `docs/index.html` and `docs/assets/hero-china-trip.jpg`
+- **Run locally:** `python -m http.server 8765 --directory docs` → open `http://localhost:8765`
+- **Note for Muse:** Whenever `README.md` is updated (new booked hotels, train numbers, or sight changes), update the `cities` and `bookings` arrays in `docs/index.html` and push to `main` — GitHub Pages auto-redeploys in ~30 seconds.
 
 ---
 
