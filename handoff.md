@@ -48,12 +48,12 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 ---
 
-## 3. Live Trip Hub (`docs/` → GitHub Pages)
+## 3. Single Source of Truth (`docs/trip-data.json` → Live Site & README)
 
-- **Live site:** `https://grantbuildswithai.com/dec-china-trip/`
-- **Files:** `docs/index.html` and `docs/assets/hero-china-trip.jpg`
-- **Run locally:** `python -m http.server 8765 --directory docs` → open `http://localhost:8765`
-- **Note for Muse:** Whenever `README.md` is updated (new booked hotels, train numbers, or sight changes), update the `cities` and `bookings` arrays in `docs/index.html` and push to `main` — GitHub Pages auto-redeploys in ~30 seconds.
+- **Plan Source of Truth:** `docs/trip-data.json` (public plan only — zero private info)
+- **Live site:** `https://grantbuildswithai.com/dec-china-trip/` (`docs/index.html` fetches `trip-data.json` dynamically!)
+- **Sync `README.md`:** Run `python scripts/sync_readme.py` after editing `docs/trip-data.json`, then push to `main` (GitHub Pages auto-redeploys in ~30 seconds).
+- **Private Logistics Source of Truth:** Google Sheet `December China Trip - Itinerary & Bookings` in the private Drive folder (holds PNRs, booking refs, paid costs, and full legal names).
 
 ---
 

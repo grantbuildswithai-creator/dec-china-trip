@@ -1,6 +1,14 @@
 # AGENTS.md — working brief for Muse (and any AI agent) on this trip
 
-Read this first, then `README.md` (and `handoff.md` for the latest Dec 5 session handoff). The README is the human-facing plan and the source of truth for the itinerary; this file is how to work on it.
+Read this first, then `docs/trip-data.json` (the single source of truth for the itinerary) and `handoff.md`.
+
+## Source of Truth Architecture (Option 1 — adopted Dec 5, 2026)
+
+1. **Plan Source of Truth → `docs/trip-data.json`** (public repo)
+   - `docs/index.html` (live at `https://grantbuildswithai.com/dec-china-trip/`) loads directly from `docs/trip-data.json` — **never hand-edit itinerary text inside `docs/index.html`**.
+   - After editing `docs/trip-data.json`, run `python scripts/sync_readme.py` to auto-sync the Day-by-Day and Booking Windows sections in `README.md`, then commit & push to `main` (GitHub Pages auto-redeploys in ~30s).
+2. **Private Logistics Source of Truth → Google Sheet `December China Trip - Itinerary & Bookings`** (in private Drive folder)
+   - Holds all private data: booking confirmations, Agoda/flight PNRs, passport details, paid hotel costs, and full traveller legal names. Never copy private data into this public repo.
 
 ## The project
 

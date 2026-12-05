@@ -727,291 +727,9 @@
   </main>
 
   <script>
-    const cities = [
-      {
-        id: 'xiamen',
-        step: 'Stop 1',
-        en: 'Xiamen',
-        zh: '厦门',
-        nights: 2,
-        dates: 'Dec 28 – Dec 29',
-        stay: 'Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · 中山路)',
-        hotelBooked: true,
-        hotelAddressZh: '厦门一鹿书院酒店 · 福建省厦门市思明区恭公路13-2-2号',
-        hotelAddressEn: 'Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gonggong Rd, Siming · verify on booking)',
-        defaultRate: 87,
-        hotelHint: 'Booked: Xiamen Yilu Shuyuan Hotel',
-        days: [
-          {
-            date: 'Mon Dec 28',
-            travel: '✈️ MF868 · Arr 20:05',
-            travelType: 'am',
-            title: 'Arrive Xiamen & Late-Night Street Food',
-            items: [
-              'Direct flight Jakarta (13:35) → Xiamen Gaoqi (20:05) on Xiamen Airlines MF868.',
-              '240-hour visa-free transit border inspection at Xiamen airport.',
-              'Drop bags near Zhongshan Road (中山路) for a relaxed evening walk and local snacks.'
-            ],
-            transport: '🚕 Airport → Hotel: DiDi ~25–30 min (2 cars for 8) · Evening: walk Zhongshan Rd.',
-            tip: 'Keep your Jan 6 Shenzhen → Hong Kong train ticket + CX777 flight printout handy for border inspection.'
-          },
-          {
-            date: 'Tue Dec 29',
-            travel: '🥾 South-Coast Cluster',
-            travelType: 'am',
-            title: 'Bashi Market Breakfast → Nanputuo → Shapowei → Beach & Zengcuoan',
-            items: [
-              'Start with local breakfast at Bashi Market (八市, ~45–60m — 5–10m walk from hotel!).',
-              'DiDi to Nanputuo Temple (南普陀寺, ~1h) — optional quick detour to Huaxin Road (华新路) old villas.',
-              'Walk 15–20m (or 5m DiDi) to Shapowei (沙坡尾) for historic harbor views, indie shops & lunch (~2–2.5h).',
-              'Take a quick 6–8m DiDi straight to Baicheng Beach (白城沙滩) → walk Mountain-to-Sea Trail east (山海健康步道, ~1.5–2h) → Zengcuoan Village (曾厝垵) for sunset & dinner (~1.5–2h).'
-            ],
-            transport: '🚶 Hotel → Bashi Market (5–10m) · 🚕 Bashi → Nanputuo (10–15m DiDi) · 🚶 Shapowei (15–20m) · 🚕 Baicheng (6–8m DiDi) · 🚶 Trail → Zengcuoan · 🚕 Hotel (15–20m DiDi).',
-            tip: 'Gulangyu Island dropped — no ferry booking needed! Enjoy a full, unhurried coastal walking day.'
-          }
-        ],
-        pocketSpots: [
-          { zh: '八市 · 中山路步行街', en: 'Bashi Market (breakfast) & Zhongshan Road' },
-          { zh: '南普陀寺 · 沙坡尾', en: 'Nanputuo Temple & Shapowei Art Harbor' },
-          { zh: '白城沙滩 · 山海健康步道 · 曾厝垵', en: 'Baicheng Beach, Mountain-to-Sea Trail & Zengcuoan' }
-        ]
-      },
-      {
-        id: 'fuzhou',
-        step: 'Stop 2',
-        en: 'Fuzhou',
-        zh: '福州',
-        nights: 2,
-        dates: 'Dec 30 – Dec 31',
-        stay: 'Gulou, near Sanfang Qixiang (鼓楼区 · 三坊七巷)',
-        defaultRate: 76,
-        hotelHint: 'Fuzhou Yue Hotel (shortlist)',
-        days: [
-          {
-            date: 'Wed Dec 30',
-            travel: '🚄 AM Train Xiamen → Fuzhou',
-            travelType: 'am',
-            title: 'West Lake Park → Three Lanes & Seven Alleys → Yushan',
-            items: [
-              'Morning high-speed train from Xiamen to Fuzhou (~1h45).',
-              'Afternoon (NW → SE, zero backtracking): start at Fuzhou West Lake Park (西湖公园, ~1–1.5h), stroll SE into Sanfang Qixiang (三坊七巷, ~2–2.5h) historic lanes.',
-              'Finish just east across the street at Yushan Hill & White Pagoda (于山白塔, ~45m–1h).'
-            ],
-            transport: '🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 (Dongjiekou) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.',
-            tip: '15-day train booking opens Wed Dec 16 on 12306.'
-          },
-          {
-            date: 'Thu Dec 31 (NYE)',
-            travel: '🌲 Full Day in Fuzhou',
-            travelType: 'am',
-            title: 'Fudao Skywalk, Forest Park & NYE at Shangxiahang',
-            items: [
-              'Morning northern outing: Fudao Entrance 3 elevated forest trail (福道3号口, ~1.5–2h) + Fuzhou National Forest Park (~2–2.5h), then afternoon rest.',
-              'New Year’s Eve evening: Shangxiahang (上下杭, ~2–2.5h) lantern-lit canals and local eats.'
-            ],
-            transport: '🚕 Hotel → Fudao (15–20m DiDi) → Forest Park (20–25m DiDi) → City (25–30m DiDi) · 🚕 Shangxiahang: 10–15m DiDi each way.',
-            tip: 'Great walking day — everyone handles trails well and Fudao has gentle boardwalk grades.'
-          }
-        ],
-        pocketSpots: [
-          { zh: '三坊七巷', en: 'Sanfang Qixiang Historic District' },
-          { zh: '福道3号口 · 福州国家森林公园', en: 'Fudao Skywalk Entrance 3 & Forest Park' },
-          { zh: '上下杭', en: 'Shangxiahang Historic Waterfront (NYE evening)' }
-        ]
-      },
-      {
-        id: 'quanzhou',
-        step: 'Stop 3',
-        en: 'Quanzhou',
-        zh: '泉州',
-        nights: 1,
-        dates: 'Jan 1 (1 Night)',
-        stay: 'Old City near West Street / Licheng (鲤城区 · 西街)',
-        defaultRate: 99,
-        hotelHint: 'Atour Shengshi Plaza (shortlist)',
-        days: [
-          {
-            date: 'Fri Jan 1',
-            travel: '🚄 AM Train Fuzhou → Quanzhou',
-            travelType: 'am',
-            title: 'Ancient Maritime Silk Road & West Street',
-            items: [
-              'Morning high-speed train Fuzhou → Quanzhou (~1h25).',
-              'Afternoon: Kaiyuan Temple (开元寺, ~1–1.5h) with its twin stone pagodas + West Street (西街, ~2.5–3h) food & snacks.'
-            ],
-            transport: '🚕 Quanzhou Stn → Old City: DiDi ~20–25 min (no metro in Quanzhou) · 🚶 West St ↔ Kaiyuan Temple: 5–10m walk.',
-            tip: '15-day train booking opens Fri Dec 18 on 12306.'
-          },
-          {
-            date: 'Sat Jan 2',
-            travel: '🚄 PM Train Quanzhou → Guangzhou',
-            travelType: 'pm',
-            title: 'Morning Choice → Afternoon Train to Guangzhou',
-            items: [
-              'Morning: pick either the Old Town temple arc (Yuanmiao 30–40m → Guandi 30–45m → Tianhou 30–45m; ~2–2.5h) OR Mount Qingyuan (~2–2.5h) + West Lake Park (~45m–1h).',
-              'Afternoon (PM): board high-speed train Quanzhou → Guangzhou (only PM travel leg of the trip!).'
-            ],
-            transport: '🚶 Temple arc: 10–15m walk between stops (or 🚕 Qingyuan/West Lake: 15–20m DiDi) · 🚕 Hotel → Quanzhou Stn: DiDi ~20–25m.',
-            tip: 'Look for a faster ~4h afternoon train on Sat Dec 19 when 12306 opens!'
-          }
-        ],
-        pocketSpots: [
-          { zh: '西街 · 开元寺', en: 'West Street & Kaiyuan Temple' },
-          { zh: '清源山 · 西湖公园', en: 'Mount Qingyuan & West Lake Park' },
-          { zh: '关岳庙 · 天后宫', en: 'Guandi Temple & Tianhou Palace' }
-        ]
-      },
-      {
-        id: 'guangzhou',
-        step: 'Stop 4',
-        en: 'Guangzhou',
-        zh: '广州',
-        nights: 3,
-        dates: 'Jan 2 – Jan 4',
-        stay: 'Near Beijing Road / Yuexiu (越秀区 · 北京路)',
-        defaultRate: 54,
-        hotelHint: 'Rezen Select (shortlist)',
-        days: [
-          {
-            date: 'Sat Jan 2',
-            travel: '🚄 Arr PM from Quanzhou',
-            travelType: 'pm',
-            title: 'Arrive Guangzhou & Beijing Road Night Walk',
-            items: [
-              'Check in near Beijing Road / Yuexiu after the afternoon train.',
-              'Easy dinner of Cantonese dim sum / claypot rice & evening stroll past glowing Dafo Temple (大佛寺).'
-            ],
-            transport: '🚇 Metro Line 1/2 (to Gongyuanqian) or 🚕 DiDi ~20–35 min from rail station · 🚶 Beijing Rd & Dafo Temple: 5m walk.',
-            tip: 'Guangzhou now has 3 full nights — plenty of breathing room!'
-          },
-          {
-            date: 'Sun Jan 3',
-            travel: '🛍️ City & Skyline Day',
-            travelType: 'am',
-            title: 'Beijing Road, Tianhe Shopping & Huacheng Square',
-            items: [
-              'Daytime: Beijing Road (~1–1.5h) + Tianhe (天河, ~3–3.5h) clothes & electronics shopping.',
-              'Evening: Huacheng Square (花城广场, ~1.5h) for the lit-up Canton Tower skyline.'
-            ],
-            transport: '🚇 Metro Line 1 (Gongyuanqian → Tiyu Xilu, ~15m) or 🚕 DiDi ~20m · 🚶 Tianhe → Huacheng Sq (~15–20m) · 🚇/🚕 ~20m back.',
-            tip: 'Great day for local Cantonese street snacks and shopping.'
-          },
-          {
-            date: 'Mon Jan 4',
-            travel: '🏮 Old Canton Day',
-            travelType: 'am',
-            title: 'Shamian Island → Yongqing Fang → Lychee Bay → Liurong',
-            items: [
-              'Morning in Liwan (S → N, zero backtracking): leafy Shamian Island (沙面岛, ~1.5h) → walk 10–15m north to Yongqing Fang (永庆坊, ~1.5–2h) → walk 5–10m north to Lychee Bay (荔枝湾, ~1–1.5h).',
-              'Hop Metro Line 1 or DiDi back east to Six Banyan / Liurong Temple (六榕寺, ~45m), then walk back to Beijing Road.'
-            ],
-            transport: '🚇 Metro L1 (Huangsha, ~15m) or 🚕 DiDi ~15m to Shamian · 🚶 Yongqing Fang (10–15m) → 🚶 Lychee Bay (5–10m) · 🚇/🚕 ~12–15m to Liurong Temple → 🚶 10–15m to hotel.',
-            tip: 'Extra night here makes this a relaxed, unhurried full day.'
-          }
-        ],
-        pocketSpots: [
-          { zh: '北京路 · 大佛寺', en: 'Beijing Road & Dafo Temple' },
-          { zh: '沙面岛 · 永庆坊', en: 'Shamian Island & Yongqing Fang (Liwan)' },
-          { zh: '花城广场 · 广州塔', en: 'Huacheng Square & Canton Tower (night view)' }
-        ]
-      },
-      {
-        id: 'shenzhen',
-        step: 'Stop 5',
-        isNew: true,
-        en: 'Shenzhen',
-        zh: '深圳',
-        nights: 1,
-        dates: 'Jan 5 (1 Night)',
-        stay: 'Futian / Huaqiangbei / Nanshan (福田 / 华强北 · TBD)',
-        defaultRate: 85,
-        hotelHint: 'New stop — pick hotel',
-        days: [
-          {
-            date: 'Tue Jan 5',
-            travel: '🚄 AM Train Guangzhou → Shenzhen',
-            travelType: 'am',
-            title: 'Tech Capital, Electronics & Coastal Park',
-            items: [
-              'Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min).',
-              'Idea: Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch.',
-              'Afternoon/evening idea: Shenzhen Bay Park (深圳湾公园) sunset walk or OCT Loft (华侨城创意文化园) (~1.5–2h).'
-            ],
-            transport: '🚇/🚕 Hotel ↔ Huaqiangbei (~10–15m) · 🚇 Metro Line 9/1 or 🚕 DiDi (~20–25m) to Shenzhen Bay Park / OCT Loft · Next AM: 🚇/🚕 10–20m to Futian/SZ North Stn.',
-            tip: '15-day train booking opens Tue Dec 22. Staying near Futian Station makes the Jan 6 AM hop to Hong Kong only ~14 minutes!'
-          }
-        ],
-        pocketSpots: [
-          { zh: '华强北电子市场', en: 'Huaqiangbei Electronics Market' },
-          { zh: '深圳湾公园', en: 'Shenzhen Bay Coastal Park' },
-          { zh: '福田站 / 深圳北站', en: 'Futian / Shenzhen North HSR Station' }
-        ]
-      },
-      {
-        id: 'hongkong',
-        step: 'Stop 6',
-        en: 'Hong Kong',
-        zh: '香港',
-        nights: 3,
-        dates: 'Jan 6 – Jan 9',
-        stay: 'Tsim Sha Tsui (尖沙咀)',
-        defaultRate: 130,
-        hotelHint: 'Empire Kowloon (shortlist)',
-        days: [
-          {
-            date: 'Wed Jan 6',
-            travel: '🚄 AM Train Shenzhen → HK',
-            travelType: 'am',
-            title: 'Cross into Hong Kong & Harbourfront Lights',
-            items: [
-              'Morning high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min; immigration inside West Kowloon).',
-              'Afternoon: settle into Tsim Sha Tsui.',
-              'Evening: TST Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free).'
-            ],
-            transport: '🚕 West Kowloon → TST hotel: 2 taxis/Uber (~5–10m with luggage) or 15–20m walk · 🚶 TST Promenade: 10–15m walk.',
-            tip: 'Buy this train ticket on Wed Dec 23 — it is your required onward-travel proof for the 240h visa-free transit!'
-          },
-          {
-            date: 'Thu Jan 7',
-            travel: '⛴️ Star Ferry & The Peak',
-            travelType: 'am',
-            title: 'Victoria Peak Circle Walk & Kowloon',
-            items: [
-              'Star Ferry to Central → Peak Tram up → Victoria Peak Circle Walk (~3–3.5h total incl. views/lunch).',
-              'Afternoon: Kowloon Park (~1–1.5h) or museums; optional Temple Street Night Market (~1.5h).'
-            ],
-            transport: '🚶 10–15m to Star Ferry → ⛴️ Central → 🚶 15m (or Bus 15C/taxi) to Peak Tram · 🚇 MTR / 🚶 15–20m around Kowloon & Temple St.',
-            tip: 'Classic Hong Kong day — scenic, walkable, and easy for all ages.'
-          },
-          {
-            date: 'Fri Jan 8',
-            travel: '🛍️ Final Shopping Day',
-            travelType: 'am',
-            title: 'Harbour City, K11 MUSEA & Nathan Road',
-            items: [
-              'Clothes & electronics shopping along Harbour City, K11 MUSEA, Nathan & Canton Road.',
-              'Pack up for the early morning flight home.'
-            ],
-            transport: '🚶 All shopping spots 5–15m walk from TST · Sat Jan 9 airport: 🚕 10m to Kowloon Stn + Airport Express (24m), OR A21/A25 bus (45–55m), OR 2 direct taxis (35–40m).',
-            tip: 'Departure note for Sat Jan 9 (CX777 at 09:15): Airport Express leaves from Kowloon Station (not West Kowloon), or take the A21/A25 airport bus.'
-          }
-        ],
-        pocketSpots: [
-          { zh: '尖沙咀星光大道', en: 'Tsim Sha Tsui Promenade & Avenue of Stars' },
-          { zh: '太平山顶 · 天星小轮', en: 'Victoria Peak & Star Ferry' },
-          { zh: '海港城 · 庙街夜市', en: 'Harbour City & Temple Street Night Market' }
-        ]
-      }
-    ];
-
-    const bookings = [
-      { id: 'b2', title: 'Train: Xiamen → Fuzhou (Wed Dec 30 AM)', opens: '2026-12-16', time: '15-day rail drop', channel: '12306 App', urgent: true },
-      { id: 'b3', title: 'Train: Fuzhou → Quanzhou (Fri Jan 1 AM)', opens: '2026-12-18', time: '15-day rail drop', channel: '12306 App', urgent: false },
-      { id: 'b4', title: 'Train: Quanzhou → Guangzhou (Sat Jan 2 PM)', opens: '2026-12-19', time: '15-day rail drop · Pick PM train!', channel: '12306 App', urgent: false },
-      { id: 'b5', title: 'Train: Guangzhou → Shenzhen (Tue Jan 5 AM)', opens: '2026-12-22', time: '15-day rail drop (NEW leg)', channel: '12306 App', urgent: false },
-      { id: 'b6', title: 'Train: Shenzhen → Hong Kong (Wed Jan 6 AM)', opens: '2026-12-23', time: 'Visa-free transit onward proof!', channel: '12306 / MTR', urgent: true }
-    ];
-
+    let cities = [];
+    let bookings = [];
+    let tripMeta = { departureDate: '2026-12-28' };
     let selectedCityId = 'xiamen';
 
     function daysUntil(dateStr) {
@@ -1235,12 +953,30 @@
       unlockApp();
     }
 
-    renderHeroCountdown();
-    renderRouteNodes();
-    renderCityDetail();
-    renderBookings();
-    renderPocketCards();
-    renderBudget();
+    async function loadTripData() {
+      try {
+        const res = await fetch('trip-data.json', { cache: 'no-store' });
+        if (!res.ok) throw new Error('Failed to load trip-data.json');
+        const data = await res.json();
+        tripMeta = data.meta || tripMeta;
+        cities = data.cities || [];
+        bookings = data.bookings || [];
+        if (cities.length && !cities.some(c => c.id === selectedCityId)) {
+          selectedCityId = cities[0].id;
+        }
+        renderHeroCountdown();
+        renderRouteNodes();
+        renderCityDetail();
+        renderBookings();
+        renderPocketCards();
+        renderBudget();
+      } catch (err) {
+        document.getElementById('city-detail').innerHTML =
+          '<p style="color:#c83e2b;font-weight:600;">Could not load trip-data.json. Please refresh or serve via http/https.</p>';
+      }
+    }
+
+    loadTripData();
   </script>
 </body>
 </html>
