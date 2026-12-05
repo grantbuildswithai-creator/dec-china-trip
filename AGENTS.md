@@ -44,7 +44,7 @@ China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dro
 
 ## Open threads
 
-- Hotels: none booked yet; shortlists (best value + safest per original city) are in the sheet's Hotels tab. Update night counts for Xiamen (2), Quanzhou (1), Guangzhou (3), and add Shenzhen (1 night, area TBD). Still to settle: 4 rooms of 2 split, room-only vs breakfast.
+- Hotels: **Xiamen booked — Xiamen Yilu Shuyuan Hotel** (Zhongshan Rd / Siming; Chinese: 厦门一鹿书院酒店 / 厦门驿鹭舒苑酒店, 福建省厦门市思明区恭公路13-2-2号 — verify exact address on booking PDF in Drive). Remaining 5 cities unbooked: Fuzhou (2n), Quanzhou (1n), Guangzhou (3n), Shenzhen (1n, area TBD), Hong Kong (3n). Still to settle: 4 rooms of 2 split, room-only vs breakfast.
 - Train numbers: need exact AM trains for Dec 30, Jan 1, Jan 5, Jan 6 and a **PM** train for Jan 2 Quanzhou→Guangzhou.
 - Sights to trim/add: Xiamen Tue Dec 29 is now set (Gulangyu dropped; south-coast cluster moved to Dec 29); Quanzhou is 1.5 days (Jan 1 PM + Jan 2 AM); Guangzhou gained a full day (3 nights); Shenzhen (Jan 5) needs sights picked.
 - Flight details: both legs recorded (see anchors). Nothing outstanding; the CX777 document itself isn't on file, only its details.

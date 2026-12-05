@@ -16,7 +16,7 @@ Family trip to China after Christmas, planned by Grant Taylor and his sister-in-
 | Depart | Hong Kong, Sat Jan 9, 2027 at 09:15 — CX777 (Cathay Pacific) → Jakarta, arrives 13:20 (HKG T1 → CGK T3), Economy Light |
 | Flights | In: MF868 Xiamen Airlines, Jakarta 13:35 → Xiamen 20:05, Mon Dec 28 (direct, all 8 ticketed). Out: CX777 (above). Booking refs live in the Drive sheet, not here |
 | Entry | 240-hour visa-free transit via Xiamen (US + Indonesian passports eligible). The Shenzhen → Hong Kong train ticket (Jan 6 AM) is the onward-travel proof — buy it Dec 23, before flying |
-| Hotels | None booked yet — 4 options shortlisted per original city (totals for 4 rooms, as checked Nov 19–21; re-verify price, cancellation, passport acceptance, and updated night counts at booking). Best-value picks: Xiamen Melody of Sea · Fuzhou Yue Hotel · Quanzhou Atour Shengshi Plaza · Guangzhou Rezen Select · Shenzhen *(TBD — new stop)* · Hong Kong Empire Kowloon. Full shortlist is in the Drive sheet (Hotels tab). |
+| Hotels | **Xiamen booked:** Xiamen Yilu Shuyuan Hotel (Zhongshan Rd / Siming). Remaining 5 cities not yet booked — shortlists in Drive sheet (Hotels tab); update night counts and add Shenzhen (1 night). |
 
 ## Who's going — 8 people
 
@@ -47,7 +47,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 ## Day by day (sights grouped by neighbourhood)
 
-**Xiamen — 2 nights (Dec 28–29), stay near Zhongshan Road / Siming**
+**Xiamen — 2 nights (Dec 28–29), booked: Xiamen Yilu Shuyuan Hotel (Siming / Zhongshan Rd)**
 - **Mon Dec 28** — Arrive 20:05 (MF868). Evening only: Zhongshan Road, walk and eat.
 - **Tue Dec 29** — South-coast cluster, all on foot: Nanputuo Temple (early) → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island and Xiamen University dropped.)*
 
@@ -89,7 +89,7 @@ China rail (12306) sells **15 days ahead** (travel day counted). All times China
 
 ## Open decisions / to do
 
-- [ ] Hotels — pick one per city from the shortlist in the sheet and book (update night counts for Xiamen 2, Quanzhou 1, Guangzhou 3, and add **Shenzhen 1 night**; 4 rooms of 2 and room-only vs breakfast still to settle)
+- [ ] Hotels — **Xiamen booked (Xiamen Yilu Shuyuan Hotel)**; pick and book remaining 5 cities (Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n)
 - [ ] Pick exact train numbers for the updated dates — especially the **Sat Jan 2 PM** Quanzhou → Guangzhou train and **Jan 5–6** Shenzhen legs
 - [ ] Decide Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
 - [ ] Pick Shenzhen hotel area & Jan 5 sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft)
