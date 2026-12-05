@@ -49,7 +49,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 **Xiamen — 2 nights (Dec 28–29), stay near Zhongshan Road / Siming**
 - **Mon Dec 28** — Arrive 20:05 (MF868). Evening only: Zhongshan Road, walk and eat.
-- **Tue Dec 29** — South-coast cluster, all on foot: Nanputuo Temple (early) → Xiamen University *(maybe, lottery entry — bonus, not a guarantee)* → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island dropped.)*
+- **Tue Dec 29** — South-coast cluster, all on foot: Nanputuo Temple (early) → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village for sunset/dinner. *(Gulangyu Island and Xiamen University dropped.)*
 
 **Fuzhou — 2 nights (Dec 30–31), stay in Gulou, near Sanfang Qixiang**
 - **Wed Dec 30** — **AM** high-speed train Xiamen → Fuzhou *(re-confirm train # for Dec 30)*. Afternoon: Sanfang Qixiang + Yushan / White Pagoda (central cluster). West Lake Park late afternoon.
@@ -84,7 +84,6 @@ China rail (12306) sells **15 days ahead** (travel day counted). All times China
 | Train Quanzhou → Guangzhou (Sat Jan 2 PM) | **Sat Dec 19** | 12306 |
 | Train Guangzhou → Shenzhen (Tue Jan 5 AM) | **Tue Dec 22** | 12306 |
 | Train Shenzhen → Hong Kong (Wed Jan 6 AM) | **Wed Dec 23** | 12306 / MTR — cross-border onward-travel proof for 240h transit |
-| Xiamen University entry (for Tue Dec 29, bonus only) | Register **Sat Dec 26**; lottery draw **Mon Dec 28, 16:00** *(re-verify window)* | University visitor system — passport-holder route unclear; day works without it |
 
 **Prep worth doing now:** register on 12306 with passports and get verified — that makes Dec 16 painless.
 

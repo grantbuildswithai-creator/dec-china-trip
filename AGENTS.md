@@ -40,7 +40,6 @@ When Grant drops new material into the chat (a confirmation, a change from Sherl
 China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dropped.)*
 
 - Trains open: Xiamen→Fuzhou (Dec 30 AM) **Wed Dec 16** · Fuzhou→Quanzhou (Jan 1 AM) **Fri Dec 18** · Quanzhou→Guangzhou (Jan 2 PM) **Sat Dec 19** · Guangzhou→Shenzhen (Jan 5 AM) **Tue Dec 22** · Shenzhen→Hong Kong (Jan 6 AM) **Wed Dec 23** (cross-border may differ — verify on 12306/MTR).
-- Xiamen University (Tue Dec 29, bonus only): register ~**Sat Dec 26**; lottery draw **Mon Dec 28, 16:00** *(re-verify window)*. Day works without it.
 - Prep: 12306 passport registration/verification done ahead of Dec 16.
 
 ## Open threads
@@ -58,4 +57,4 @@ China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dro
 - Nov 13: Booking windows checked — nothing bookable yet; prep items identified.
 - Nov 19: Repo and Drive folder created by Grant; this brief and the README committed as the starting record.
 - Nov 23: Itinerary finalized (Gulangyu in, Qingyuan picked, Hong Kong plan set, TST base). Fujian order switched to geographic (D6522 / D6204 / G1609), then switched back to Fuzhou-first the same day with trains G1654 / D2301 / D3319.
-- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and moved Xiamen's south-coast cluster to Tue Dec 29; 15-day booking windows recalculated.
+- Dec 5: Updated route to add Shenzhen (Jan 5, 1 night) and shift travel dates (Xiamen 2n, Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, Shenzhen 1n, HK 3n); Quanzhou→Guangzhou moved to Jan 2 PM, all other legs AM; dropped Gulangyu Island and Xiamen University, moving Xiamen's south-coast cluster to Tue Dec 29; 15-day booking windows recalculated.
