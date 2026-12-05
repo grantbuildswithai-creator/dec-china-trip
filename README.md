@@ -48,47 +48,47 @@ Mama and Papa are the group's Mandarin speakers, but all the tech — bookings, 
 
 Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightened to 2 nights in Xiamen and 1 night in Quanzhou to give Guangzhou 3 full nights and add a 1-night Shenzhen stop before Hong Kong. All intercity legs are **morning (AM)** except **Quanzhou → Guangzhou on Sat Jan 2**, which is **afternoon (PM)** so you get a morning in Quanzhou before the long rail leg. *(Previous train numbers G1654 / D2301 / D3319 were checked for the old dates; re-confirm exact train numbers for the shifted dates, especially an afternoon train for Quanzhou → Guangzhou on Jan 2.)*
 
-## Day by day (sights grouped by neighbourhood)
+<!-- AUTO-GENERATED-ITINERARY:START -->
+## Day by day (synced from `docs/trip-data.json`)
 
-**Xiamen — 2 nights (Dec 28–29), booked: Xiamen Yilu Shuyuan Hotel (Siming / Zhongshan Rd)**
-- **Mon Dec 28** — Arrive 20:05 (MF868). **DiDi (~25–30 min, 2 cars)** from airport to hotel. Evening: **walk** Zhongshan Road right outside the hotel for dinner/snacks.
-- **Tue Dec 29** — South-coast cluster *(Option B — revisit pacing later)*: **Bashi Market (`八市`)** for local breakfast (~45–60 min, **walk 5–10 min** from hotel) → *(optional quick stop: **DiDi ~10 min** to Huaxin Road old villas)* → **DiDi (~10–15 min)** to Nanputuo Temple (~1 hr) → **walk (~15–20 min)** or **DiDi (~5 min)** to **Shapowei** (harbor, indie shops & lunch, ~2–2.5 hrs) → **DiDi (~6–8 min)** straight to Baicheng Beach *(skips walking back past Nanputuo)* → **walk** Mountain-to-Sea Trail east (~1.5–2 hrs) → Zengcuoan Village for sunset/dinner (~1.5–2 hrs) → **DiDi (~15–20 min)** back to hotel. *(Gulangyu Island and Xiamen University dropped.)*
+**Xiamen (厦门) — 2 nights (Dec 28 – Dec 29), booked: Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · 中山路)**
+- **Mon Dec 28** (✈️ MF868 · Arr 20:05) — **Arrive Xiamen & Late-Night Street Food:** Direct flight Jakarta (13:35) → Xiamen Gaoqi (20:05) on Xiamen Airlines MF868. · 240-hour visa-free transit border inspection at Xiamen airport. · Drop bags near Zhongshan Road (中山路) for a relaxed evening walk and local snacks (~1.5–2h). *Getting around:* 🚕 Airport → Hotel: DiDi ~25–30 min (2 cars for 8) · Evening: walk Zhongshan Rd.
+- **Tue Dec 29** (🥾 South-Coast Cluster) — **Bashi Market Breakfast → Nanputuo → Shapowei → Beach & Zengcuoan:** Start with local breakfast at Bashi Market (八市, ~45–60m — 5–10m walk from hotel!). · DiDi to Nanputuo Temple (南普陀寺, ~1h) — optional quick detour to Huaxin Road (华新路) old villas (~30–45m). · Walk 15–20m (or 5m DiDi) to Shapowei (沙坡尾) for historic harbor views, indie shops & lunch (~2–2.5h). · Take a quick 6–8m DiDi straight to Baicheng Beach (白城沙滩) → walk Mountain-to-Sea Trail east (山海健康步道, ~1.5–2h) → Zengcuoan Village (曾厝垵) for sunset & dinner (~1.5–2h). *Getting around:* 🚶 Hotel → Bashi Market (5–10m) · 🚕 Bashi → Nanputuo (10–15m DiDi) · 🚶 Shapowei (15–20m) · 🚕 Baicheng (6–8m DiDi) · 🚶 Trail → Zengcuoan · 🚕 Hotel (15–20m DiDi).
 
-**Fuzhou — 2 nights (Dec 30–31), stay in Gulou, near Sanfang Qixiang**
-- **Wed Dec 30** — **DiDi** to Xiamen rail station (~15 min to Xiamen Stn / ~35–45 min to Xiamen North) → **AM** high-speed train Xiamen → Fuzhou. **DiDi (~20 min)** or **Metro Line 1** (to Dongjiekou) to hotel. Afternoon (NW → SE, zero backtracking; ~4–5 hrs total): **West Lake Park** (1–1.5 hrs; **DiDi ~8 min** or 20 min walk) → **walk (~15–20 min SE)** to **Sanfang Qixiang** (2–2.5 hrs) → **walk east across street** to **Yushan / White Pagoda** (45 min–1 hr).
-- **Thu Dec 31 (NYE)** — Morning: **DiDi (~15–20 min)** to Fudao Entrance 3 (1.5–2 hrs) → **DiDi (~20–25 min)** to Fuzhou National Forest Park (2–2.5 hrs) → **DiDi (~25–30 min)** back to hotel for afternoon rest. Evening: **DiDi (~10–15 min)** to Shangxiahang (2–2.5 hrs, walkable lantern waterfront), **DiDi** back to hotel.
+**Fuzhou (福州) — 2 nights (Dec 30 – Dec 31), stay: Gulou, near Sanfang Qixiang (鼓楼区 · 三坊七巷)**
+- **Wed Dec 30** (🚄 AM Train Xiamen → Fuzhou) — **West Lake Park → Three Lanes & Seven Alleys → Yushan:** Morning high-speed train from Xiamen to Fuzhou (~1h45). · Afternoon (NW → SE, zero backtracking): start at Fuzhou West Lake Park (西湖公园, ~1–1.5h), stroll SE into Sanfang Qixiang (三坊七巷, ~2–2.5h) historic lanes. · Finish just east across the street at Yushan Hill & White Pagoda (于山白塔, ~45m–1h). *Getting around:* 🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 (Dongjiekou) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.
+- **Thu Dec 31 (NYE)** (🌲 Full Day in Fuzhou) — **Fudao Skywalk, Forest Park & NYE at Shangxiahang:** Morning northern outing: Fudao Entrance 3 elevated forest trail (福道3号口, ~1.5–2h) + Fuzhou National Forest Park (~2–2.5h), then afternoon rest. · New Year’s Eve evening: Shangxiahang (上下杭, ~2–2.5h) lantern-lit canals and local eats. *Getting around:* 🚕 Hotel → Fudao (15–20m DiDi) → Forest Park (20–25m DiDi) → City (25–30m DiDi) · 🚕 Shangxiahang: 10–15m DiDi each way.
 
-**Quanzhou — 1 night (Jan 1), stay in the old city near West Street (Licheng)** *(no metro — walk + DiDi)*
-- **Fri Jan 1** — **DiDi / Metro** to Fuzhou rail station → **AM** high-speed train Fuzhou → Quanzhou. **DiDi (~20–25 min)** from Quanzhou Station to Old City hotel. Afternoon: **walk (5–10 min)** Kaiyuan Temple (1–1.5 hrs) ↔ West Street food & evening stroll (2.5–3 hrs).
-- **Sat Jan 2** — Morning choice before PM train: either **walk** the Old Town temple arc (Yuanmiao 30–40 min → Guandi 30–45 min → Tianhou 30–45 min; ~2–2.5 hrs total) OR **DiDi (~15–20 min)** to Mount Qingyuan (2–2.5 hrs) + West Lake Park (45 min–1 hr). **DiDi (~20–25 min)** to Quanzhou Station for **PM (afternoon)** high-speed train Quanzhou → Guangzhou.
+**Quanzhou (泉州) — 1 night (Jan 1 (1 Night)), stay: Old City near West Street / Licheng (鲤城区 · 西街)**
+- **Fri Jan 1** (🚄 AM Train Fuzhou → Quanzhou) — **Ancient Maritime Silk Road & West Street:** Morning high-speed train Fuzhou → Quanzhou (~1h25). · Afternoon: Kaiyuan Temple (开元寺, ~1–1.5h) with its twin stone pagodas + West Street (西街, ~2.5–3h) food & snacks. *Getting around:* 🚕 Quanzhou Stn → Old City: DiDi ~20–25 min (no metro in Quanzhou) · 🚶 West St ↔ Kaiyuan Temple: 5–10m walk.
+- **Sat Jan 2** (🚄 PM Train Quanzhou → Guangzhou) — **Morning Choice → Afternoon Train to Guangzhou:** Morning: pick either the Old Town temple arc (Yuanmiao 30–40m → Guandi 30–45m → Tianhou 30–45m; ~2–2.5h) OR Mount Qingyuan (~2–2.5h) + West Lake Park (~45m–1h). · Afternoon (PM): board high-speed train Quanzhou → Guangzhou (only PM travel leg of the trip!). *Getting around:* 🚶 Temple arc: 10–15m walk between stops (or 🚕 Qingyuan/West Lake: 15–20m DiDi) · 🚕 Hotel → Quanzhou Stn: DiDi ~20–25m.
 
-**Guangzhou — 3 nights (Jan 2–4), stay near Beijing Road / Yuexiu** *(great Metro + DiDi)*
-- **Sat Jan 2** — Arrive Guangzhou evening; **Metro** (Line 1 from GZ East or Line 2 from GZ South → Gongyuanqian) or **DiDi (~20–35 min)** to hotel. **Walk (5 min)** around Beijing Road & lit-up Dafo Temple for dinner (1.5–2 hrs).
-- **Sun Jan 3** — Beijing Rd daytime (1–1.5 hrs) → **Metro Line 1** (Gongyuanqian → Tiyu Xilu, ~15 min) or **DiDi (~20 min)** to Tianhe shopping & lunch (3–3.5 hrs) → **walk (~15–20 min)** or **DiDi (~10 min)** to Huacheng Square for night skyline (1.5 hrs) → **Metro or DiDi (~20 min)** back.
-- **Mon Jan 4** — Liwan day (S → N, zero backtracking; ~5–6 hrs total): **Metro Line 1** (to Huangsha, ~15 min) or **DiDi (~15 min)** to **Shamian Island** (1.5 hrs) → **walk (~10–15 min)** to **Yongqing Fang** & lunch (1.5–2 hrs) → **walk (~5–10 min)** to **Lychee Bay** (1–1.5 hrs) → **Metro Line 1** or **DiDi (~12–15 min)** to **Liurong Temple** (~45 min) → **walk (~10–15 min)** back to Beijing Rd.
+**Guangzhou (广州) — 3 nights (Jan 2 – Jan 4), stay: Near Beijing Road / Yuexiu (越秀区 · 北京路)**
+- **Sat Jan 2** (🚄 Arr PM from Quanzhou) — **Arrive Guangzhou & Beijing Road Night Walk:** Check in near Beijing Road / Yuexiu after the afternoon train. · Easy dinner of Cantonese dim sum / claypot rice & evening stroll past glowing Dafo Temple (大佛寺, ~1.5–2h). *Getting around:* 🚇 Metro Line 1/2 (to Gongyuanqian) or 🚕 DiDi ~20–35 min from rail station · 🚶 Beijing Rd & Dafo Temple: 5m walk.
+- **Sun Jan 3** (🛍️ City & Skyline Day) — **Beijing Road, Tianhe Shopping & Huacheng Square:** Daytime: Beijing Road (~1–1.5h) + Tianhe (天河, ~3–3.5h) clothes & electronics shopping. · Evening: Huacheng Square (花城广场, ~1.5h) for the lit-up Canton Tower skyline. *Getting around:* 🚇 Metro Line 1 (Gongyuanqian → Tiyu Xilu, ~15m) or 🚕 DiDi ~20m · 🚶 Tianhe → Huacheng Sq (~15–20m) · 🚇/🚕 ~20m back.
+- **Mon Jan 4** (🏮 Old Canton Day) — **Shamian Island → Yongqing Fang → Lychee Bay → Liurong:** Morning in Liwan (S → N, zero backtracking): leafy Shamian Island (沙面岛, ~1.5h) → walk 10–15m north to Yongqing Fang (永庆坊, ~1.5–2h) → walk 5–10m north to Lychee Bay (荔枝湾, ~1–1.5h). · Hop Metro Line 1 or DiDi back east to Six Banyan / Liurong Temple (六榕寺, ~45m), then walk back to Beijing Road. *Getting around:* 🚇 Metro L1 (Huangsha, ~15m) or 🚕 DiDi ~15m to Shamian · 🚶 Yongqing Fang (10–15m) → 🚶 Lychee Bay (5–10m) · 🚇/🚕 ~12–15m to Liurong Temple → 🚶 10–15m to hotel.
 
-**Shenzhen — 1 night (Jan 5), area TBD (Futian / Nanshan / Huaqiangbei)** *(great Metro + DiDi)*
-- **Tue Jan 5** — **Metro or DiDi (~25–35 min)** to Guangzhou station → **AM** high-speed train Guangzhou → Shenzhen. **Metro or DiDi (~10–25 min)** to hotel. Day/evening: **Metro/DiDi (~10–15 min)** to Huaqiangbei electronics & lunch (2.5–3 hrs); **Metro or DiDi (~20–25 min)** to Shenzhen Bay Park sunset walk or OCT Loft (1.5–2 hrs) *(sights & hotel area TBD)*.
+**Shenzhen (深圳) — 1 night (Jan 5 (1 Night)), stay: Futian / Huaqiangbei / Nanshan (福田 / 华强北 · TBD)**
+- **Tue Jan 5** (🚄 AM Train Guangzhou → Shenzhen) — **Tech Capital, Electronics & Coastal Park:** Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min). · Idea: Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch. · Afternoon/evening idea: Shenzhen Bay Park (深圳湾公园) sunset walk or OCT Loft (华侨城创意文化园) (~1.5–2h). *Getting around:* 🚇/🚕 Hotel ↔ Huaqiangbei (~10–15m) · 🚇 Metro Line 9/1 or 🚕 DiDi (~20–25m) to Shenzhen Bay Park / OCT Loft · Next AM: 🚇/🚕 10–20m to Futian/SZ North Stn.
 
-**Hong Kong — 3 nights (Jan 6–8), base Tsim Sha Tsui** *(MTR, Star Ferry, walking & taxis/Uber)*
-- **Wed Jan 6** — **DiDi / Metro (~10–20 min)** to Futian / Shenzhen North Station → **AM** high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min). **2 taxis/Uber (~5–10 min)** with luggage (or 15–20 min walk) to TST hotel. Evening: **walk (~10–15 min)** to TST Promenade / Avenue of Stars + Symphony of Lights at 8:00 PM (1.5–2 hrs).
-- **Thu Jan 7** — **Walk (~10–15 min)** to Star Ferry → ferry to Central → **walk (~15 min)** or **bus 15C/taxi** to Peak Tram → Victoria Peak Circle Walk (3–3.5 hrs total incl. tram/views). Afternoon: **MTR** or **walk (~15–20 min)** around Kowloon Park (1–1.5 hrs); optional Temple Street night market (1.5 hrs).
-- **Fri Jan 8** — Shopping day: Harbour City, K11 MUSEA, Nathan & Canton Road — all **walkable (~5–15 min)** from TST base (4–5 hrs at own pace).
-- **Sat Jan 9** — CX777: Hong Kong 09:15 → Jakarta 13:20 (T1 → T3). **Airport transfer:** **2 taxis/Uber (~10 min)** to Kowloon Station + **Airport Express (~24 min)**, OR **A21/A25 airport bus (~45–55 min)**, OR **2 direct taxis/Uber (~35–40 min)**. *(Airport Express leaves from Kowloon Station, NOT West Kowloon Station.)*
+**Hong Kong (香港) — 3 nights (Jan 6 – Jan 9), stay: Tsim Sha Tsui (尖沙咀)**
+- **Wed Jan 6** (🚄 AM Train Shenzhen → HK) — **Cross into Hong Kong & Harbourfront Lights:** Morning high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min; immigration inside West Kowloon). · Afternoon: settle into Tsim Sha Tsui. · Evening: TST Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free, ~1.5–2h). *Getting around:* 🚕 West Kowloon → TST hotel: 2 taxis/Uber (~5–10m with luggage) or 15–20m walk · 🚶 TST Promenade: 10–15m walk.
+- **Thu Jan 7** (⛴️ Star Ferry & The Peak) — **Victoria Peak Circle Walk & Kowloon:** Star Ferry to Central → Peak Tram up → Victoria Peak Circle Walk (~3–3.5h total incl. views/lunch). · Afternoon: Kowloon Park (~1–1.5h) or museums; optional Temple Street Night Market (~1.5h). *Getting around:* 🚶 10–15m to Star Ferry → ⛴️ Central → 🚶 15m (or Bus 15C/taxi) to Peak Tram · 🚇 MTR / 🚶 15–20m around Kowloon & Temple St.
+- **Fri Jan 8** (🛍️ Final Shopping Day) — **Harbour City, K11 MUSEA & Nathan Road:** Clothes & electronics shopping along Harbour City, K11 MUSEA, Nathan & Canton Road (~4–5h at own pace). · Pack up for the early morning flight home. *Getting around:* 🚶 All shopping spots 5–15m walk from TST · Sat Jan 9 airport: 🚕 10m to Kowloon Stn + Airport Express (24m), OR A21/A25 bus (45–55m), OR 2 direct taxis (35–40m).
+
+## Booking windows (synced from `docs/trip-data.json`)
+
+| Booking | Opens | Notes / Channel |
+|---|---|---|
+| Hong Kong Peak Tram (for Thu Jan 7) | **2026-12-08** | 30 days ahead · official webstore only — webstore.thepeak.com.hk |
+| Train: Xiamen → Fuzhou (Wed Dec 30 AM) | **2026-12-16** | 15-day rail drop — 12306 App |
+| Train: Fuzhou → Quanzhou (Fri Jan 1 AM) | **2026-12-18** | 15-day rail drop — 12306 App |
+| Train: Quanzhou → Guangzhou (Sat Jan 2 PM) | **2026-12-19** | 15-day rail drop · Pick PM train! — 12306 App |
+| Train: Guangzhou → Shenzhen (Tue Jan 5 AM) | **2026-12-22** | 15-day rail drop (NEW leg) — 12306 App |
+| Train: Shenzhen → Hong Kong (Wed Jan 6 AM) | **2026-12-23** | Visa-free transit onward proof! — 12306 / MTR |
 
 *(Stop durations are rough estimates for a group of 8 — open to review with the family.)*
-
-## Booking windows (updated Dec 5, 2026)
-
-China rail (12306) sells **15 days ahead** (travel day counted). All times China time. *(Gulangyu ferry dropped.)*
-
-| Booking | Opens | How |
-|---|---|---|
-| Train Xiamen → Fuzhou (Wed Dec 30 AM) | **Wed Dec 16** | 12306 |
-| Train Fuzhou → Quanzhou (Fri Jan 1 AM) | **Fri Dec 18** | 12306 |
-| Train Quanzhou → Guangzhou (Sat Jan 2 PM) | **Sat Dec 19** | 12306 |
-| Train Guangzhou → Shenzhen (Tue Jan 5 AM) | **Tue Dec 22** | 12306 |
-| Train Shenzhen → Hong Kong (Wed Jan 6 AM) | **Wed Dec 23** | 12306 / MTR — cross-border onward-travel proof for 240h transit |
+<!-- AUTO-GENERATED-ITINERARY:END -->
 
 **Prep worth doing now:** register on 12306 with passports and get verified — that makes Dec 16 painless.
 
