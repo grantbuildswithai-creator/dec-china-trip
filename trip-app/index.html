@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>December China Trip · Dec 28, 2026 – Jan 9, 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbf8f3;
+      --surface: #ffffff;
+      --surface-soft: #f4efe6;
+      --ink: #1e242b;
+      --muted: #5f6b76;
+      --accent: #c83e2b;
+      --accent-soft: #fcebe8;
+      --teal: #175c63;
+      --teal-soft: #e6f2f3;
+      --gold: #c98a2c;
+      --gold-soft: #fbf3e4;
+      --border: #e7dfd3;
+      --shadow: 0 10px 30px rgba(24, 34, 44, 0.07);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans SC', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background: linear-gradient(135deg, #103b42 0%, #1d5760 50%, #9b3324 100%);
+      color: #fff;
+    }
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.82;
+      transition: transform 0.8s ease;
+    }
+    .hero:hover .hero-img { transform: scale(1.02); }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 36, 44, 0.25) 0%, rgba(16, 36, 44, 0.86) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 42px 24px 36px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.16);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.24);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+    .hero-sub {
+      font-size: 16px;
+      color: rgba(255,255,255,0.9);
+      max-width: 640px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .stat-pill {
+      background: rgba(255,255,255,0.14);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 12px 18px;
+      border-radius: 14px;
+      text-align: center;
+      min-width: 104px;
+    }
+    .stat-pill .num {
+      font-size: 22px;
+      font-weight: 700;
+      display: block;
+      line-height: 1.1;
+    }
+    .stat-pill .lbl {
+      font-size: 12px;
+      opacity: 0.85;
+    }
+
+    /* Sticky Nav */
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(251, 248, 243, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+    .tab-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+    .tab-btn:hover { background: var(--surface-soft); color: var(--ink); }
+    .tab-btn.active {
+      background: var(--teal);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(23, 92, 99, 0.24);
+    }
+    .print-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .print-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 24px 80px;
+    }
+    .panel { display: none; animation: fadeIn 0.28s ease; }
+    .panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Route Strip */
+    .route-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+    }
+    .route-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .route-header h2 { font-size: 18px; font-weight: 700; }
+    .route-nodes {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      position: relative;
+    }
+    @media (max-width: 860px) {
+      .route-nodes { grid-template-columns: repeat(2, 1fr); }
+    }
+    .city-node {
+      border: 2px solid var(--border);
+      background: var(--bg);
+      border-radius: 14px;
+      padding: 14px 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: left;
+      position: relative;
+    }
+    .city-node:hover { border-color: var(--teal); transform: translateY(-2px); }
+    .city-node.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: 0 6px 18px rgba(200, 62, 43, 0.14);
+    }
+    .city-node .step-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal);
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .city-node .city-en { font-size: 16px; font-weight: 700; }
+    .city-node .city-zh { font-family: 'Noto Sans SC', sans-serif; font-size: 13px; color: var(--muted); }
+    .city-node .city-dates { font-size: 12px; font-weight: 600; color: var(--accent); margin-top: 6px; }
+    .badge-new {
+      background: var(--gold);
+      color: #fff;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 999px;
+    }
+
+    /* Day Grid */
+    .city-detail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .city-detail-header h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+    }
+    .city-detail-header .zh-big {
+      font-family: 'Noto Sans SC', sans-serif;
+      color: var(--accent);
+      margin-left: 8px;
+      font-size: 22px;
+    }
+    .stay-pill {
+      background: var(--teal-soft);
+      color: var(--teal);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .day-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .day-date {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .travel-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: #935f12;
+    }
+    .travel-pill.pm { background: var(--accent-soft); color: var(--accent); }
+    .day-title { font-size: 18px; font-weight: 700; }
+    .day-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .day-list li {
+      padding-left: 20px;
+      position: relative;
+      font-size: 14px;
+      color: #36414c;
+    }
+    .day-list li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: 700;
+      position: absolute;
+      left: 5px;
+    }
+    .day-tip {
+      margin-top: auto;
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Countdown Dashboard */
+    .alert-banner {
+      background: linear-gradient(135deg, #175c63, #0f3f45);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .booking-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+    }
+    .booking-card.urgent { border-left: 5px solid var(--accent); }
+    .booking-card.done { opacity: 0.65; background: #f6f8f6; }
+    .booking-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .days-left {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .booking-meta { font-size: 13px; color: var(--muted); }
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .check-row input { width: 17px; height: 17px; accent-color: var(--teal); cursor: pointer; }
+
+    /* Mama & Papa Cards */
+    .mp-intro {
+      background: var(--gold-soft);
+      border: 1px solid #ecd6ae;
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .pocket-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .pocket-card {
+      background: #fff;
+      border: 2px solid #222;
+      border-radius: 16px;
+      padding: 20px;
+      break-inside: avoid;
+    }
+    .pocket-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .pocket-zh-title {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .pocket-en-sub { font-size: 14px; font-weight: 700; color: var(--ink); }
+    .pocket-row { margin-bottom: 10px; font-size: 15px; }
+    .pocket-row .zh { font-family: 'Noto Sans SC', sans-serif; font-size: 18px; font-weight: 600; display: block; }
+    .pocket-row .en { font-size: 13px; color: var(--muted); }
+    .pocket-hotel-box {
+      border: 1.5px dashed #888;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 12px;
+      font-size: 13px;
+      background: #fafafa;
+    }
+
+    /* Budget Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 860px) { .calc-grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .hotel-row {
+      display: grid;
+      grid-template-columns: 1.4fr 0.7fr 1fr;
+      gap: 10px;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .hotel-row:last-child { border-bottom: none; }
+    .hotel-row input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .summary-big {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--teal);
+      margin: 8px 0 4px;
+    }
+    .group-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .chip {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Print Styles for Mama & Papa Cards */
+    @media print {
+      .hero, .nav-bar, .mp-intro, #tab-itinerary, #tab-bookings, #tab-budget { display: none !important; }
+      #tab-cards { display: block !important; }
+      body { background: #fff; }
+      .container { padding: 0; max-width: 100%; }
+      .pocket-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .pocket-card { box-shadow: none; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img src="assets/hero-china-trip.jpg" alt="December China Trip Illustration" class="hero-img" onerror="this.style.display='none'" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div>
+        <div class="hero-badge">🚄 Updated Dec 5, 2026 · 8 Travellers · 6 Cities</div>
+        <h1>December China Trip</h1>
+        <p class="hero-sub">Mon Dec 28, 2026 – Sat Jan 9, 2027 · Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill"><span class="num" id="trip-countdown">--</span><span class="lbl">Days to Takeoff</span></div>
+        <div class="stat-pill"><span class="num">12</span><span class="lbl">Nights</span></div>
+        <div class="stat-pill"><span class="num">6</span><span class="lbl">Cities</span></div>
+        <div class="stat-pill"><span class="num">8</span><span class="lbl">Family</span></div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="itinerary">🗺️ Route &amp; Day Plan</button>
+        <button class="tab-btn" data-tab="bookings">⏰ Booking Windows</button>
+        <button class="tab-btn" data-tab="cards">🧧 Kiddo Cards</button>
+        <button class="tab-btn" data-tab="budget">🏨 Hotels &amp; 4-Room Split</button>
+      </div>
+      <button class="print-btn" onclick="openAndPrintCards()">🖨️ Print Kiddo Cards</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: ITINERARY -->
+    <section id="tab-itinerary" class="panel active">
+      <div class="route-card">
+        <div class="route-header">
+          <h2>Interactive 6-City Rail Route (Click any city)</h2>
+          <span style="font-size:13px;color:var(--muted);">All intercity trains in the <strong>AM</strong> except Quanzhou → Guangzhou (<strong>Sat Jan 2 PM</strong>)</span>
+        </div>
+        <div class="route-nodes" id="route-nodes"></div>
+      </div>
+
+      <div id="city-detail"></div>
+    </section>
+
+    <!-- TAB 2: BOOKING WINDOWS -->
+    <section id="tab-bookings" class="panel">
+      <div class="alert-banner">
+        <div>
+          <h2 style="font-size:20px;margin-bottom:4px;">🛂 240-Hour Visa-Free Transit Reminder</h2>
+          <p style="font-size:14px;opacity:0.92;">Clock runs Dec 29 00:00 → Jan 8 00:00 (exiting Jan 6 AM is comfortably inside). Your <strong>Shenzhen → Hong Kong</strong> train ticket (opens <strong>Wed Dec 23</strong>) is your onward-travel proof at Jakarta check-in.</p>
+        </div>
+        <div style="font-size:13px;background:rgba(255,255,255,0.16);padding:10px 14px;border-radius:12px;">
+          <strong>Prep before Dec 16:</strong><br/>12306 passport verification (no Gulangyu ferry needed!)
+        </div>
+      </div>
+      <div class="countdown-grid" id="booking-grid"></div>
+    </section>
+
+    <!-- TAB 3: KIDDO CARDS -->
+    <section id="tab-cards" class="panel">
+      <div class="mp-intro">
+        <div>
+          <h2 style="font-size:20px;margin-bottom:4px;">🧧 Printable Kiddo Cards</h2>
+          <p style="font-size:14px;color:#5c4a2a;">Big Chinese characters + English for taxis, landmarks, and hotel addresses whenever anyone splits up from Mama &amp; Papa. Hit Print for clean 2-up pocket cards.</p>
+        </div>
+        <button class="print-btn" onclick="window.print()">🖨️ Print All 6 Kiddo Cards</button>
+      </div>
+      <div class="pocket-grid" id="pocket-grid"></div>
+    </section>
+
+    <!-- TAB 4: HOTELS & 4-ROOM SPLIT -->
+    <section id="tab-budget" class="panel">
+      <div class="calc-grid">
+        <div class="card">
+          <h2 style="font-size:20px;margin-bottom:6px;">🏨 4-Room Hotel Budget Estimator</h2>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Adjust the nightly per-room USD rate as you lock in hotels for the updated night counts (4 rooms of 2). Shenzhen is ready for your pick!</p>
+          <div id="hotel-rows"></div>
+        </div>
+        <div class="card">
+          <h2 style="font-size:20px;margin-bottom:6px;">💰 Estimated Lodging Total</h2>
+          <div class="summary-big" id="grand-total">$0</div>
+          <p style="font-size:14px;color:var(--muted);" id="per-room-split"></p>
+          <p style="font-size:14px;color:var(--muted);margin-top:4px;" id="per-person-split"></p>
+          <hr style="border:none;border-top:1px solid var(--border);margin:18px 0;" />
+          <h3 style="font-size:15px;margin-bottom:8px;">👨‍👩‍👧‍👦 The Crew (8 Travellers · 4 Rooms)</h3>
+          <div class="group-chips">
+            <span class="chip">Grant &amp; Silvy</span>
+            <span class="chip">Hannah (16) &amp; Reid (15)</span>
+            <span class="chip">Mama &amp; Papa (72)</span>
+            <span class="chip">Sherly (48) &amp; Dewi (44)</span>
+          </div>
+          <p style="font-size:12px;color:var(--muted);margin-top:16px;">⚠️ Public repo reminder: keep confirmation numbers, PNRs, and passport details in the private Google Drive folder only.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const cities = [
+      {
+        id: 'xiamen',
+        step: 'Stop 1',
+        en: 'Xiamen',
+        zh: '厦门',
+        nights: 2,
+        dates: 'Dec 28 – Dec 29',
+        stay: 'Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · 中山路)',
+        hotelBooked: true,
+        hotelAddressZh: '厦门一鹿书院酒店 · 福建省厦门市思明区恭公路13-2-2号',
+        hotelAddressEn: 'Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gonggong Rd, Siming · verify on booking)',
+        defaultRate: 87,
+        hotelHint: 'Booked: Xiamen Yilu Shuyuan Hotel',
+        days: [
+          {
+            date: 'Mon Dec 28',
+            travel: '✈️ MF868 · Arr 20:05',
+            travelType: 'am',
+            title: 'Arrive Xiamen & Late-Night Street Food',
+            items: [
+              'Direct flight Jakarta (13:35) → Xiamen Gaoqi (20:05) on Xiamen Airlines MF868.',
+              '240-hour visa-free transit border inspection at Xiamen airport.',
+              'Drop bags near Zhongshan Road (中山路) for a relaxed evening walk and local snacks.'
+            ],
+            tip: 'Keep your Jan 6 Shenzhen → Hong Kong train ticket + CX777 flight printout handy for border inspection.'
+          },
+          {
+            date: 'Tue Dec 29',
+            travel: '🥾 South-Coast Cluster',
+            travelType: 'am',
+            title: 'Nanputuo Temple, Baicheng Beach, Mountain-to-Sea Trail & Zengcuoan',
+            items: [
+              'All on foot: start early at Nanputuo Temple (南普陀寺).',
+              'Walk Baicheng Beach (白城沙滩) → Mountain-to-Sea Trail east (山海健康步道) → Zengcuoan Village (曾厝垵) for sunset & local street food.'
+            ],
+            tip: 'Gulangyu Island dropped — no ferry booking needed! Enjoy a full, unhurried coastal walking day.'
+          }
+        ],
+        pocketSpots: [
+          { zh: '中山路步行街', en: 'Zhongshan Road Pedestrian Street (food & clothes)' },
+          { zh: '南普陀寺 · 白城沙滩', en: 'Nanputuo Temple & Baicheng Beach' },
+          { zh: '山海健康步道 · 曾厝垵', en: 'Mountain-to-Sea Trail & Zengcuoan Food Village' }
+        ]
+      },
+      {
+        id: 'fuzhou',
+        step: 'Stop 2',
+        en: 'Fuzhou',
+        zh: '福州',
+        nights: 2,
+        dates: 'Dec 30 – Dec 31',
+        stay: 'Gulou, near Sanfang Qixiang (鼓楼区 · 三坊七巷)',
+        defaultRate: 76,
+        hotelHint: 'Fuzhou Yue Hotel (shortlist)',
+        days: [
+          {
+            date: 'Wed Dec 30',
+            travel: '🚄 AM Train Xiamen → Fuzhou',
+            travelType: 'am',
+            title: 'Three Lanes & Seven Alleys + West Lake',
+            items: [
+              'Morning high-speed train from Xiamen to Fuzhou (~1h45).',
+              'Afternoon: Sanfang Qixiang (三坊七巷) historic lanes + Yushan / White Pagoda (于山白塔).',
+              'Late afternoon stroll around Fuzhou West Lake Park (西湖公园).'
+            ],
+            tip: '15-day train booking opens Wed Dec 16 on 12306.'
+          },
+          {
+            date: 'Thu Dec 31 (NYE)',
+            travel: '🌲 Full Day in Fuzhou',
+            travelType: 'am',
+            title: 'Fudao Skywalk, Forest Park & NYE at Shangxiahang',
+            items: [
+              'Morning northern outing: Fudao Entrance 3 elevated forest trail (福道3号口) + Fuzhou National Forest Park.',
+              'New Year’s Eve evening: Shangxiahang (上下杭) lantern-lit canals and local eats.'
+            ],
+            tip: 'Great walking day — everyone handles trails well and Fudao has gentle boardwalk grades.'
+          }
+        ],
+        pocketSpots: [
+          { zh: '三坊七巷', en: 'Sanfang Qixiang Historic District' },
+          { zh: '福道3号口 · 福州国家森林公园', en: 'Fudao Skywalk Entrance 3 & Forest Park' },
+          { zh: '上下杭', en: 'Shangxiahang Historic Waterfront (NYE evening)' }
+        ]
+      },
+      {
+        id: 'quanzhou',
+        step: 'Stop 3',
+        en: 'Quanzhou',
+        zh: '泉州',
+        nights: 1,
+        dates: 'Jan 1 (1 Night)',
+        stay: 'Old City near West Street / Licheng (鲤城区 · 西街)',
+        defaultRate: 99,
+        hotelHint: 'Atour Shengshi Plaza (shortlist)',
+        days: [
+          {
+            date: 'Fri Jan 1',
+            travel: '🚄 AM Train Fuzhou → Quanzhou',
+            travelType: 'am',
+            title: 'Ancient Maritime Silk Road & West Street',
+            items: [
+              'Morning high-speed train Fuzhou → Quanzhou (~1h25).',
+              'Afternoon: Kaiyuan Temple (开元寺) with its twin stone pagodas + West Street (西街) food & snacks.'
+            ],
+            tip: '15-day train booking opens Fri Dec 18 on 12306.'
+          },
+          {
+            date: 'Sat Jan 2',
+            travel: '🚄 PM Train Quanzhou → Guangzhou',
+            travelType: 'pm',
+            title: 'Morning Choice → Afternoon Train to Guangzhou',
+            items: [
+              'Morning: pick either the Old Town temple arc (Yuanmiao → Guandi → Tianhou) OR Mount Qingyuan + West Lake Park.',
+              'Afternoon (PM): board high-speed train Quanzhou → Guangzhou (only PM travel leg of the trip!).'
+            ],
+            tip: 'Look for a faster ~4h afternoon train on Sat Dec 19 when 12306 opens!'
+          }
+        ],
+        pocketSpots: [
+          { zh: '西街 · 开元寺', en: 'West Street & Kaiyuan Temple' },
+          { zh: '清源山 · 西湖公园', en: 'Mount Qingyuan & West Lake Park' },
+          { zh: '关岳庙 · 天后宫', en: 'Guandi Temple & Tianhou Palace' }
+        ]
+      },
+      {
+        id: 'guangzhou',
+        step: 'Stop 4',
+        en: 'Guangzhou',
+        zh: '广州',
+        nights: 3,
+        dates: 'Jan 2 – Jan 4',
+        stay: 'Near Beijing Road / Yuexiu (越秀区 · 北京路)',
+        defaultRate: 54,
+        hotelHint: 'Rezen Select (shortlist)',
+        days: [
+          {
+            date: 'Sat Jan 2',
+            travel: '🚄 Arr PM from Quanzhou',
+            travelType: 'pm',
+            title: 'Arrive Guangzhou & Beijing Road Night Walk',
+            items: [
+              'Check in near Beijing Road / Yuexiu after the afternoon train.',
+              'Easy dinner of Cantonese dim sum / claypot rice & evening stroll past glowing Dafo Temple (大佛寺).'
+            ],
+            tip: 'Guangzhou now has 3 full nights — plenty of breathing room!'
+          },
+          {
+            date: 'Sun Jan 3',
+            travel: '🛍️ City & Skyline Day',
+            travelType: 'am',
+            title: 'Beijing Road, Tianhe Shopping & Huacheng Square',
+            items: [
+              'Daytime: Beijing Road + Tianhe (天河) clothes & electronics shopping.',
+              'Evening: Huacheng Square (花城广场) for the lit-up Canton Tower skyline.'
+            ],
+            tip: 'Great day for local Cantonese street snacks and shopping.'
+          },
+          {
+            date: 'Mon Jan 4',
+            travel: '🏮 Old Canton Day',
+            travelType: 'am',
+            title: 'Shamian Island, Lychee Bay & Yongqing Fang',
+            items: [
+              'Morning in Liwan: leafy Shamian Island (沙面岛) → Lychee Bay (荔枝湾) → Yongqing Fang (永庆坊).',
+              'Stop by Six Banyan Temple / Liurong Temple (六榕寺) on the way back toward Beijing Road.'
+            ],
+            tip: 'Extra night here makes this a relaxed, unhurried full day.'
+          }
+        ],
+        pocketSpots: [
+          { zh: '北京路 · 大佛寺', en: 'Beijing Road & Dafo Temple' },
+          { zh: '沙面岛 · 永庆坊', en: 'Shamian Island & Yongqing Fang (Liwan)' },
+          { zh: '花城广场 · 广州塔', en: 'Huacheng Square & Canton Tower (night view)' }
+        ]
+      },
+      {
+        id: 'shenzhen',
+        step: 'Stop 5',
+        isNew: true,
+        en: 'Shenzhen',
+        zh: '深圳',
+        nights: 1,
+        dates: 'Jan 5 (1 Night)',
+        stay: 'Futian / Huaqiangbei / Nanshan (福田 / 华强北 · TBD)',
+        defaultRate: 85,
+        hotelHint: 'New stop — pick hotel',
+        days: [
+          {
+            date: 'Tue Jan 5',
+            travel: '🚄 AM Train Guangzhou → Shenzhen',
+            travelType: 'am',
+            title: 'Tech Capital, Electronics & Coastal Park',
+            items: [
+              'Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min).',
+              'Idea: Huaqiangbei (华强北) world-famous electronics markets + clothes shopping.',
+              'Afternoon/evening idea: Shenzhen Bay Park (深圳湾公园) sunset walk or OCT Loft (华侨城创意文化园).'
+            ],
+            tip: '15-day train booking opens Tue Dec 22. Staying near Futian Station makes the Jan 6 AM hop to Hong Kong only ~14 minutes!'
+          }
+        ],
+        pocketSpots: [
+          { zh: '华强北电子市场', en: 'Huaqiangbei Electronics Market' },
+          { zh: '深圳湾公园', en: 'Shenzhen Bay Coastal Park' },
+          { zh: '福田站 / 深圳北站', en: 'Futian / Shenzhen North HSR Station' }
+        ]
+      },
+      {
+        id: 'hongkong',
+        step: 'Stop 6',
+        en: 'Hong Kong',
+        zh: '香港',
+        nights: 3,
+        dates: 'Jan 6 – Jan 9',
+        stay: 'Tsim Sha Tsui (尖沙咀)',
+        defaultRate: 130,
+        hotelHint: 'Empire Kowloon (shortlist)',
+        days: [
+          {
+            date: 'Wed Jan 6',
+            travel: '🚄 AM Train Shenzhen → HK',
+            travelType: 'am',
+            title: 'Cross into Hong Kong & Harbourfront Lights',
+            items: [
+              'Morning high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min; immigration inside West Kowloon).',
+              'Afternoon: settle into Tsim Sha Tsui.',
+              'Evening: TST Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free).'
+            ],
+            tip: 'Buy this train ticket on Wed Dec 23 — it is your required onward-travel proof for the 240h visa-free transit!'
+          },
+          {
+            date: 'Thu Jan 7',
+            travel: '⛴️ Star Ferry & The Peak',
+            travelType: 'am',
+            title: 'Victoria Peak Circle Walk & Kowloon',
+            items: [
+              'Star Ferry to Central → Peak Tram up → Victoria Peak Circle Walk (3.5 km, ~1 hr, easy views).',
+              'Afternoon: Kowloon Park or museums; optional Temple Street Night Market.'
+            ],
+            tip: 'Classic Hong Kong day — scenic, walkable, and easy for all ages.'
+          },
+          {
+            date: 'Fri Jan 8',
+            travel: '🛍️ Final Shopping Day',
+            travelType: 'am',
+            title: 'Harbour City, K11 MUSEA & Nathan Road',
+            items: [
+              'Clothes & electronics shopping along Harbour City, K11 MUSEA, Nathan & Canton Road.',
+              'Pack up for the early morning flight home.'
+            ],
+            tip: 'Departure note for Sat Jan 9 (CX777 at 09:15): Airport Express leaves from Kowloon Station (not West Kowloon), or take the A21/A25 airport bus.'
+          }
+        ],
+        pocketSpots: [
+          { zh: '尖沙咀星光大道', en: 'Tsim Sha Tsui Promenade & Avenue of Stars' },
+          { zh: '太平山顶 · 天星小轮', en: 'Victoria Peak & Star Ferry' },
+          { zh: '海港城 · 庙街夜市', en: 'Harbour City & Temple Street Night Market' }
+        ]
+      }
+    ];
+
+    const bookings = [
+      { id: 'b2', title: 'Train: Xiamen → Fuzhou (Wed Dec 30 AM)', opens: '2026-12-16', time: '15-day rail drop', channel: '12306 App', urgent: true },
+      { id: 'b3', title: 'Train: Fuzhou → Quanzhou (Fri Jan 1 AM)', opens: '2026-12-18', time: '15-day rail drop', channel: '12306 App', urgent: false },
+      { id: 'b4', title: 'Train: Quanzhou → Guangzhou (Sat Jan 2 PM)', opens: '2026-12-19', time: '15-day rail drop · Pick PM train!', channel: '12306 App', urgent: false },
+      { id: 'b5', title: 'Train: Guangzhou → Shenzhen (Tue Jan 5 AM)', opens: '2026-12-22', time: '15-day rail drop (NEW leg)', channel: '12306 App', urgent: false },
+      { id: 'b6', title: 'Train: Shenzhen → Hong Kong (Wed Jan 6 AM)', opens: '2026-12-23', time: 'Visa-free transit onward proof!', channel: '12306 / MTR', urgent: true }
+    ];
+
+    let selectedCityId = 'xiamen';
+
+    function daysUntil(dateStr) {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const target = new Date(dateStr + 'T00:00:00');
+      return Math.round((target - today) / (1000 * 60 * 60 * 24));
+    }
+
+    function renderHeroCountdown() {
+      const d = daysUntil('2026-12-28');
+      document.getElementById('trip-countdown').textContent = d > 0 ? d : 'Now!';
+    }
+
+    function renderRouteNodes() {
+      const container = document.getElementById('route-nodes');
+      container.innerHTML = cities.map(c => `
+        <button class="city-node ${c.id === selectedCityId ? 'selected' : ''}" onclick="selectCity('${c.id}')">
+          <div class="step-tag">
+            <span>${c.step} · ${c.nights}N</span>
+            ${c.isNew ? '<span class="badge-new">NEW</span>' : ''}
+          </div>
+          <div class="city-en">${c.en}</div>
+          <div class="city-zh">${c.zh}</div>
+          <div class="city-dates">${c.dates}</div>
+        </button>
+      `).join('');
+    }
+
+    function selectCity(id) {
+      selectedCityId = id;
+      renderRouteNodes();
+      renderCityDetail();
+    }
+
+    function renderCityDetail() {
+      const c = cities.find(x => x.id === selectedCityId);
+      const detail = document.getElementById('city-detail');
+      detail.innerHTML = `
+        <div class="city-detail-header">
+          <div>
+            <h3>${c.en} <span class="zh-big">${c.zh}</span></h3>
+            <p style="font-size:14px;color:var(--muted);">${c.dates} · ${c.nights} night${c.nights > 1 ? 's' : ''}</p>
+          </div>
+          <div class="stay-pill">🏨 Base: ${c.stay}</div>
+        </div>
+        <div class="days-grid">
+          ${c.days.map(d => `
+            <article class="day-card">
+              <div class="day-top">
+                <span class="day-date">${d.date}</span>
+                <span class="travel-pill ${d.travelType === 'pm' ? 'pm' : ''}">${d.travel}</span>
+              </div>
+              <h4 class="day-title">${d.title}</h4>
+              <ul class="day-list">
+                ${d.items.map(i => `<li>${i}</li>`).join('')}
+              </ul>
+              <div class="day-tip">💡 ${d.tip}</div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderBookings() {
+      const saved = JSON.parse(localStorage.getItem('china_bookings_done') || '{}');
+      const grid = document.getElementById('booking-grid');
+      grid.innerHTML = bookings.map(b => {
+        const d = daysUntil(b.opens);
+        const label = d > 0 ? `In ${d} day${d === 1 ? '' : 's'}` : (d === 0 ? 'OPENS TODAY!' : 'Window Open');
+        const isDone = !!saved[b.id];
+        return `
+          <div class="booking-card ${b.urgent ? 'urgent' : ''} ${isDone ? 'done' : ''}">
+            <div class="booking-top">
+              <strong style="font-size:16px;">${b.title}</strong>
+              <span class="days-left">${label}</span>
+            </div>
+            <div class="booking-meta">
+              <div>📅 Opens: <strong>${b.opens}</strong> (${b.time})</div>
+              <div>📱 Via: ${b.channel}</div>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleBooking('${b.id}', this.checked)" />
+              <span>${isDone ? 'Booked & saved to Drive!' : 'Mark as booked'}</span>
+            </label>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleBooking(id, checked) {
+      const saved = JSON.parse(localStorage.getItem('china_bookings_done') || '{}');
+      saved[id] = checked;
+      localStorage.setItem('china_bookings_done', JSON.stringify(saved));
+      renderBookings();
+    }
+
+    function renderPocketCards() {
+      const grid = document.getElementById('pocket-grid');
+      grid.innerHTML = cities.map(c => `
+        <div class="pocket-card">
+          <div class="pocket-head">
+            <span class="pocket-zh-title">${c.zh}</span>
+            <span class="pocket-en-sub">${c.en} · ${c.dates}</span>
+          </div>
+          ${c.pocketSpots.map(s => `
+            <div class="pocket-row">
+              <span class="zh">📍 ${s.zh}</span>
+              <span class="en">${s.en}</span>
+            </div>
+          `).join('')}
+          <div class="pocket-hotel-box" style="${c.hotelBooked ? 'border-style:solid;border-color:var(--teal);background:var(--teal-soft);' : ''}">
+            ${c.hotelBooked
+              ? `<strong>🏨 酒店地址 (Booked Hotel):</strong><br/><span style="font-family:'Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:var(--ink);">${c.hotelAddressZh}</span><br/><span style="color:#445;font-size:12px;">${c.hotelAddressEn}</span>`
+              : `<strong>酒店地址 (Hotel Area):</strong> ${c.stay}<br/><span style="color:#666;">Write exact Chinese hotel address here once booked.</span>`
+            }
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderBudget() {
+      const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
+      const rows = document.getElementById('hotel-rows');
+      rows.innerHTML = cities.map(c => {
+        const rate = savedRates[c.id] ?? c.defaultRate;
+        return `
+          <div class="hotel-row">
+            <div>
+              <strong>${c.en} (${c.zh})</strong>
+              <div style="font-size:12px;color:var(--muted);">${c.hotelHint}</div>
+            </div>
+            <div style="font-size:13px;font-weight:600;color:var(--teal);">${c.nights}N × 4 rms</div>
+            <div>
+              <input type="number" min="0" step="5" value="${rate}" oninput="updateRate('${c.id}', this.value)" aria-label="${c.en} nightly rate per room" />
+              <div style="font-size:11px;color:var(--muted);margin-top:2px;">USD / room / night</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      recalcTotal();
+    }
+
+    function updateRate(id, val) {
+      const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
+      savedRates[id] = Number(val) || 0;
+      localStorage.setItem('china_hotel_rates', JSON.stringify(savedRates));
+      recalcTotal();
+    }
+
+    function recalcTotal() {
+      const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
+      const total = cities.reduce((sum, c) => {
+        const rate = savedRates[c.id] ?? c.defaultRate;
+        return sum + (rate * 4 * c.nights);
+      }, 0);
+      document.getElementById('grand-total').textContent = '$' + total.toLocaleString();
+      document.getElementById('per-room-split').textContent = `≈ $${Math.round(total / 4).toLocaleString()} per room (12 nights)`;
+      document.getElementById('per-person-split').textContent = `≈ $${Math.round(total / 8).toLocaleString()} per person (all 8 travellers)`;
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tabName));
+    }
+
+    function openAndPrintCards() {
+      switchTab('cards');
+      setTimeout(() => window.print(), 200);
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    renderHeroCountdown();
+    renderRouteNodes();
+    renderCityDetail();
+    renderBookings();
+    renderPocketCards();
+    renderBudget();
+  </script>
+</body>
+</html>

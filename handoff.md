@@ -1,0 +1,57 @@
+# December China Trip — Session Handoff (`2026-12-05`)
+
+This document summarizes the updates made during Grant & Sherly's planning session on **Dec 5, 2026**, so **Muse** (or any agent picking up the repo) has full context.
+
+> ⚠️ **Public repo reminder:** Keep all confirmation numbers, booking references, passport details, and ticket PDFs in the private Google Drive folder only — never commit them here.
+
+---
+
+## 1. What Changed Today (`2026-12-05`)
+
+1. **Shifted route & added Shenzhen (1 night):**
+   - Tightened Xiamen (3n → **2n**) and Quanzhou (2n → **1n**), expanded Guangzhou (2n → **3n**), and added **Shenzhen (1n, Jan 5)** before Hong Kong (3n).
+   - All intercity rail legs are now **morning (AM)** except **Quanzhou → Guangzhou on Sat Jan 2**, which is **afternoon (PM)**.
+2. **Xiamen Tue Dec 29 finalized:**
+   - **Dropped Gulangyu Island** and **dropped Xiamen University** (no Dec 15 ferry booking or Yujian mini-program needed).
+   - Moved the south-coast walking cluster (**Nanputuo Temple → Baicheng Beach → Mountain-to-Sea Trail east → Zengcuoan Village**) onto **Tue Dec 29**.
+3. **Xiamen hotel booked:**
+   - **Xiamen Yilu Shuyuan Hotel** (`厦门一鹿书院酒店` / `厦门驿鹭舒苑酒店`, Zhongshan Rd / Siming — `福建省厦门市思明区恭公路13-2-2号`; verify exact address against the confirmation PDF in Drive).
+4. **Recalculated 15-day booking windows (all China time):**
+   - First booking drop is now **Wed Dec 16** (12306 rail, Xiamen → Fuzhou).
+   - **Shenzhen → Hong Kong (Jan 6 AM, opens Wed Dec 23)** is now the onward-travel proof for the 240-hour visa-free transit.
+5. **Built interactive local web app (`trip-app/`):**
+   - Created a zero-dependency Trip Hub ([trip-app/index.html](trip-app/index.html)) with custom generated travel poster art ([trip-app/assets/hero-china-trip.jpg](trip-app/assets/hero-china-trip.jpg)), interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards** (bilingual Chinese/English pocket taxi & landmark cards for the crew when split up from Mama & Papa), and a 4-room hotel budget estimator.
+
+---
+
+## 2. Current Verified Trip State (12 Nights · 6 Cities)
+
+| Stop | Nights | Dates | Travel In | Hotel Status | 15-Day Rail Window |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **Xiamen** (`厦门`) | 2 | Dec 28–29 | MF868 Arr 20:05 (Dec 28) | **Booked:** Xiamen Yilu Shuyuan Hotel | — |
+| **Fuzhou** (`福州`) | 2 | Dec 30–31 (NYE) | **AM** train (Wed Dec 30) | Unbooked (Gulou / Sanfang Qixiang) | **Wed Dec 16** |
+| **Quanzhou** (`泉州`) | 1 | Jan 1 | **AM** train (Fri Jan 1) | Unbooked (Old City / West St) | **Fri Dec 18** |
+| **Guangzhou** (`广州`) | 3 | Jan 2–4 | **PM** train (Sat Jan 2) | Unbooked (Beijing Rd / Yuexiu) | **Sat Dec 19** |
+| **Shenzhen** (`深圳`) | 1 | Jan 5 | **AM** train (Tue Jan 5) | Unbooked (Area TBD — Futian rec.) | **Tue Dec 22** |
+| **Hong Kong** (`香港`) | 3 | Jan 6–8 | **AM** train (Wed Jan 6) | Unbooked (Tsim Sha Tsui) | **Wed Dec 23** *(transit proof)* |
+
+**Return flight:** Sat Jan 9, 2027, 09:15 — CX777 (HKG T1 → Jakarta CGK T3, arrives 13:20).
+
+---
+
+## 3. Interactive Trip Hub (`trip-app/`)
+
+- **Files:** `trip-app/index.html` and `trip-app/assets/hero-china-trip.jpg`
+- **Run locally:** `python -m http.server 8765 --directory trip-app` → open `http://localhost:8765`
+- **Note for Muse:** Whenever `README.md` is updated (new booked hotels, train numbers, or sight changes), update the `cities` and `bookings` arrays in `trip-app/index.html` so the **Route & Day Plan**, **Booking Windows**, and **Kiddo Cards** stay in sync.
+
+---
+
+## 4. Open Items for Next Session / Muse
+
+- [ ] **Book remaining 5 hotels** (update night counts in Drive sheet: Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n) and add confirmed Chinese hotel addresses to the **Kiddo Cards** in `trip-app/index.html`.
+- [ ] **Pick exact train numbers** for the shifted dates — especially a **Sat Jan 2 PM** train for Quanzhou → Guangzhou (previous `D3319` was AM) and the Jan 5–6 Shenzhen legs.
+- [ ] **Plan Shenzhen (Tue Jan 5):** pick hotel area (Futian Station gives a ~14-min HSR hop to HK West Kowloon on Jan 6 AM) and day sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft).
+- [ ] **Decide Quanzhou Sat Jan 2 morning:** Old Town temple arc vs. Mount Qingyuan + West Lake Park before the afternoon train.
+- [ ] **12306 prep:** complete passport registration & verification ahead of **Wed Dec 16**.
+- [ ] *(Optional)* Enable **GitHub Pages** for `trip-app/` so the whole family can open the itinerary and Kiddo Cards on their phones.
