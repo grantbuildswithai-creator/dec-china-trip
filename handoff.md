@@ -19,8 +19,9 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 4. **Recalculated 15-day booking windows (all China time):**
    - First booking drop is now **Wed Dec 16** (12306 rail, Xiamen → Fuzhou).
    - **Shenzhen → Hong Kong (Jan 6 AM, opens Wed Dec 23)** is now the onward-travel proof for the 240-hour visa-free transit.
-5. **Added local transport plan (Dec 5):**
-   - Group preference: **walking (≤ 30 min between stops), DiDi (2 standard cars 4+4 for 8), or Metro/MTR**. Added leg-by-leg Walk / DiDi / Metro guidance to every day in `README.md` and `trip-app/index.html`.
+5. **Added local transport plan & zero-backtracking route optimizations (Dec 5):**
+   - Group preference: **walking (≤ 30 min between stops), DiDi (2 standard cars 4+4 for 8), or Metro/MTR**.
+   - Reordered **Fuzhou Wed Dec 30** (`West Lake → Sanfang Qixiang → Yushan/White Pagoda`), **Guangzhou Mon Jan 4** (`Shamian → Yongqing Fang → Lychee Bay → Liurong`), and **Xiamen Tue Dec 29** (Option B: `Nanputuo early → Shapowei lunch → 6–8 min DiDi to Baicheng Beach → Trail → Zengcuoan`; Grant wants to discuss Xiamen Dec 29 further later).
 6. **Built interactive local web app (`trip-app/`):**
    - Created a zero-dependency Trip Hub ([trip-app/index.html](trip-app/index.html)) with custom generated travel poster art ([trip-app/assets/hero-china-trip.jpg](trip-app/assets/hero-china-trip.jpg)), interactive 6-city route & day cards, live booking countdowns, **Printable Kiddo Cards** (bilingual Chinese/English pocket taxi & landmark cards for the crew when split up from Mama & Papa), and a 4-room hotel budget estimator.
 
@@ -51,6 +52,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 ## 4. Open Items for Next Session / Muse
 
+- [ ] **Revisit Xiamen Tue Dec 29 pacing/order** (currently Option B: Nanputuo early → Shapowei lunch → DiDi to Baicheng → Trail → Zengcuoan, with Huaxin Rd as an optional maybe).
 - [ ] **Book remaining 5 hotels** (update night counts in Drive sheet: Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n) and add confirmed Chinese hotel addresses to the **Kiddo Cards** in `trip-app/index.html`.
 - [ ] **Pick exact train numbers** for the shifted dates — especially a **Sat Jan 2 PM** train for Quanzhou → Guangzhou (previous `D3319` was AM) and the Jan 5–6 Shenzhen legs.
 - [ ] **Plan Shenzhen (Tue Jan 5):** pick hotel area (Futian Station gives a ~14-min HSR hop to HK West Kowloon on Jan 6 AM) and day sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft).
