@@ -1,0 +1,14 @@
+# Safety net for public repo — NEVER commit secrets, confirmations, or ticket PDFs
+.env
+.env.*
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Python / OS / editor noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
