@@ -6,6 +6,7 @@ Read this first, then `docs/trip-data.json` (the single source of truth for the 
 
 1. **Plan Source of Truth → `docs/trip-data.json`** (public repo)
    - `docs/index.html` (live at `https://grantbuildswithai.com/dec-china-trip/`) loads directly from `docs/trip-data.json` — **never hand-edit itinerary text inside `docs/index.html`**.
+   - **Bilingual (EN / ID):** `docs/trip-data.json` includes Bahasa Indonesia fields (`*_id` and `pocketSpots[].id`) for Mama & Papa (toggled via the top-right EN/ID flag button). When editing English itinerary text, update the matching `*_id` fields too!
    - After editing `docs/trip-data.json`, run `python scripts/sync_readme.py` to auto-sync the Day-by-Day and Booking Windows sections in `README.md`, then commit & push to `main` (GitHub Pages auto-redeploys in ~30s).
 2. **Private Logistics Source of Truth → Google Sheet `December China Trip - Itinerary & Bookings`** (in private Drive folder)
    - Holds all private data: booking confirmations, Agoda/flight PNRs, passport details, paid hotel costs, and full traveller legal names. Never copy private data into this public repo.

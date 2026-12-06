@@ -602,9 +602,56 @@
     }
     .shake { animation: shake 0.32s ease; }
 
+    /* Language Switcher (Top Right) */
+    .lang-switcher {
+      position: fixed;
+      top: 16px;
+      right: 18px;
+      z-index: 10001;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(16, 36, 44, 0.82);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    }
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.12); }
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--teal);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+    }
+    .flag-svg {
+      width: 18px;
+      height: 13px;
+      border-radius: 2px;
+      display: block;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.12);
+      flex-shrink: 0;
+    }
+
     /* Print Styles for Mama & Papa Cards */
     @media print {
-      #pin-gate, .hero, .nav-bar, .mp-intro, #tab-itinerary, #tab-bookings, #tab-budget { display: none !important; }
+      .lang-switcher, #pin-gate, .hero, .nav-bar, .mp-intro, #tab-itinerary, #tab-bookings, #tab-budget { display: none !important; }
       #tab-cards { display: block !important; }
       body { background: #fff; }
       .container { padding: 0; max-width: 100%; }
@@ -614,16 +661,37 @@
   </style>
 </head>
 <body class="locked">
+  <div class="lang-switcher" role="group" aria-label="Language switcher">
+    <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')" title="Switch to English">
+      <svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true">
+        <rect width="24" height="16" fill="#b22234"/>
+        <path d="M0,2.5h24M0,5.5h24M0,8.5h24M0,11.5h24M0,14.5h24" stroke="#fff" stroke-width="1.3"/>
+        <rect width="10.5" height="9" fill="#3c3b6e"/>
+        <circle cx="2.5" cy="2.3" r="0.7" fill="#fff"/><circle cx="5.2" cy="2.3" r="0.7" fill="#fff"/><circle cx="8" cy="2.3" r="0.7" fill="#fff"/>
+        <circle cx="3.8" cy="4.5" r="0.7" fill="#fff"/><circle cx="6.6" cy="4.5" r="0.7" fill="#fff"/>
+        <circle cx="2.5" cy="6.7" r="0.7" fill="#fff"/><circle cx="5.2" cy="6.7" r="0.7" fill="#fff"/><circle cx="8" cy="6.7" r="0.7" fill="#fff"/>
+      </svg>
+      <span>EN</span>
+    </button>
+    <button type="button" class="lang-btn" data-lang="id" onclick="setLanguage('id')" title="Ganti ke Bahasa Indonesia">
+      <svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true">
+        <rect width="24" height="8" fill="#ce1126"/>
+        <rect y="8" width="24" height="8" fill="#ffffff"/>
+      </svg>
+      <span>ID</span>
+    </button>
+  </div>
+
   <div id="pin-gate" role="dialog" aria-modal="true" aria-labelledby="pin-title">
     <form class="pin-card" id="pin-form" onsubmit="verifyPin(event)">
       <div style="font-size:34px;">🚄🏮</div>
-      <h2 id="pin-title">December China Trip</h2>
-      <p>Enter the family 4-digit PIN to open the itinerary &amp; Kiddo Cards.</p>
+      <h2 id="pin-title" data-i18n="heroTitle">December China Trip</h2>
+      <p data-i18n="pinPrompt">Enter the family 4-digit PIN to open the itinerary &amp; Kiddo Cards.</p>
       <input id="pin-input" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" placeholder="••••" autocomplete="off" autofocus />
-      <button type="submit" class="pin-btn">Unlock Trip Hub</button>
+      <button type="submit" class="pin-btn" data-i18n="pinBtn">Unlock Trip Hub</button>
       <label class="pin-remember">
         <input type="checkbox" id="pin-remember" checked />
-        <span>Remember on this device</span>
+        <span data-i18n="pinRemember">Remember on this device</span>
       </label>
       <div class="pin-error" id="pin-error"></div>
     </form>
@@ -634,15 +702,15 @@
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <div>
-        <div class="hero-badge">🚄 Updated Dec 5, 2026 · 8 Travellers · 6 Cities</div>
-        <h1>December China Trip</h1>
-        <p class="hero-sub">Mon Dec 28, 2026 – Sat Jan 9, 2027 · Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong</p>
+        <div class="hero-badge" id="hero-badge">🚄 Updated Dec 5, 2026 · 8 Travellers · 6 Cities</div>
+        <h1 data-i18n="heroTitle">December China Trip</h1>
+        <p class="hero-sub" id="hero-sub">Mon Dec 28, 2026 – Sat Jan 9, 2027 · Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong</p>
       </div>
       <div class="hero-stats">
-        <div class="stat-pill"><span class="num" id="trip-countdown">--</span><span class="lbl">Days to Takeoff</span></div>
-        <div class="stat-pill"><span class="num">12</span><span class="lbl">Nights</span></div>
-        <div class="stat-pill"><span class="num">6</span><span class="lbl">Cities</span></div>
-        <div class="stat-pill"><span class="num">8</span><span class="lbl">Family</span></div>
+        <div class="stat-pill"><span class="num" id="trip-countdown">--</span><span class="lbl" data-i18n="statDays">Days to Takeoff</span></div>
+        <div class="stat-pill"><span class="num">12</span><span class="lbl" data-i18n="statNights">Nights</span></div>
+        <div class="stat-pill"><span class="num">6</span><span class="lbl" data-i18n="statCities">Cities</span></div>
+        <div class="stat-pill"><span class="num">8</span><span class="lbl" data-i18n="statFamily">Family</span></div>
       </div>
     </div>
   </header>
@@ -650,12 +718,12 @@
   <nav class="nav-bar">
     <div class="nav-inner">
       <div class="tabs">
-        <button class="tab-btn active" data-tab="itinerary">🗺️ Route &amp; Day Plan</button>
-        <button class="tab-btn" data-tab="bookings">⏰ Booking Windows</button>
-        <button class="tab-btn" data-tab="cards">🧧 Kiddo Cards</button>
-        <button class="tab-btn" data-tab="budget">🏨 Hotels &amp; 4-Room Split</button>
+        <button class="tab-btn active" data-tab="itinerary" data-i18n="tabItinerary">🗺️ Route &amp; Day Plan</button>
+        <button class="tab-btn" data-tab="bookings" data-i18n="tabBookings">⏰ Booking Windows</button>
+        <button class="tab-btn" data-tab="cards" data-i18n="tabCards">🧧 Kiddo Cards</button>
+        <button class="tab-btn" data-tab="budget" data-i18n="tabBudget">🏨 Hotels &amp; 4-Room Split</button>
       </div>
-      <button class="print-btn" onclick="openAndPrintCards()">🖨️ Print Kiddo Cards</button>
+      <button class="print-btn" onclick="openAndPrintCards()" data-i18n="btnPrintNav">🖨️ Print Kiddo Cards</button>
     </div>
   </nav>
 
@@ -664,8 +732,8 @@
     <section id="tab-itinerary" class="panel active">
       <div class="route-card">
         <div class="route-header">
-          <h2>Interactive 6-City Rail Route (Click any city)</h2>
-          <span style="font-size:13px;color:var(--muted);">Intercity trains: <strong>AM</strong> (except Jan 2 <strong>PM</strong>) · Local: <strong>Walk ≤30m, DiDi (2 cars), or Metro</strong></span>
+          <h2 data-i18n="routeHeading">Interactive 6-City Rail Route (Click any city)</h2>
+          <span id="route-transport-note" style="font-size:13px;color:var(--muted);">Intercity trains: <strong>AM</strong> (except Jan 2 <strong>PM</strong>) · Local: <strong>Walk ≤30m, DiDi (2 cars), or Metro</strong></span>
         </div>
         <div class="route-nodes" id="route-nodes"></div>
       </div>
@@ -677,10 +745,10 @@
     <section id="tab-bookings" class="panel">
       <div class="alert-banner">
         <div>
-          <h2 style="font-size:20px;margin-bottom:4px;">🛂 240-Hour Visa-Free Transit Reminder</h2>
-          <p style="font-size:14px;opacity:0.92;">Clock runs Dec 29 00:00 → Jan 8 00:00 (exiting Jan 6 AM is comfortably inside). Your <strong>Shenzhen → Hong Kong</strong> train ticket (opens <strong>Wed Dec 23</strong>) is your onward-travel proof at Jakarta check-in.</p>
+          <h2 style="font-size:20px;margin-bottom:4px;" data-i18n="visaTitle">🛂 240-Hour Visa-Free Transit Reminder</h2>
+          <p style="font-size:14px;opacity:0.92;" data-i18n="visaDesc">Clock runs Dec 29 00:00 → Jan 8 00:00 (exiting Jan 6 AM is comfortably inside). Your <strong>Shenzhen → Hong Kong</strong> train ticket (opens <strong>Wed Dec 23</strong>) is your onward-travel proof at Jakarta check-in.</p>
         </div>
-        <div style="font-size:13px;background:rgba(255,255,255,0.16);padding:10px 14px;border-radius:12px;">
+        <div style="font-size:13px;background:rgba(255,255,255,0.16);padding:10px 14px;border-radius:12px;" data-i18n="visaPrep">
           <strong>Prep before Dec 16:</strong><br/>12306 passport verification (no Gulangyu ferry needed!)
         </div>
       </div>
@@ -691,10 +759,10 @@
     <section id="tab-cards" class="panel">
       <div class="mp-intro">
         <div>
-          <h2 style="font-size:20px;margin-bottom:4px;">🧧 Printable Kiddo Cards</h2>
-          <p style="font-size:14px;color:#5c4a2a;">Big Chinese characters + English for taxis, landmarks, and hotel addresses whenever anyone splits up from Mama &amp; Papa. Hit Print for clean 2-up pocket cards.</p>
+          <h2 style="font-size:20px;margin-bottom:4px;" data-i18n="cardsTitle">🧧 Printable Kiddo Cards</h2>
+          <p style="font-size:14px;color:#5c4a2a;" data-i18n="cardsDesc">Big Chinese characters + English for taxis, landmarks, and hotel addresses whenever anyone splits up from Mama &amp; Papa. Hit Print for clean 2-up pocket cards.</p>
         </div>
-        <button class="print-btn" onclick="window.print()">🖨️ Print All 6 Kiddo Cards</button>
+        <button class="print-btn" onclick="window.print()" data-i18n="btnPrintAll">🖨️ Print All 6 Kiddo Cards</button>
       </div>
       <div class="pocket-grid" id="pocket-grid"></div>
     </section>
@@ -703,24 +771,24 @@
     <section id="tab-budget" class="panel">
       <div class="calc-grid">
         <div class="card">
-          <h2 style="font-size:20px;margin-bottom:6px;">🏨 4-Room Hotel Budget Estimator</h2>
-          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Adjust the nightly per-room USD rate as you lock in hotels for the updated night counts (4 rooms of 2). Shenzhen is ready for your pick!</p>
+          <h2 style="font-size:20px;margin-bottom:6px;" data-i18n="budgetTitle">🏨 4-Room Hotel Budget Estimator</h2>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;" data-i18n="budgetDesc">Adjust the nightly per-room USD rate as you lock in hotels for the updated night counts (4 rooms of 2). Shenzhen is ready for your pick!</p>
           <div id="hotel-rows"></div>
         </div>
         <div class="card">
-          <h2 style="font-size:20px;margin-bottom:6px;">💰 Estimated Lodging Total</h2>
+          <h2 style="font-size:20px;margin-bottom:6px;" data-i18n="totalTitle">💰 Estimated Lodging Total</h2>
           <div class="summary-big" id="grand-total">$0</div>
           <p style="font-size:14px;color:var(--muted);" id="per-room-split"></p>
           <p style="font-size:14px;color:var(--muted);margin-top:4px;" id="per-person-split"></p>
           <hr style="border:none;border-top:1px solid var(--border);margin:18px 0;" />
-          <h3 style="font-size:15px;margin-bottom:8px;">👨‍👩‍👧‍👦 The Crew (8 Travellers · 4 Rooms)</h3>
+          <h3 style="font-size:15px;margin-bottom:8px;" data-i18n="crewTitle">👨‍👩‍👧‍👦 The Crew (8 Travellers · 4 Rooms)</h3>
           <div class="group-chips">
             <span class="chip">Grant &amp; Silvy</span>
             <span class="chip">Hannah (16) &amp; Reid (15)</span>
             <span class="chip">Mama &amp; Papa (72)</span>
             <span class="chip">Sherly (48) &amp; Dewi (44)</span>
           </div>
-          <p style="font-size:12px;color:var(--muted);margin-top:16px;">⚠️ Public repo reminder: keep confirmation numbers, PNRs, and passport details in the private Google Drive folder only.</p>
+          <p style="font-size:12px;color:var(--muted);margin-top:16px;" data-i18n="publicReminder">⚠️ Public repo reminder: keep confirmation numbers, PNRs, and passport details in the private Google Drive folder only.</p>
         </div>
       </div>
     </section>
@@ -731,6 +799,156 @@
     let bookings = [];
     let tripMeta = { departureDate: '2026-12-28' };
     let selectedCityId = 'xiamen';
+    let currentLang = localStorage.getItem('china_trip_lang') || 'en';
+
+    const UI_TEXT = {
+      en: {
+        heroTitle: 'December China Trip',
+        pinPrompt: 'Enter the family 4-digit PIN to open the itinerary & Kiddo Cards.',
+        pinBtn: 'Unlock Trip Hub',
+        pinRemember: 'Remember on this device',
+        pinWrong: 'Wrong PIN — please try again.',
+        statDays: 'Days to Takeoff',
+        statNights: 'Nights',
+        statCities: 'Cities',
+        statFamily: 'Family',
+        tabItinerary: '🗺️ Route & Day Plan',
+        tabBookings: '⏰ Booking Windows',
+        tabCards: '🧧 Kiddo Cards',
+        tabBudget: '🏨 Hotels & 4-Room Split',
+        btnPrintNav: '🖨️ Print Kiddo Cards',
+        routeHeading: 'Interactive 6-City Rail Route (Click any city)',
+        visaTitle: '🛂 240-Hour Visa-Free Transit Reminder',
+        visaDesc: 'Clock runs Dec 29 00:00 → Jan 8 00:00 (exiting Jan 6 AM is comfortably inside). Your <strong>Shenzhen → Hong Kong</strong> train ticket (opens <strong>Wed Dec 23</strong>) is your onward-travel proof at Jakarta check-in.',
+        visaPrep: '<strong>Prep before Dec 16:</strong><br/>12306 passport verification (no Gulangyu ferry needed!)',
+        cardsTitle: '🧧 Printable Kiddo Cards',
+        cardsDesc: 'Big Chinese characters + English for taxis, landmarks, and hotel addresses whenever anyone splits up from Mama & Papa. Hit Print for clean 2-up pocket cards.',
+        btnPrintAll: '🖨️ Print All 6 Kiddo Cards',
+        budgetTitle: '🏨 4-Room Hotel Budget Estimator',
+        budgetDesc: 'Adjust the nightly per-room USD rate as you lock in hotels for the updated night counts (4 rooms of 2). Shenzhen is ready for your pick!',
+        totalTitle: '💰 Estimated Lodging Total',
+        crewTitle: '👨‍👩‍👧‍👦 The Crew (8 Travellers · 4 Rooms)',
+        publicReminder: '⚠️ Public repo reminder: keep confirmation numbers, PNRs, and passport details in the private Google Drive folder only.',
+        nowLabel: 'Now!',
+        newBadge: 'NEW',
+        baseLabel: 'Base:',
+        nightSingular: 'night',
+        nightPlural: 'nights',
+        opensLabel: 'Opens:',
+        viaLabel: 'Via:',
+        inDays: (d) => `In ${d} day${d === 1 ? '' : 's'}`,
+        opensToday: 'OPENS TODAY!',
+        windowOpen: 'Window Open',
+        bookedDone: 'Booked & saved to Drive!',
+        markBooked: 'Mark as booked',
+        bookedHotelLabel: '🏨 酒店地址 (Booked Hotel):',
+        hotelAreaLabel: '酒店地址 (Hotel Area):',
+        hotelPlaceholder: 'Write exact Chinese hotel address here once booked.',
+        roomsUnit: (n) => `${n}N × 4 rms`,
+        rateHint: 'USD / room / night',
+        perRoomSplit: (amt) => `≈ $${amt} per room (12 nights)`,
+        perPersonSplit: (amt) => `≈ $${amt} per person (all 8 travellers)`
+      },
+      id: {
+        heroTitle: 'Liburan China Desember',
+        pinPrompt: 'Masukkan PIN 4 digit keluarga untuk membuka jadwal & Kartu Saku.',
+        pinBtn: 'Buka Jadwal Liburan',
+        pinRemember: 'Ingat di perangkat ini',
+        pinWrong: 'PIN salah — silakan coba lagi.',
+        statDays: 'Hari Lagi',
+        statNights: 'Malam',
+        statCities: 'Kota',
+        statFamily: 'Keluarga',
+        tabItinerary: '🗺️ Rute & Jadwal',
+        tabBookings: '⏰ Jadwal Booking',
+        tabCards: '🧧 Kartu Saku',
+        tabBudget: '🏨 Hotel & Biaya 4 Kamar',
+        btnPrintNav: '🖨️ Cetak Kartu Saku',
+        routeHeading: 'Rute Kereta 6 Kota (Klik kota mana saja)',
+        visaTitle: '🛂 Pengingat Bebas Visa Transit 240 Jam',
+        visaDesc: 'Hitungan 240 jam mulai 29 Des 00:00 → 8 Jan 00:00 (keluar 6 Jan pagi masih sangat aman). Tiket kereta <strong>Shenzhen → Hong Kong</strong> (dibuka <strong>Rab 23 Des</strong>) adalah bukti perjalanan keluar wajib saat check-in di Jakarta.',
+        visaPrep: '<strong>Persiapan sebelum 16 Des:</strong><br/>Verifikasi paspor di aplikasi 12306 (tidak perlu feri Gulangyu!)',
+        cardsTitle: '🧧 Kartu Saku Siap Cetak',
+        cardsDesc: 'Huruf Mandarin besar + Bahasa Indonesia untuk taksi, tempat wisata, dan alamat hotel jika terpisah. Klik Cetak untuk hasil rapi 2 kartu per halaman.',
+        btnPrintAll: '🖨️ Cetak Semua 6 Kartu Kota',
+        budgetTitle: '🏨 Perkiraan Biaya Hotel (4 Kamar)',
+        budgetDesc: 'Ubah tarif per kamar per malam (USD) saat hotel sudah dipesan (4 kamar isi 2 orang). Shenzhen siap dipilih!',
+        totalTitle: '💰 Total Perkiraan Hotel',
+        crewTitle: '👨‍👩‍👧‍👦 Rombongan (8 Orang · 4 Kamar)',
+        publicReminder: '⚠️ Catatan: nomor konfirmasi, kode booking, dan data paspor hanya disimpan di folder Google Drive pribadi.',
+        nowLabel: 'Hari Ini!',
+        newBadge: 'BARU',
+        baseLabel: 'Area Menginap:',
+        nightSingular: 'malam',
+        nightPlural: 'malam',
+        opensLabel: 'Dibuka:',
+        viaLabel: 'Melalui:',
+        inDays: (d) => `${d} hari lagi`,
+        opensToday: 'DIBUKA HARI INI!',
+        windowOpen: 'Sudah Dibuka',
+        bookedDone: 'Sudah dipesan & disimpan di Drive!',
+        markBooked: 'Tandai sudah dipesan',
+        bookedHotelLabel: '🏨 酒店地址 (Hotel Sudah Dipesan):',
+        hotelAreaLabel: '酒店地址 (Area Hotel):',
+        hotelPlaceholder: 'Tulis alamat lengkap Mandarin hotel di sini setelah dipesan.',
+        roomsUnit: (n) => `${n}M × 4 kmr`,
+        rateHint: 'USD / kamar / malam',
+        perRoomSplit: (amt) => `≈ $${amt} per kamar (12 malam)`,
+        perPersonSplit: (amt) => `≈ $${amt} per orang (total 8 orang)`
+      }
+    };
+
+    function ui() {
+      return UI_TEXT[currentLang] || UI_TEXT.en;
+    }
+
+    function t(obj, field) {
+      if (!obj) return '';
+      if (currentLang === 'id') {
+        const idVal = obj[field + '_id'];
+        if (idVal !== undefined && idVal !== null && idVal !== '') return idVal;
+      }
+      return obj[field] ?? '';
+    }
+
+    function applyStaticI18n() {
+      const dict = ui();
+      document.documentElement.lang = currentLang === 'id' ? 'id' : 'en';
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === currentLang);
+      });
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+      const updatedTxt = t(tripMeta, 'updated') || (currentLang === 'id' ? '5 Des 2026' : 'Dec 5, 2026');
+      document.getElementById('hero-badge').textContent = currentLang === 'id'
+        ? `🚄 Diperbarui ${updatedTxt} · 8 Peserta · 6 Kota`
+        : `🚄 Updated ${updatedTxt} · 8 Travellers · 6 Cities`;
+      const datesTxt = t(tripMeta, 'dates') || 'Mon Dec 28, 2026 – Sat Jan 9, 2027';
+      const routeTxt = tripMeta.route || 'Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong';
+      document.getElementById('hero-sub').textContent = `${datesTxt} · ${routeTxt}`;
+      const trNote = t(tripMeta, 'transportRule');
+      if (trNote) {
+        document.getElementById('route-transport-note').textContent = trNote;
+      }
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang === 'id' ? 'id' : 'en';
+      localStorage.setItem('china_trip_lang', currentLang);
+      applyStaticI18n();
+      if (cities.length) {
+        renderHeroCountdown();
+        renderRouteNodes();
+        renderCityDetail();
+        renderBookings();
+        renderPocketCards();
+        renderBudget();
+      }
+    }
 
     function daysUntil(dateStr) {
       const today = new Date();
@@ -740,21 +958,22 @@
     }
 
     function renderHeroCountdown() {
-      const d = daysUntil('2026-12-28');
-      document.getElementById('trip-countdown').textContent = d > 0 ? d : 'Now!';
+      const d = daysUntil(tripMeta.departureDate || '2026-12-28');
+      document.getElementById('trip-countdown').textContent = d > 0 ? d : ui().nowLabel;
     }
 
     function renderRouteNodes() {
       const container = document.getElementById('route-nodes');
+      const nightUnit = currentLang === 'id' ? 'M' : 'N';
       container.innerHTML = cities.map(c => `
         <button class="city-node ${c.id === selectedCityId ? 'selected' : ''}" onclick="selectCity('${c.id}')">
           <div class="step-tag">
-            <span>${c.step} · ${c.nights}N</span>
-            ${c.isNew ? '<span class="badge-new">NEW</span>' : ''}
+            <span>${t(c, 'step')} · ${c.nights}${nightUnit}</span>
+            ${c.isNew ? `<span class="badge-new">${ui().newBadge}</span>` : ''}
           </div>
           <div class="city-en">${c.en}</div>
           <div class="city-zh">${c.zh}</div>
-          <div class="city-dates">${c.dates}</div>
+          <div class="city-dates">${t(c, 'dates')}</div>
         </button>
       `).join('');
     }
@@ -767,54 +986,60 @@
 
     function renderCityDetail() {
       const c = cities.find(x => x.id === selectedCityId);
+      const dict = ui();
       const detail = document.getElementById('city-detail');
       detail.innerHTML = `
         <div class="city-detail-header">
           <div>
             <h3>${c.en} <span class="zh-big">${c.zh}</span></h3>
-            <p style="font-size:14px;color:var(--muted);">${c.dates} · ${c.nights} night${c.nights > 1 ? 's' : ''}</p>
+            <p style="font-size:14px;color:var(--muted);">${t(c, 'dates')} · ${c.nights} ${c.nights > 1 ? dict.nightPlural : dict.nightSingular}</p>
           </div>
-          <div class="stay-pill">🏨 Base: ${c.stay}</div>
+          <div class="stay-pill">🏨 ${dict.baseLabel} ${t(c, 'stay')}</div>
         </div>
         <div class="days-grid">
-          ${c.days.map(d => `
+          ${c.days.map(d => {
+            const items = (currentLang === 'id' && Array.isArray(d.items_id) && d.items_id.length) ? d.items_id : d.items;
+            const transport = t(d, 'transport');
+            return `
             <article class="day-card">
               <div class="day-top">
-                <span class="day-date">${d.date}</span>
-                <span class="travel-pill ${d.travelType === 'pm' ? 'pm' : ''}">${d.travel}</span>
+                <span class="day-date">${t(d, 'date')}</span>
+                <span class="travel-pill ${d.travelType === 'pm' ? 'pm' : ''}">${t(d, 'travel')}</span>
               </div>
-              <h4 class="day-title">${d.title}</h4>
+              <h4 class="day-title">${t(d, 'title')}</h4>
               <ul class="day-list">
-                ${d.items.map(i => `<li>${i}</li>`).join('')}
+                ${items.map(i => `<li>${i}</li>`).join('')}
               </ul>
-              ${d.transport ? `<div class="day-transport">${d.transport}</div>` : ''}
-              <div class="day-tip">💡 ${d.tip}</div>
+              ${transport ? `<div class="day-transport">${transport}</div>` : ''}
+              <div class="day-tip">💡 ${t(d, 'tip')}</div>
             </article>
-          `).join('')}
+          `;
+          }).join('')}
         </div>
       `;
     }
 
     function renderBookings() {
       const saved = JSON.parse(localStorage.getItem('china_bookings_done') || '{}');
+      const dict = ui();
       const grid = document.getElementById('booking-grid');
       grid.innerHTML = bookings.map(b => {
         const d = daysUntil(b.opens);
-        const label = d > 0 ? `In ${d} day${d === 1 ? '' : 's'}` : (d === 0 ? 'OPENS TODAY!' : 'Window Open');
+        const label = d > 0 ? dict.inDays(d) : (d === 0 ? dict.opensToday : dict.windowOpen);
         const isDone = !!saved[b.id];
         return `
           <div class="booking-card ${b.urgent ? 'urgent' : ''} ${isDone ? 'done' : ''}">
             <div class="booking-top">
-              <strong style="font-size:16px;">${b.title}</strong>
+              <strong style="font-size:16px;">${t(b, 'title')}</strong>
               <span class="days-left">${label}</span>
             </div>
             <div class="booking-meta">
-              <div>📅 Opens: <strong>${b.opens}</strong> (${b.time})</div>
-              <div>📱 Via: ${b.channel}</div>
+              <div>📅 ${dict.opensLabel} <strong>${b.opens}</strong> (${t(b, 'time')})</div>
+              <div>📱 ${dict.viaLabel} ${t(b, 'channel')}</div>
             </div>
             <label class="check-row">
               <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleBooking('${b.id}', this.checked)" />
-              <span>${isDone ? 'Booked & saved to Drive!' : 'Mark as booked'}</span>
+              <span>${isDone ? dict.bookedDone : dict.markBooked}</span>
             </label>
           </div>
         `;
@@ -829,31 +1054,36 @@
     }
 
     function renderPocketCards() {
+      const dict = ui();
       const grid = document.getElementById('pocket-grid');
-      grid.innerHTML = cities.map(c => `
+      grid.innerHTML = cities.map(c => {
+        const addrSub = currentLang === 'id' ? (c.hotelAddressId || c.hotelAddressEn) : c.hotelAddressEn;
+        return `
         <div class="pocket-card">
           <div class="pocket-head">
             <span class="pocket-zh-title">${c.zh}</span>
-            <span class="pocket-en-sub">${c.en} · ${c.dates}</span>
+            <span class="pocket-en-sub">${c.en} · ${t(c, 'dates')}</span>
           </div>
           ${c.pocketSpots.map(s => `
             <div class="pocket-row">
               <span class="zh">📍 ${s.zh}</span>
-              <span class="en">${s.en}</span>
+              <span class="en">${currentLang === 'id' ? (s.id || s.en) : s.en}</span>
             </div>
           `).join('')}
           <div class="pocket-hotel-box" style="${c.hotelBooked ? 'border-style:solid;border-color:var(--teal);background:var(--teal-soft);' : ''}">
             ${c.hotelBooked
-              ? `<strong>🏨 酒店地址 (Booked Hotel):</strong><br/><span style="font-family:'Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:var(--ink);">${c.hotelAddressZh}</span><br/><span style="color:#445;font-size:12px;">${c.hotelAddressEn}</span>`
-              : `<strong>酒店地址 (Hotel Area):</strong> ${c.stay}<br/><span style="color:#666;">Write exact Chinese hotel address here once booked.</span>`
+              ? `<strong>${dict.bookedHotelLabel}</strong><br/><span style="font-family:'Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:var(--ink);">${c.hotelAddressZh}</span><br/><span style="color:#445;font-size:12px;">${addrSub}</span>`
+              : `<strong>${dict.hotelAreaLabel}</strong> ${t(c, 'stay')}<br/><span style="color:#666;">${dict.hotelPlaceholder}</span>`
             }
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
     function renderBudget() {
       const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
+      const dict = ui();
       const rows = document.getElementById('hotel-rows');
       rows.innerHTML = cities.map(c => {
         const rate = savedRates[c.id] ?? c.defaultRate;
@@ -861,12 +1091,12 @@
           <div class="hotel-row">
             <div>
               <strong>${c.en} (${c.zh})</strong>
-              <div style="font-size:12px;color:var(--muted);">${c.hotelHint}</div>
+              <div style="font-size:12px;color:var(--muted);">${t(c, 'hotelHint')}</div>
             </div>
-            <div style="font-size:13px;font-weight:600;color:var(--teal);">${c.nights}N × 4 rms</div>
+            <div style="font-size:13px;font-weight:600;color:var(--teal);">${dict.roomsUnit(c.nights)}</div>
             <div>
               <input type="number" min="0" step="5" value="${rate}" oninput="updateRate('${c.id}', this.value)" aria-label="${c.en} nightly rate per room" />
-              <div style="font-size:11px;color:var(--muted);margin-top:2px;">USD / room / night</div>
+              <div style="font-size:11px;color:var(--muted);margin-top:2px;">${dict.rateHint}</div>
             </div>
           </div>
         `;
@@ -883,13 +1113,14 @@
 
     function recalcTotal() {
       const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
+      const dict = ui();
       const total = cities.reduce((sum, c) => {
         const rate = savedRates[c.id] ?? c.defaultRate;
         return sum + (rate * 4 * c.nights);
       }, 0);
       document.getElementById('grand-total').textContent = '$' + total.toLocaleString();
-      document.getElementById('per-room-split').textContent = `≈ $${Math.round(total / 4).toLocaleString()} per room (12 nights)`;
-      document.getElementById('per-person-split').textContent = `≈ $${Math.round(total / 8).toLocaleString()} per person (all 8 travellers)`;
+      document.getElementById('per-room-split').textContent = dict.perRoomSplit(Math.round(total / 4).toLocaleString());
+      document.getElementById('per-person-split').textContent = dict.perPersonSplit(Math.round(total / 8).toLocaleString());
     }
 
     function switchTab(tabName) {
@@ -937,7 +1168,7 @@
           err.textContent = '';
           unlockApp();
         } else {
-          err.textContent = 'Wrong PIN — please try again.';
+          err.textContent = ui().pinWrong;
           input.value = '';
           card.classList.remove('shake');
           void card.offsetWidth;
@@ -964,6 +1195,7 @@
         if (cities.length && !cities.some(c => c.id === selectedCityId)) {
           selectedCityId = cities[0].id;
         }
+        applyStaticI18n();
         renderHeroCountdown();
         renderRouteNodes();
         renderCityDetail();
@@ -976,6 +1208,7 @@
       }
     }
 
+    applyStaticI18n();
     loadTripData();
   </script>
 </body>

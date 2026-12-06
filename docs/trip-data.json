@@ -1,303 +1,455 @@
 {
   "meta": {
     "title": "December China Trip",
+    "title_id": "Liburan China Desember",
     "dates": "Mon Dec 28, 2026 – Sat Jan 9, 2027",
+    "dates_id": "Sen 28 Des 2026 – Sab 9 Jan 2027",
     "departureDate": "2026-12-28",
     "route": "Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong",
     "updated": "Dec 5, 2026",
+    "updated_id": "5 Des 2026",
     "nights": 12,
     "travellers": 8,
     "rooms": 4,
     "liveUrl": "https://grantbuildswithai.com/dec-china-trip/",
-    "transportRule": "Intercity trains: AM (except Jan 2 PM) · Local: Walk ≤30m, DiDi (2 cars), or Metro"
+    "transportRule": "Intercity trains: AM (except Jan 2 PM) · Local: Walk ≤30m, DiDi (2 cars), or Metro",
+    "transportRule_id": "Kereta antarkota: Pagi (kecuali 2 Jan Sore) · Lokal: Jalan ≤30 mnt, DiDi (2 mobil), atau Metro"
   },
   "cities": [
     {
       "id": "xiamen",
       "step": "Stop 1",
+      "step_id": "Kota 1",
       "en": "Xiamen",
       "zh": "厦门",
       "nights": 2,
       "dates": "Dec 28 – Dec 29",
+      "dates_id": "28 Des – 29 Des",
       "stay": "Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · 中山路)",
+      "stay_id": "Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · Jl. Zhongshan)",
       "hotelBooked": true,
       "hotelAddressZh": "厦门一鹿书院酒店 · 福建省厦门市思明区恭公路13-2-2号",
       "hotelAddressEn": "Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gonggong Rd, Siming · verify on booking)",
+      "hotelAddressId": "Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gonggong Rd, Siming · cek ulang di bukti booking)",
       "defaultRate": 87,
       "hotelHint": "Booked: Xiamen Yilu Shuyuan Hotel",
+      "hotelHint_id": "Sudah Dipesan: Xiamen Yilu Shuyuan Hotel",
       "days": [
         {
           "date": "Mon Dec 28",
+          "date_id": "Sen 28 Des",
           "travel": "✈️ MF868 · Arr 20:05",
+          "travel_id": "✈️ MF868 · Tiba 20:05",
           "travelType": "am",
           "title": "Arrive Xiamen & Late-Night Street Food",
+          "title_id": "Tiba di Xiamen & Kuliner Malam",
           "items": [
             "Direct flight Jakarta (13:35) → Xiamen Gaoqi (20:05) on Xiamen Airlines MF868.",
             "240-hour visa-free transit border inspection at Xiamen airport.",
             "Drop bags near Zhongshan Road (中山路) for a relaxed evening walk and local snacks (~1.5–2h)."
           ],
+          "items_id": [
+            "Penerbangan langsung Jakarta (13:35) → Xiamen Gaoqi (20:05) dengan Xiamen Airlines MF868.",
+            "Pemeriksaan imigrasi bebas visa transit 240 jam di bandara Xiamen.",
+            "Simpan koper di hotel dekat Jalan Zhongshan (中山路), lalu jalan santai & makan malam kuliner lokal (~1,5–2 jam)."
+          ],
           "transport": "🚕 Airport → Hotel: DiDi ~25–30 min (2 cars for 8) · Evening: walk Zhongshan Rd.",
-          "tip": "Keep your Jan 6 Shenzhen → Hong Kong train ticket + CX777 flight printout handy for border inspection."
+          "transport_id": "🚕 Bandara → Hotel: DiDi ~25–30 mnt (2 mobil untuk 8 orang) · Malam: jalan kaki di Jl. Zhongshan.",
+          "tip": "Keep your Jan 6 Shenzhen → Hong Kong train ticket + CX777 flight printout handy for border inspection.",
+          "tip_id": "Siapkan cetakan tiket kereta Shenzhen → Hong Kong (6 Jan) & tiket pulang CX777 untuk pemeriksaan imigrasi."
         },
         {
           "date": "Tue Dec 29",
+          "date_id": "Sel 29 Des",
           "travel": "🥾 South-Coast Cluster",
+          "travel_id": "🥾 Wisata Pesisir Selatan",
           "travelType": "am",
           "title": "Bashi Market Breakfast → Nanputuo → Shapowei → Beach & Zengcuoan",
+          "title_id": "Sarapan Pasar Bashi → Kuil Nanputuo → Shapowei → Pantai & Zengcuoan",
           "items": [
             "Start with local breakfast at Bashi Market (八市, ~45–60m — 5–10m walk from hotel!).",
             "DiDi to Nanputuo Temple (南普陀寺, ~1h) — optional quick detour to Huaxin Road (华新路) old villas (~30–45m).",
             "Walk 15–20m (or 5m DiDi) to Shapowei (沙坡尾) for historic harbor views, indie shops & lunch (~2–2.5h).",
             "Take a quick 6–8m DiDi straight to Baicheng Beach (白城沙滩) → walk Mountain-to-Sea Trail east (山海健康步道, ~1.5–2h) → Zengcuoan Village (曾厝垵) for sunset & dinner (~1.5–2h)."
           ],
+          "items_id": [
+            "Mulai pagi dengan sarapan kuliner lokal di Pasar Bashi (八市, ~45–60 mnt — cukup jalan kaki 5–10 mnt dari hotel!).",
+            "Naik DiDi ke Kuil Nanputuo (南普陀寺, ~1 jam) — opsional singgah sebentar di vila tua Jalan Huaxin (华新路, ~30–45 mnt).",
+            "Jalan kaki 15–20 mnt (atau DiDi 5 mnt) ke Shapowei (沙坡尾) untuk melihat pelabuhan bersejarah, toko unik & makan siang (~2–2,5 jam).",
+            "Naik DiDi 6–8 mnt langsung ke Pantai Baicheng (白城沙滩) → jalan santai di jalur pesisir Mountain-to-Sea Trail (山海健康步道, ~1,5–2 jam) → Desa Zengcuoan (曾厝垵) untuk sunset & makan malam (~1,5–2 jam)."
+          ],
           "transport": "🚶 Hotel → Bashi Market (5–10m) · 🚕 Bashi → Nanputuo (10–15m DiDi) · 🚶 Shapowei (15–20m) · 🚕 Baicheng (6–8m DiDi) · 🚶 Trail → Zengcuoan · 🚕 Hotel (15–20m DiDi).",
-          "tip": "Gulangyu Island & Xiamen Univ dropped — no ferry booking needed! Option B pacing open to review with family."
+          "transport_id": "🚶 Hotel → Pasar Bashi (5–10 mnt) · 🚕 Bashi → Nanputuo (DiDi 10–15 mnt) · 🚶 Shapowei (15–20 mnt) · 🚕 Baicheng (DiDi 6–8 mnt) · 🚶 Jalur Pesisir → Zengcuoan · 🚕 Hotel (DiDi 15–20 mnt).",
+          "tip": "Gulangyu Island & Xiamen Univ dropped — no ferry booking needed! Option B pacing open to review with family.",
+          "tip_id": "Pulau Gulangyu & Universitas Xiamen dibatalkan — tidak perlu pesan feri! Jadwal hari ini masih bisa disesuaikan bersama keluarga."
         }
       ],
       "pocketSpots": [
-        { "zh": "八市 · 中山路步行街", "en": "Bashi Market (breakfast) & Zhongshan Road" },
-        { "zh": "南普陀寺 · 沙坡尾", "en": "Nanputuo Temple & Shapowei Art Harbor" },
-        { "zh": "白城沙滩 · 山海健康步道 · 曾厝垵", "en": "Baicheng Beach, Mountain-to-Sea Trail & Zengcuoan" }
+        { "zh": "八市 · 中山路步行街", "en": "Bashi Market (breakfast) & Zhongshan Road", "id": "Pasar Bashi (sarapan) & Jalan Zhongshan" },
+        { "zh": "南普陀寺 · 沙坡尾", "en": "Nanputuo Temple & Shapowei Art Harbor", "id": "Kuil Nanputuo & Pelabuhan Seni Shapowei" },
+        { "zh": "白城沙滩 · 山海健康步道 · 曾厝垵", "en": "Baicheng Beach, Mountain-to-Sea Trail & Zengcuoan", "id": "Pantai Baicheng, Jalur Pesisir & Desa Kuliner Zengcuoan" }
       ]
     },
     {
       "id": "fuzhou",
       "step": "Stop 2",
+      "step_id": "Kota 2",
       "en": "Fuzhou",
       "zh": "福州",
       "nights": 2,
       "dates": "Dec 30 – Dec 31",
+      "dates_id": "30 Des – 31 Des",
       "stay": "Gulou, near Sanfang Qixiang (鼓楼区 · 三坊七巷)",
+      "stay_id": "Gulou, dekat Sanfang Qixiang (鼓楼区 · 三坊七巷)",
       "hotelBooked": false,
       "defaultRate": 76,
       "hotelHint": "Fuzhou Yue Hotel (shortlist)",
+      "hotelHint_id": "Pilihan: Fuzhou Yue Hotel (belum dipesan)",
       "days": [
         {
           "date": "Wed Dec 30",
+          "date_id": "Rab 30 Des",
           "travel": "🚄 AM Train Xiamen → Fuzhou",
+          "travel_id": "🚄 Kereta Pagi Xiamen → Fuzhou",
           "travelType": "am",
           "title": "West Lake Park → Three Lanes & Seven Alleys → Yushan",
+          "title_id": "Taman Danau Barat → Sanfang Qixiang → Bukit Yushan",
           "items": [
             "Morning high-speed train from Xiamen to Fuzhou (~1h45).",
             "Afternoon (NW → SE, zero backtracking): start at Fuzhou West Lake Park (西湖公园, ~1–1.5h), stroll SE into Sanfang Qixiang (三坊七巷, ~2–2.5h) historic lanes.",
             "Finish just east across the street at Yushan Hill & White Pagoda (于山白塔, ~45m–1h)."
           ],
+          "items_id": [
+            "Kereta cepat pagi dari Xiamen ke Fuzhou (~1 jam 45 mnt).",
+            "Sore (rute searah tanpa bolak-balik): mulai di Taman Danau Barat Fuzhou (西湖公园, ~1–1,5 jam), lalu jalan kaki ke kawasan bersejarah Sanfang Qixiang (三坊七巷, ~2–2,5 jam).",
+            "Akhiri di seberang jalan timur: Bukit Yushan & Pagoda Putih (于山白塔, ~45 mnt–1 jam)."
+          ],
           "transport": "🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 (Dongjiekou) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.",
-          "tip": "15-day train booking opens Wed Dec 16 on 12306."
+          "transport_id": "🚕 Stasiun → Hotel: DiDi ~20 mnt atau 🚇 Metro Jalur 1 (Dongjiekou) · 🚕 Danau Barat (DiDi 8 mnt) → 🚶 15–20 mnt ke Sanfang Qixiang → 🚶 seberang jalan ke Yushan.",
+          "tip": "15-day train booking opens Wed Dec 16 on 12306.",
+          "tip_id": "Pemesanan tiket kereta (15 hari sebelum berangkat) dibuka Rabu 16 Des di 12306."
         },
         {
           "date": "Thu Dec 31 (NYE)",
+          "date_id": "Kam 31 Des (Malam Tahun Baru)",
           "travel": "🌲 Full Day in Fuzhou",
+          "travel_id": "🌲 Seharian di Fuzhou",
           "travelType": "am",
           "title": "Fudao Skywalk, Forest Park & NYE at Shangxiahang",
+          "title_id": "Jalur Hutan Fudao, Taman Hutan & Malam Tahun Baru di Shangxiahang",
           "items": [
             "Morning northern outing: Fudao Entrance 3 elevated forest trail (福道3号口, ~1.5–2h) + Fuzhou National Forest Park (~2–2.5h), then afternoon rest.",
             "New Year’s Eve evening: Shangxiahang (上下杭, ~2–2.5h) lantern-lit canals and local eats."
           ],
+          "items_id": [
+            "Pagi ke utara: jalan santai di jembatan hutan Fudao Pintu 3 (福道3号口, ~1,5–2 jam) + Taman Hutan Nasional Fuzhou (~2–2,5 jam), lalu istirahat sore di hotel.",
+            "Malam Tahun Baru: jalan-jalan & makan malam di kanal lampion Shangxiahang (上下杭, ~2–2,5 jam)."
+          ],
           "transport": "🚕 Hotel → Fudao (15–20m DiDi) → Forest Park (20–25m DiDi) → City (25–30m DiDi) · 🚕 Shangxiahang: 10–15m DiDi each way.",
-          "tip": "Great walking day — everyone handles trails well and Fudao has gentle boardwalk grades."
+          "transport_id": "🚕 Hotel → Fudao (DiDi 15–20 mnt) → Taman Hutan (DiDi 20–25 mnt) → Hotel (DiDi 25–30 mnt) · 🚕 Shangxiahang: DiDi 10–15 mnt PP.",
+          "tip": "Great walking day — everyone handles trails well and Fudao has gentle boardwalk grades.",
+          "tip_id": "Jalur Fudao landai dan nyaman untuk semua usia, cocok untuk jalan santai menikmati alam."
         }
       ],
       "pocketSpots": [
-        { "zh": "三坊七巷", "en": "Sanfang Qixiang Historic District" },
-        { "zh": "福道3号口 · 福州国家森林公园", "en": "Fudao Skywalk Entrance 3 & Forest Park" },
-        { "zh": "上下杭", "en": "Shangxiahang Historic Waterfront (NYE evening)" }
+        { "zh": "三坊七巷", "en": "Sanfang Qixiang Historic District", "id": "Kawasan Bersejarah Sanfang Qixiang" },
+        { "zh": "福道3号口 · 福州国家森林公园", "en": "Fudao Skywalk Entrance 3 & Forest Park", "id": "Jalur Hutan Fudao Pintu 3 & Taman Hutan" },
+        { "zh": "上下杭", "en": "Shangxiahang Historic Waterfront (NYE evening)", "id": "Kanal Lampion Shangxiahang (Malam Tahun Baru)" }
       ]
     },
     {
       "id": "quanzhou",
       "step": "Stop 3",
+      "step_id": "Kota 3",
       "en": "Quanzhou",
       "zh": "泉州",
       "nights": 1,
       "dates": "Jan 1 (1 Night)",
+      "dates_id": "1 Jan (1 Malam)",
       "stay": "Old City near West Street / Licheng (鲤城区 · 西街)",
+      "stay_id": "Kota Tua dekat Jalan Barat / Licheng (鲤城区 · 西街)",
       "hotelBooked": false,
       "defaultRate": 99,
       "hotelHint": "Atour Shengshi Plaza (shortlist)",
+      "hotelHint_id": "Pilihan: Atour Shengshi Plaza (belum dipesan)",
       "days": [
         {
           "date": "Fri Jan 1",
+          "date_id": "Jum 1 Jan",
           "travel": "🚄 AM Train Fuzhou → Quanzhou",
+          "travel_id": "🚄 Kereta Pagi Fuzhou → Quanzhou",
           "travelType": "am",
           "title": "Ancient Maritime Silk Road & West Street",
+          "title_id": "Kuil Kaiyuan & Kuliner Jalan Barat",
           "items": [
             "Morning high-speed train Fuzhou → Quanzhou (~1h25).",
             "Afternoon: Kaiyuan Temple (开元寺, ~1–1.5h) with its twin stone pagodas + West Street (西街, ~2.5–3h) food & snacks."
           ],
+          "items_id": [
+            "Kereta cepat pagi Fuzhou → Quanzhou (~1 jam 25 mnt).",
+            "Sore: mengunjungi Kuil Kaiyuan (开元寺, ~1–1,5 jam) dengan pagoda batu kembar + kuliner & jajanan di Jalan Barat (西街, ~2,5–3 jam)."
+          ],
           "transport": "🚕 Quanzhou Stn → Old City: DiDi ~20–25 min (no metro in Quanzhou) · 🚶 West St ↔ Kaiyuan Temple: 5–10m walk.",
-          "tip": "15-day train booking opens Fri Dec 18 on 12306."
+          "transport_id": "🚕 Stasiun Quanzhou → Kota Tua: DiDi ~20–25 mnt (tidak ada metro di Quanzhou) · 🚶 Jalan Barat ↔ Kuil Kaiyuan: jalan kaki 5–10 mnt.",
+          "tip": "15-day train booking opens Fri Dec 18 on 12306.",
+          "tip_id": "Pemesanan tiket kereta dibuka Jumat 18 Des di 12306."
         },
         {
           "date": "Sat Jan 2",
+          "date_id": "Sab 2 Jan",
           "travel": "🚄 PM Train Quanzhou → Guangzhou",
+          "travel_id": "🚄 Kereta Sore Quanzhou → Guangzhou",
           "travelType": "pm",
           "title": "Morning Choice → Afternoon Train to Guangzhou",
+          "title_id": "Pilihan Pagi → Kereta Sore ke Guangzhou",
           "items": [
             "Morning: pick either the Old Town temple arc (Yuanmiao 30–40m → Guandi 30–45m → Tianhou 30–45m; ~2–2.5h) OR Mount Qingyuan (~2–2.5h) + West Lake Park (~45m–1h).",
             "Afternoon (PM): board high-speed train Quanzhou → Guangzhou (only PM travel leg of the trip!)."
           ],
+          "items_id": [
+            "Pagi: pilih rute kuil Kota Tua (Yuanmiao 30–40 mnt → Guandi 30–45 mnt → Tianhou 30–45 mnt; ~2–2,5 jam) ATAU Gunung Qingyuan (~2–2,5 jam) + Taman Danau Barat (~45 mnt–1 jam).",
+            "Sore: naik kereta cepat Quanzhou → Guangzhou (satu-satunya perjalanan kereta di sore hari!)."
+          ],
           "transport": "🚶 Temple arc: 10–15m walk between stops (or 🚕 Qingyuan/West Lake: 15–20m DiDi) · 🚕 Hotel → Quanzhou Stn: DiDi ~20–25m.",
-          "tip": "Look for a faster ~4h afternoon train on Sat Dec 19 when 12306 opens!"
+          "transport_id": "🚶 Rute kuil: jalan kaki 10–15 mnt antar kuil (atau 🚕 DiDi 15–20 mnt ke Qingyuan) · 🚕 Hotel → Stasiun Quanzhou: DiDi ~20–25 mnt.",
+          "tip": "Look for a faster ~4h afternoon train on Sat Dec 19 when 12306 opens!",
+          "tip_id": "Cari kereta sore yang cepat (~4 jam) saat pemesanan dibuka Sabtu 19 Des di 12306!"
         }
       ],
       "pocketSpots": [
-        { "zh": "西街 · 开元寺", "en": "West Street & Kaiyuan Temple" },
-        { "zh": "清源山 · 西湖公园", "en": "Mount Qingyuan & West Lake Park" },
-        { "zh": "关岳庙 · 天后宫", "en": "Guandi Temple & Tianhou Palace" }
+        { "zh": "西街 · 开元寺", "en": "West Street & Kaiyuan Temple", "id": "Jalan Barat & Kuil Kaiyuan" },
+        { "zh": "清源山 · 西湖公园", "en": "Mount Qingyuan & West Lake Park", "id": "Gunung Qingyuan & Taman Danau Barat" },
+        { "zh": "关岳庙 · 天后宫", "en": "Guandi Temple & Tianhou Palace", "id": "Kuil Guandi & Istana Tianhou" }
       ]
     },
     {
       "id": "guangzhou",
       "step": "Stop 4",
+      "step_id": "Kota 4",
       "en": "Guangzhou",
       "zh": "广州",
       "nights": 3,
       "dates": "Jan 2 – Jan 4",
+      "dates_id": "2 Jan – 4 Jan",
       "stay": "Near Beijing Road / Yuexiu (越秀区 · 北京路)",
+      "stay_id": "Dekat Jalan Beijing / Yuexiu (越秀区 · 北京路)",
       "hotelBooked": false,
       "defaultRate": 54,
       "hotelHint": "Rezen Select (shortlist)",
+      "hotelHint_id": "Pilihan: Rezen Select (belum dipesan)",
       "days": [
         {
           "date": "Sat Jan 2",
+          "date_id": "Sab 2 Jan",
           "travel": "🚄 Arr PM from Quanzhou",
+          "travel_id": "🚄 Tiba Sore dari Quanzhou",
           "travelType": "pm",
           "title": "Arrive Guangzhou & Beijing Road Night Walk",
+          "title_id": "Tiba di Guangzhou & Jalan Malam Jalan Beijing",
           "items": [
             "Check in near Beijing Road / Yuexiu after the afternoon train.",
             "Easy dinner of Cantonese dim sum / claypot rice & evening stroll past glowing Dafo Temple (大佛寺, ~1.5–2h)."
           ],
+          "items_id": [
+            "Check-in di sekitar Jalan Beijing / Yuexiu setelah tiba dari kereta sore.",
+            "Makan malam santai dim sum / nasi claypot Kanton & jalan malam melewati Kuil Dafo yang bercahaya (大佛寺, ~1,5–2 jam)."
+          ],
           "transport": "🚇 Metro Line 1/2 (to Gongyuanqian) or 🚕 DiDi ~20–35 min from rail station · 🚶 Beijing Rd & Dafo Temple: 5m walk.",
-          "tip": "Guangzhou now has 3 full nights — plenty of breathing room!"
+          "transport_id": "🚇 Metro Jalur 1/2 (ke Gongyuanqian) atau 🚕 DiDi ~20–35 mnt dari stasiun · 🚶 Jalan Beijing & Kuil Dafo: jalan kaki 5 mnt.",
+          "tip": "Guangzhou now has 3 full nights — plenty of breathing room!",
+          "tip_id": "Guangzhou sekarang 3 malam penuh — waktu santai tanpa terburu-buru!"
         },
         {
           "date": "Sun Jan 3",
+          "date_id": "Min 3 Jan",
           "travel": "🛍️ City & Skyline Day",
+          "travel_id": "🛍️ Belanja & Pemandangan Kota",
           "travelType": "am",
           "title": "Beijing Road, Tianhe Shopping & Huacheng Square",
+          "title_id": "Jalan Beijing, Belanja Tianhe & Alun-Alun Huacheng",
           "items": [
             "Daytime: Beijing Road (~1–1.5h) + Tianhe (天河, ~3–3.5h) clothes & electronics shopping.",
             "Evening: Huacheng Square (花城广场, ~1.5h) for the lit-up Canton Tower skyline."
           ],
+          "items_id": [
+            "Siang: Jalan Beijing (~1–1,5 jam) + belanja pakaian & elektronik di Tianhe (天河, ~3–3,5 jam).",
+            "Malam: Alun-Alun Huacheng (花城广场, ~1,5 jam) untuk melihat pemandangan lampu Menara Canton."
+          ],
           "transport": "🚇 Metro Line 1 (Gongyuanqian → Tiyu Xilu, ~15m) or 🚕 DiDi ~20m · 🚶 Tianhe → Huacheng Sq (~15–20m) · 🚇/🚕 ~20m back.",
-          "tip": "Great day for local Cantonese street snacks and shopping."
+          "transport_id": "🚇 Metro Jalur 1 (Gongyuanqian → Tiyu Xilu, ~15 mnt) atau 🚕 DiDi ~20 mnt · 🚶 Tianhe → Huacheng (~15–20 mnt) · 🚇/🚕 ~20 mnt pulang.",
+          "tip": "Great day for local Cantonese street snacks and shopping.",
+          "tip_id": "Hari yang pas untuk kuliner jajanan Kanton dan belanja santai."
         },
         {
           "date": "Mon Jan 4",
+          "date_id": "Sen 4 Jan",
           "travel": "🏮 Old Canton Day",
+          "travel_id": "🏮 Wisata Kota Tua Kanton",
           "travelType": "am",
           "title": "Shamian Island → Yongqing Fang → Lychee Bay → Liurong",
+          "title_id": "Pulau Shamian → Yongqing Fang → Teluk Leci → Kuil Liurong",
           "items": [
             "Morning in Liwan (S → N, zero backtracking): leafy Shamian Island (沙面岛, ~1.5h) → walk 10–15m north to Yongqing Fang (永庆坊, ~1.5–2h) → walk 5–10m north to Lychee Bay (荔枝湾, ~1–1.5h).",
             "Hop Metro Line 1 or DiDi back east to Six Banyan / Liurong Temple (六榕寺, ~45m), then walk back to Beijing Road."
           ],
+          "items_id": [
+            "Pagi di Liwan (rute searah selatan ke utara): Pulau Shamian yang rindang (沙面岛, ~1,5 jam) → jalan kaki 10–15 mnt ke Yongqing Fang (永庆坊, ~1,5–2 jam) → jalan kaki 5–10 mnt ke Teluk Leci / Lychee Bay (荔枝湾, ~1–1,5 jam).",
+            "Naik Metro Jalur 1 atau DiDi ke Kuil Liurong / Enam Beringin (六榕寺, ~45 mnt), lalu jalan kaki kembali ke Jalan Beijing."
+          ],
           "transport": "🚇 Metro L1 (Huangsha, ~15m) or 🚕 DiDi ~15m to Shamian · 🚶 Yongqing Fang (10–15m) → 🚶 Lychee Bay (5–10m) · 🚇/🚕 ~12–15m to Liurong Temple → 🚶 10–15m to hotel.",
-          "tip": "Extra night here makes this a relaxed, unhurried full day."
+          "transport_id": "🚇 Metro L1 (Huangsha, ~15 mnt) atau 🚕 DiDi ~15 mnt ke Shamian · 🚶 Yongqing Fang (10–15 mnt) → 🚶 Teluk Leci (5–10 mnt) · 🚇/🚕 ~12–15 mnt ke Kuil Liurong → 🚶 10–15 mnt ke hotel.",
+          "tip": "Extra night here makes this a relaxed, unhurried full day.",
+          "tip_id": "Dengan 3 malam di sini, hari ini bisa dinikmati dengan sangat santai."
         }
       ],
       "pocketSpots": [
-        { "zh": "北京路 · 大佛寺", "en": "Beijing Road & Dafo Temple" },
-        { "zh": "沙面岛 · 永庆坊", "en": "Shamian Island & Yongqing Fang (Liwan)" },
-        { "zh": "花城广场 · 广州塔", "en": "Huacheng Square & Canton Tower (night view)" }
+        { "zh": "北京路 · 大佛寺", "en": "Beijing Road & Dafo Temple", "id": "Jalan Beijing & Kuil Dafo" },
+        { "zh": "沙面岛 · 永庆坊", "en": "Shamian Island & Yongqing Fang (Liwan)", "id": "Pulau Shamian & Yongqing Fang (Liwan)" },
+        { "zh": "花城广场 · 广州塔", "en": "Huacheng Square & Canton Tower (night view)", "id": "Alun-Alun Huacheng & Menara Canton" }
       ]
     },
     {
       "id": "shenzhen",
       "step": "Stop 5",
+      "step_id": "Kota 5",
       "isNew": true,
       "en": "Shenzhen",
       "zh": "深圳",
       "nights": 1,
       "dates": "Jan 5 (1 Night)",
+      "dates_id": "5 Jan (1 Malam)",
       "stay": "Futian / Huaqiangbei / Nanshan (福田 / 华强北 · TBD)",
+      "stay_id": "Futian / Huaqiangbei / Nanshan (福田 / 华强北 · menyusul)",
       "hotelBooked": false,
       "defaultRate": 85,
       "hotelHint": "New stop — pick hotel",
+      "hotelHint_id": "Kota baru — pilih hotel",
       "days": [
         {
           "date": "Tue Jan 5",
+          "date_id": "Sel 5 Jan",
           "travel": "🚄 AM Train Guangzhou → Shenzhen",
+          "travel_id": "🚄 Kereta Pagi Guangzhou → Shenzhen",
           "travelType": "am",
           "title": "Tech Capital, Electronics & Coastal Park",
+          "title_id": "Pusat Elektronik Huaqiangbei & Taman Pesisir",
           "items": [
             "Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min).",
             "Idea: Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch.",
             "Afternoon/evening idea: Shenzhen Bay Park (深圳湾公园) sunset walk or OCT Loft (华侨城创意文化园) (~1.5–2h)."
           ],
+          "items_id": [
+            "Kereta cepat pagi Guangzhou → Shenzhen (~30–45 mnt).",
+            "Rencana: pasar elektronik terkenal dunia Huaqiangbei (华强北, ~2,5–3 jam) + makan siang.",
+            "Sore/malam: jalan santai sunset di Taman Teluk Shenzhen (深圳湾公园) atau kawasan seni OCT Loft (华侨城创意文化园) (~1,5–2 jam)."
+          ],
           "transport": "🚇/🚕 Hotel ↔ Huaqiangbei (~10–15m) · 🚇 Metro Line 9/1 or 🚕 DiDi (~20–25m) to Shenzhen Bay Park / OCT Loft · Next AM: 🚇/🚕 10–20m to Futian/SZ North Stn.",
-          "tip": "15-day train booking opens Tue Dec 22. Staying near Futian Station makes the Jan 6 AM hop to Hong Kong only ~14 minutes!"
+          "transport_id": "🚇/🚕 Hotel ↔ Huaqiangbei (~10–15 mnt) · 🚇 Metro Jalur 9/1 atau 🚕 DiDi (~20–25 mnt) ke Taman Teluk Shenzhen / OCT Loft · Besok pagi: 🚇/🚕 10–20 mnt ke Stasiun Futian/Shenzhen Utara.",
+          "tip": "15-day train booking opens Tue Dec 22. Staying near Futian Station makes the Jan 6 AM hop to Hong Kong only ~14 minutes!",
+          "tip_id": "Tiket kereta dibuka Selasa 22 Des. Menginap dekat Stasiun Futian membuat perjalanan ke Hong Kong besok pagi hanya ~14 menit!"
         }
       ],
       "pocketSpots": [
-        { "zh": "华强北电子市场", "en": "Huaqiangbei Electronics Market" },
-        { "zh": "深圳湾公园", "en": "Shenzhen Bay Coastal Park" },
-        { "zh": "福田站 / 深圳北站", "en": "Futian / Shenzhen North HSR Station" }
+        { "zh": "华强北电子市场", "en": "Huaqiangbei Electronics Market", "id": "Pasar Elektronik Huaqiangbei" },
+        { "zh": "深圳湾公园", "en": "Shenzhen Bay Coastal Park", "id": "Taman Pesisir Teluk Shenzhen" },
+        { "zh": "福田站 / 深圳北站", "en": "Futian / Shenzhen North HSR Station", "id": "Stasiun Kereta Cepat Futian / Shenzhen Utara" }
       ]
     },
     {
       "id": "hongkong",
       "step": "Stop 6",
+      "step_id": "Kota 6",
       "en": "Hong Kong",
       "zh": "香港",
       "nights": 3,
       "dates": "Jan 6 – Jan 9",
+      "dates_id": "6 Jan – 9 Jan",
       "stay": "Tsim Sha Tsui (尖沙咀)",
+      "stay_id": "Tsim Sha Tsui (尖沙咀)",
       "hotelBooked": false,
       "defaultRate": 130,
       "hotelHint": "Empire Kowloon (shortlist)",
+      "hotelHint_id": "Pilihan: Empire Kowloon (belum dipesan)",
       "days": [
         {
           "date": "Wed Jan 6",
+          "date_id": "Rab 6 Jan",
           "travel": "🚄 AM Train Shenzhen → HK",
+          "travel_id": "🚄 Kereta Pagi Shenzhen → HK",
           "travelType": "am",
           "title": "Cross into Hong Kong & Harbourfront Lights",
+          "title_id": "Masuk Hong Kong & Pertunjukan Lampu Pelabuhan",
           "items": [
             "Morning high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min; immigration inside West Kowloon).",
             "Afternoon: settle into Tsim Sha Tsui.",
             "Evening: TST Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free, ~1.5–2h)."
           ],
+          "items_id": [
+            "Kereta cepat pagi Shenzhen → Hong Kong West Kowloon (~14–18 mnt; imigrasi langsung di dalam stasiun West Kowloon).",
+            "Siang: check-in & santai di Tsim Sha Tsui.",
+            "Malam: jalan di TST Promenade / Avenue of Stars + pertunjukan lampu Symphony of Lights pukul 20:00 (gratis, ~1,5–2 jam)."
+          ],
           "transport": "🚕 West Kowloon → TST hotel: 2 taxis/Uber (~5–10m with luggage) or 15–20m walk · 🚶 TST Promenade: 10–15m walk.",
-          "tip": "Buy this train ticket on Wed Dec 23 — it is your required onward-travel proof for the 240h visa-free transit!"
+          "transport_id": "🚕 West Kowloon → Hotel TST: 2 taksi/Uber (~5–10 mnt dengan koper) atau jalan 15–20 mnt · 🚶 TST Promenade: jalan kaki 10–15 mnt.",
+          "tip": "Buy this train ticket on Wed Dec 23 — it is your required onward-travel proof for the 240h visa-free transit!",
+          "tip_id": "Beli tiket kereta ini Rabu 23 Des — ini bukti perjalanan keluar wajib untuk bebas visa transit 240 jam!"
         },
         {
           "date": "Thu Jan 7",
+          "date_id": "Kam 7 Jan",
           "travel": "⛴️ Star Ferry & The Peak",
+          "travel_id": "⛴️ Star Ferry & Victoria Peak",
           "travelType": "am",
           "title": "Victoria Peak Circle Walk & Kowloon",
+          "title_id": "Jalan Santai Victoria Peak & Kowloon",
           "items": [
             "Star Ferry to Central → Peak Tram up → Victoria Peak Circle Walk (~3–3.5h total incl. views/lunch).",
             "Afternoon: Kowloon Park (~1–1.5h) or museums; optional Temple Street Night Market (~1.5h)."
           ],
+          "items_id": [
+            "Naik Star Ferry ke Central → Peak Tram naik ke puncak → Victoria Peak Circle Walk (~3–3,5 jam termasuk foto & makan siang).",
+            "Sore: Taman Kowloon (~1–1,5 jam) atau museum; malam opsional Pasar Malam Temple Street (~1,5 jam)."
+          ],
           "transport": "🚶 10–15m to Star Ferry → ⛴️ Central → 🚶 15m (or Bus 15C/taxi) to Peak Tram · 🚇 MTR / 🚶 15–20m around Kowloon & Temple St.",
-          "tip": "Book Peak Tram timed return tickets starting Mon Dec 8 on the official webstore (webstore.thepeak.com.hk)."
+          "transport_id": "🚶 10–15 mnt ke Star Ferry → ⛴️ Central → 🚶 15 mnt (atau Bus 15C/taksi) ke Peak Tram · 🚇 MTR / 🚶 15–20 mnt di sekitar Kowloon & Temple St.",
+          "tip": "Book Peak Tram timed return tickets starting Mon Dec 8 on the official webstore (webstore.thepeak.com.hk).",
+          "tip_id": "Tiket Peak Tram PP dibuka mulai Senin 8 Des di situs resmi (webstore.thepeak.com.hk)."
         },
         {
           "date": "Fri Jan 8",
+          "date_id": "Jum 8 Jan",
           "travel": "🛍️ Final Shopping Day",
+          "travel_id": "🛍️ Hari Belanja Terakhir",
           "travelType": "am",
           "title": "Harbour City, K11 MUSEA & Nathan Road",
+          "title_id": "Harbour City, K11 MUSEA & Jalan Nathan",
           "items": [
             "Clothes & electronics shopping along Harbour City, K11 MUSEA, Nathan & Canton Road (~4–5h at own pace).",
             "Pack up for the early morning flight home."
           ],
+          "items_id": [
+            "Belanja pakaian & elektronik di Harbour City, K11 MUSEA, Jalan Nathan & Canton (~4–5 jam dengan santai).",
+            "Kemas koper untuk penerbangan pulang pagi esok hari."
+          ],
           "transport": "🚶 All shopping spots 5–15m walk from TST · Sat Jan 9 airport: 🚕 10m to Kowloon Stn + Airport Express (24m), OR A21/A25 bus (45–55m), OR 2 direct taxis (35–40m).",
-          "tip": "Departure note for Sat Jan 9 (CX777 at 09:15): Airport Express leaves from Kowloon Station (not West Kowloon), or take the A21/A25 airport bus."
+          "transport_id": "🚶 Semua area belanja 5–15 mnt jalan kaki dari TST · Bandara Sab 9 Jan: 🚕 10 mnt ke Stasiun Kowloon + Airport Express (24 mnt), ATAU bus A21/A25 (45–55 mnt), ATAU 2 taksi langsung (35–40 mnt).",
+          "tip": "Departure note for Sat Jan 9 (CX777 at 09:15): Airport Express leaves from Kowloon Station (not West Kowloon), or take the A21/A25 airport bus.",
+          "tip_id": "Catatan pulang Sab 9 Jan (CX777 jam 09:15): Airport Express berangkat dari Stasiun Kowloon (bukan West Kowloon), atau bisa naik bus bandara A21/A25."
         }
       ],
       "pocketSpots": [
-        { "zh": "尖沙咀星光大道", "en": "Tsim Sha Tsui Promenade & Avenue of Stars" },
-        { "zh": "太平山顶 · 天星小轮", "en": "Victoria Peak & Star Ferry" },
-        { "zh": "海港城 · 庙街夜市", "en": "Harbour City & Temple Street Night Market" }
+        { "zh": "尖沙咀星光大道", "en": "Tsim Sha Tsui Promenade & Avenue of Stars", "id": "Tsim Sha Tsui Promenade & Avenue of Stars" },
+        { "zh": "太平山顶 · 天星小轮", "en": "Victoria Peak & Star Ferry", "id": "Puncak Victoria Peak & Star Ferry" },
+        { "zh": "海港城 · 庙街夜市", "en": "Harbour City & Temple Street Night Market", "id": "Harbour City & Pasar Malam Temple Street" }
       ]
     }
   ],
   "bookings": [
-    { "id": "b0", "title": "Hong Kong Peak Tram (for Thu Jan 7)", "opens": "2026-12-08", "time": "30 days ahead · official webstore only", "channel": "webstore.thepeak.com.hk", "urgent": true },
-    { "id": "b2", "title": "Train: Xiamen → Fuzhou (Wed Dec 30 AM)", "opens": "2026-12-16", "time": "15-day rail drop", "channel": "12306 App", "urgent": true },
-    { "id": "b3", "title": "Train: Fuzhou → Quanzhou (Fri Jan 1 AM)", "opens": "2026-12-18", "time": "15-day rail drop", "channel": "12306 App", "urgent": false },
-    { "id": "b4", "title": "Train: Quanzhou → Guangzhou (Sat Jan 2 PM)", "opens": "2026-12-19", "time": "15-day rail drop · Pick PM train!", "channel": "12306 App", "urgent": false },
-    { "id": "b5", "title": "Train: Guangzhou → Shenzhen (Tue Jan 5 AM)", "opens": "2026-12-22", "time": "15-day rail drop (NEW leg)", "channel": "12306 App", "urgent": false },
-    { "id": "b6", "title": "Train: Shenzhen → Hong Kong (Wed Jan 6 AM)", "opens": "2026-12-23", "time": "Visa-free transit onward proof!", "channel": "12306 / MTR", "urgent": true }
+    { "id": "b0", "title": "Hong Kong Peak Tram (for Thu Jan 7)", "title_id": "Tiket Peak Tram Hong Kong (untuk Kam 7 Jan)", "opens": "2026-12-08", "time": "30 days ahead · official webstore only", "time_id": "30 hari sebelumnya · hanya situs resmi", "channel": "webstore.thepeak.com.hk", "urgent": true },
+    { "id": "b2", "title": "Train: Xiamen → Fuzhou (Wed Dec 30 AM)", "title_id": "Kereta: Xiamen → Fuzhou (Rab 30 Des Pagi)", "opens": "2026-12-16", "time": "15-day rail drop", "time_id": "Buka 15 hari sebelumnya", "channel": "12306 App", "urgent": true },
+    { "id": "b3", "title": "Train: Fuzhou → Quanzhou (Fri Jan 1 AM)", "title_id": "Kereta: Fuzhou → Quanzhou (Jum 1 Jan Pagi)", "opens": "2026-12-18", "time": "15-day rail drop", "time_id": "Buka 15 hari sebelumnya", "channel": "12306 App", "urgent": false },
+    { "id": "b4", "title": "Train: Quanzhou → Guangzhou (Sat Jan 2 PM)", "title_id": "Kereta: Quanzhou → Guangzhou (Sab 2 Jan Sore)", "opens": "2026-12-19", "time": "15-day rail drop · Pick PM train!", "time_id": "Buka 15 hari sebelumnya · Pilih kereta sore!", "channel": "12306 App", "urgent": false },
+    { "id": "b5", "title": "Train: Guangzhou → Shenzhen (Tue Jan 5 AM)", "title_id": "Kereta: Guangzhou → Shenzhen (Sel 5 Jan Pagi)", "opens": "2026-12-22", "time": "15-day rail drop (NEW leg)", "time_id": "Buka 15 hari sebelumnya (rute BARU)", "channel": "12306 App", "urgent": false },
+    { "id": "b6", "title": "Train: Shenzhen → Hong Kong (Wed Jan 6 AM)", "title_id": "Kereta: Shenzhen → Hong Kong (Rab 6 Jan Pagi)", "opens": "2026-12-23", "time": "Visa-free transit onward proof!", "time_id": "Bukti keluar wajib bebas visa transit 240 jam!", "channel": "12306 / MTR", "urgent": true }
   ]
 }
