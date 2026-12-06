@@ -18,7 +18,7 @@ Family trip to China after Christmas, planned by Grant Taylor and his sister-in-
 | Depart | Hong Kong, Sat Jan 9, 2027 at 09:15 — CX777 (Cathay Pacific) → Jakarta, arrives 13:20 (HKG T1 → CGK T3), Economy Light |
 | Flights | In: MF868 Xiamen Airlines, Jakarta 13:35 → Xiamen 20:05, Mon Dec 28 (direct, all 8 ticketed). Out: CX777 (above). Booking refs live in the Drive sheet, not here |
 | Entry | 240-hour visa-free transit via Xiamen (US + Indonesian passports eligible). The Shenzhen → Hong Kong train ticket (Jan 6 AM) is the onward-travel proof — buy it Dec 23, before flying |
-| Hotels | **Xiamen booked:** Xiamen Yilu Shuyuan Hotel (Zhongshan Rd / Siming). Remaining 5 cities not yet booked — shortlists in Drive sheet (Hotels tab); update night counts and add Shenzhen (1 night). |
+| Hotels | **2 of 6 booked:** Xiamen (Xiamen Yilu Shuyuan Hotel) · Fuzhou (Huayue Hotel Fuzhou, 60m from Nanmendou Stn). Remaining 4 cities unbooked — shortlists in Drive sheet (Hotels tab). |
 
 ## Who's going — 8 people
 
@@ -55,8 +55,8 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 - **Mon Dec 28** (✈️ MF868 · Arr 20:05) — **Arrive Xiamen & Late-Night Street Food:** Direct flight Jakarta (13:35) → Xiamen Gaoqi (20:05) on Xiamen Airlines MF868. · 240-hour visa-free transit border inspection at Xiamen airport. · Drop bags near Zhongshan Road (中山路) for a relaxed evening walk and local snacks (~1.5–2h). *Getting around:* 🚕 Airport → Hotel: DiDi ~25–30 min (2 cars for 8) · Evening: walk Zhongshan Rd.
 - **Tue Dec 29** (🥾 South-Coast Cluster) — **Bashi Market Breakfast → Nanputuo → Shapowei → Beach & Zengcuoan:** Start with local breakfast at Bashi Market (八市, ~45–60m — 5–10m walk from hotel!). · DiDi to Nanputuo Temple (南普陀寺, ~1h) — optional quick detour to Huaxin Road (华新路) old villas (~30–45m). · Walk 15–20m (or 5m DiDi) to Shapowei (沙坡尾) for historic harbor views, indie shops & lunch (~2–2.5h). · Take a quick 6–8m DiDi straight to Baicheng Beach (白城沙滩) → walk Mountain-to-Sea Trail east (山海健康步道, ~1.5–2h) → Zengcuoan Village (曾厝垵) for sunset & dinner (~1.5–2h). *Getting around:* 🚶 Hotel → Bashi Market (5–10m) · 🚕 Bashi → Nanputuo (10–15m DiDi) · 🚶 Shapowei (15–20m) · 🚕 Baicheng (6–8m DiDi) · 🚶 Trail → Zengcuoan · 🚕 Hotel (15–20m DiDi).
 
-**Fuzhou (福州) — 2 nights (Dec 30 – Dec 31), stay: Gulou, near Sanfang Qixiang (鼓楼区 · 三坊七巷)**
-- **Wed Dec 30** (🚄 AM Train Xiamen → Fuzhou) — **West Lake Park → Three Lanes & Seven Alleys → Yushan:** Morning high-speed train from Xiamen to Fuzhou (~1h45). · Afternoon (NW → SE, zero backtracking): start at Fuzhou West Lake Park (西湖公园, ~1–1.5h), stroll SE into Sanfang Qixiang (三坊七巷, ~2–2.5h) historic lanes. · Finish just east across the street at Yushan Hill & White Pagoda (于山白塔, ~45m–1h). *Getting around:* 🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 (Dongjiekou) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.
+**Fuzhou (福州) — 2 nights (Dec 30 – Dec 31), booked: Huayue Hotel Fuzhou (华悦酒店 · 南门兜地铁站 60m)**
+- **Wed Dec 30** (🚄 AM Train Xiamen → Fuzhou) — **West Lake Park → Three Lanes & Seven Alleys → Yushan:** Morning high-speed train from Xiamen to Fuzhou (~1h45). · Afternoon (NW → SE, zero backtracking): start at Fuzhou West Lake Park (西湖公园, ~1–1.5h), stroll SE into Sanfang Qixiang (三坊七巷, ~2–2.5h) historic lanes. · Finish just east across the street at Yushan Hill & White Pagoda (于山白塔, ~45m–1h). *Getting around:* 🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 direct to Nanmendou (60m to hotel!) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.
 - **Thu Dec 31 (NYE)** (🌲 Full Day in Fuzhou) — **Fudao Skywalk, Forest Park & NYE at Shangxiahang:** Morning northern outing: Fudao Entrance 3 elevated forest trail (福道3号口, ~1.5–2h) + Fuzhou National Forest Park (~2–2.5h), then afternoon rest. · New Year’s Eve evening: Shangxiahang (上下杭, ~2–2.5h) lantern-lit canals and local eats. *Getting around:* 🚕 Hotel → Fudao (15–20m DiDi) → Forest Park (20–25m DiDi) → City (25–30m DiDi) · 🚕 Shangxiahang: 10–15m DiDi each way.
 
 **Quanzhou (泉州) — 1 night (Jan 1 (1 Night)), stay: Old City near West Street / Licheng (鲤城区 · 西街)**
@@ -94,7 +94,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 ## Open decisions / to do
 
-- [ ] Hotels — **Xiamen booked (Xiamen Yilu Shuyuan Hotel)**; pick and book remaining 5 cities (Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n)
+- [ ] Hotels — **Xiamen & Fuzhou booked** (Xiamen Yilu Shuyuan Hotel, Huayue Hotel Fuzhou); pick and book remaining 4 cities (Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n)
 - [ ] Pick exact train numbers for the updated dates — especially the **Sat Jan 2 PM** Quanzhou → Guangzhou train and **Jan 5–6** Shenzhen legs
 - [ ] Decide Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
 - [ ] Pick Shenzhen hotel area & Jan 5 sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft)

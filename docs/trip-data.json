@@ -99,12 +99,15 @@
       "nights": 2,
       "dates": "Dec 30 – Dec 31",
       "dates_id": "30 Des – 31 Des",
-      "stay": "Gulou, near Sanfang Qixiang (鼓楼区 · 三坊七巷)",
-      "stay_id": "Gulou, dekat Sanfang Qixiang (鼓楼区 · 三坊七巷)",
-      "hotelBooked": false,
+      "stay": "Huayue Hotel Fuzhou (华悦酒店 · 南门兜地铁站 60m)",
+      "stay_id": "Huayue Hotel Fuzhou (华悦酒店 · 60m dari Stasiun Nanmendou)",
+      "hotelBooked": true,
+      "hotelAddressZh": "华悦酒店(南门兜地铁站店) · 福州市鼓楼区八一七中路11号君临盛世茶亭华商楼6层",
+      "hotelAddressEn": "Huayue Hotel Fuzhou (6F, No. 11 Bayiqi Middle Rd, Gulou · 60m from Nanmendou Stn · verify on booking)",
+      "hotelAddressId": "Huayue Hotel Fuzhou (Lt. 6, No. 11 Bayiqi Middle Rd, Gulou · 60m dari Stasiun Nanmendou · cek ulang di bukti booking)",
       "defaultRate": 76,
-      "hotelHint": "Fuzhou Yue Hotel (shortlist)",
-      "hotelHint_id": "Pilihan: Fuzhou Yue Hotel (belum dipesan)",
+      "hotelHint": "Booked: Huayue Hotel Fuzhou",
+      "hotelHint_id": "Sudah Dipesan: Huayue Hotel Fuzhou",
       "days": [
         {
           "date": "Wed Dec 30",
@@ -124,8 +127,8 @@
             "Sore (rute searah tanpa bolak-balik): mulai di Taman Danau Barat Fuzhou (西湖公园, ~1–1,5 jam), lalu jalan kaki ke kawasan bersejarah Sanfang Qixiang (三坊七巷, ~2–2,5 jam).",
             "Akhiri di seberang jalan timur: Bukit Yushan & Pagoda Putih (于山白塔, ~45 mnt–1 jam)."
           ],
-          "transport": "🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 (Dongjiekou) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.",
-          "transport_id": "🚕 Stasiun → Hotel: DiDi ~20 mnt atau 🚇 Metro Jalur 1 (Dongjiekou) · 🚕 Danau Barat (DiDi 8 mnt) → 🚶 15–20 mnt ke Sanfang Qixiang → 🚶 seberang jalan ke Yushan.",
+          "transport": "🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 direct to Nanmendou (60m to hotel!) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.",
+          "transport_id": "🚕 Stasiun → Hotel: DiDi ~20 mnt atau 🚇 Metro Jalur 1 langsung ke Nanmendou (60m ke hotel!) · 🚕 Danau Barat (DiDi 8 mnt) → 🚶 15–20 mnt ke Sanfang Qixiang → 🚶 seberang jalan ke Yushan.",
           "tip": "15-day train booking opens Wed Dec 16 on 12306.",
           "tip_id": "Pemesanan tiket kereta (15 hari sebelum berangkat) dibuka Rabu 16 Des di 12306."
         },

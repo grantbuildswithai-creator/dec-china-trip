@@ -38,7 +38,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 | Stop | Nights | Dates | Travel In | Hotel Status | 15-Day Rail Window |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **Xiamen** (`厦门`) | 2 | Dec 28–29 | MF868 Arr 20:05 (Dec 28) | **Booked:** Xiamen Yilu Shuyuan Hotel | — |
-| **Fuzhou** (`福州`) | 2 | Dec 30–31 (NYE) | **AM** train (Wed Dec 30) | Unbooked (Gulou / Sanfang Qixiang) | **Wed Dec 16** |
+| **Fuzhou** (`福州`) | 2 | Dec 30–31 (NYE) | **AM** train (Wed Dec 30) | **Booked:** Huayue Hotel Fuzhou (Nanmendou 60m) | **Wed Dec 16** |
 | **Quanzhou** (`泉州`) | 1 | Jan 1 | **AM** train (Fri Jan 1) | Unbooked (Old City / West St) | **Fri Dec 18** |
 | **Guangzhou** (`广州`) | 3 | Jan 2–4 | **PM** train (Sat Jan 2) | Unbooked (Beijing Rd / Yuexiu) | **Sat Dec 19** |
 | **Shenzhen** (`深圳`) | 1 | Jan 5 | **AM** train (Tue Jan 5) | Unbooked (Area TBD — Futian rec.) | **Tue Dec 22** |
@@ -61,7 +61,7 @@ This document summarizes the updates made during Grant & Sherly's planning sessi
 
 - [ ] **Mon Dec 8 (in 3 days!):** Book **Hong Kong Peak Tram** timed return tickets for Thu Jan 7 (`https://webstore.thepeak.com.hk` — official webstore only).
 - [ ] **Revisit Xiamen Tue Dec 29 pacing/order & stop duration estimates** after Grant runs them by the family (currently Option B: Bashi Market breakfast → Nanputuo → Shapowei lunch → DiDi to Baicheng → Trail → Zengcuoan, with Huaxin Rd as an optional maybe).
-- [ ] **Book remaining 5 hotels** (Fuzhou 2n, Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n) — record private confirmation numbers/prices in the Drive sheet and add confirmed Chinese hotel addresses to `docs/trip-data.json` (which auto-updates the **Kiddo Cards** & `README.md`).
+- [ ] **Book remaining 4 hotels** (Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n — Xiamen & Fuzhou are booked!) — record private confirmation numbers/prices in the Drive sheet and add confirmed Chinese hotel addresses to `docs/trip-data.json` (which auto-updates the **Kiddo Cards** & `README.md`).
 - [ ] **Pick exact train numbers** for the shifted dates — especially a **Sat Jan 2 PM** train for Quanzhou → Guangzhou (previous `D3319` was AM) and the Jan 5–6 Shenzhen legs.
 - [ ] **Plan Shenzhen (Tue Jan 5):** pick hotel area (Futian Station gives a ~14-min HSR hop to HK West Kowloon on Jan 6 AM) and day sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft).
 - [ ] **Decide Quanzhou Sat Jan 2 morning:** Old Town temple arc vs. Mount Qingyuan + West Lake Park before the afternoon train.
