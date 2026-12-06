@@ -324,12 +324,15 @@
       "nights": 1,
       "dates": "Jan 5 (1 Night)",
       "dates_id": "5 Jan (1 Malam)",
-      "stay": "Futian / Huaqiangbei / Nanshan (福田 / 华强北 · TBD)",
-      "stay_id": "Futian / Huaqiangbei / Nanshan (福田 / 华强北 · menyusul)",
-      "hotelBooked": false,
+      "stay": "Hyatt Place Shenzhen Dongmen (深圳东门凯悦嘉轩酒店 · 老街站H口)",
+      "stay_id": "Hyatt Place Shenzhen Dongmen (深圳东门凯悦嘉轩酒店 · Stasiun Laojie Pintu H)",
+      "hotelBooked": true,
+      "hotelAddressZh": "深圳东门凯悦嘉轩酒店 · 深圳市罗湖区建设路3018号（地铁老街站H出口）",
+      "hotelAddressEn": "Hyatt Place Shenzhen Dongmen (No. 3018 Jianshe Rd, Luohu · Above Laojie Metro Exit H)",
+      "hotelAddressId": "Hyatt Place Shenzhen Dongmen (No. 3018 Jianshe Rd, Luohu · Di atas Stasiun Metro Laojie Pintu H)",
       "defaultRate": 85,
-      "hotelHint": "New stop — pick hotel",
-      "hotelHint_id": "Kota baru — pilih hotel",
+      "hotelHint": "Booked: Hyatt Place Shenzhen Dongmen (Cat 1)",
+      "hotelHint_id": "Sudah Dipesan: Hyatt Place Shenzhen Dongmen (Cat 1)",
       "days": [
         {
           "date": "Tue Jan 5",
@@ -337,28 +340,28 @@
           "travel": "🚄 AM Train Guangzhou → Shenzhen",
           "travel_id": "🚄 Kereta Pagi Guangzhou → Shenzhen",
           "travelType": "am",
-          "title": "Tech Capital, Electronics & Coastal Park",
-          "title_id": "Pusat Elektronik Huaqiangbei & Taman Pesisir",
+          "title": "Dongmen Street Shopping, Huaqiangbei Electronics & Coastal Park",
+          "title_id": "Belanja Jalan Dongmen, Elektronik Huaqiangbei & Taman Pesisir",
           "items": [
-            "Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min).",
-            "Idea: Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch.",
-            "Afternoon/evening idea: Shenzhen Bay Park (深圳湾公园) sunset walk or OCT Loft (华侨城创意文化园) (~1.5–2h)."
+            "Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min); drop bags at Hyatt Place Dongmen (right above Laojie Metro Exit H).",
+            "Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch (direct 6-min ride on Metro Line 3 to Huaxin).",
+            "Dongmen Pedestrian Street (东门老街) right outside the hotel for bargain clothes & street food, or Shenzhen Bay Park (深圳湾公园) sunset walk (~1.5–2h)."
           ],
           "items_id": [
-            "Kereta cepat pagi Guangzhou → Shenzhen (~30–45 mnt).",
-            "Rencana: pasar elektronik terkenal dunia Huaqiangbei (华强北, ~2,5–3 jam) + makan siang.",
-            "Sore/malam: jalan santai sunset di Taman Teluk Shenzhen (深圳湾公园) atau kawasan seni OCT Loft (华侨城创意文化园) (~1,5–2 jam)."
+            "Kereta cepat pagi Guangzhou → Shenzhen (~30–45 mnt); simpan koper di Hyatt Place Dongmen (tepat di atas Stasiun Metro Laojie Pintu H).",
+            "Pasar elektronik terkenal dunia Huaqiangbei (华强北, ~2,5–3 jam) + makan siang (langsung 6 mnt naik Metro Jalur 3 ke Huaxin).",
+            "Belanja pakaian & kuliner di Jalan Dongmen (东门老街) tepat di depan hotel, atau jalan sunset di Taman Teluk Shenzhen (深圳湾公园) (~1,5–2 jam)."
           ],
-          "transport": "🚇/🚕 Hotel ↔ Huaqiangbei (~10–15m) · 🚇 Metro Line 9/1 or 🚕 DiDi (~20–25m) to Shenzhen Bay Park / OCT Loft · Next AM: 🚇/🚕 10–20m to Futian/SZ North Stn.",
-          "transport_id": "🚇/🚕 Hotel ↔ Huaqiangbei (~10–15 mnt) · 🚇 Metro Jalur 9/1 atau 🚕 DiDi (~20–25 mnt) ke Taman Teluk Shenzhen / OCT Loft · Besok pagi: 🚇/🚕 10–20 mnt ke Stasiun Futian/Shenzhen Utara.",
-          "tip": "15-day train booking opens Tue Dec 22. Staying near Futian Station makes the Jan 6 AM hop to Hong Kong only ~14 minutes!",
-          "tip_id": "Tiket kereta dibuka Selasa 22 Des. Menginap dekat Stasiun Futian membuat perjalanan ke Hong Kong besok pagi hanya ~14 menit!"
+          "transport": "🚇 Direct Metro Line 3 from Laojie → Huaxin/Huaqiangbei (~6m) · 🚇/🚕 Shenzhen Bay Park (~25m) · Next AM: 🚇 Direct Line 3 Laojie → Futian HSR (12–14m) or 🚕 2 DiDis (~20m with luggage).",
+          "transport_id": "🚇 Metro Jalur 3 langsung dari Laojie → Huaxin/Huaqiangbei (~6 mnt) · 🚇/🚕 Taman Teluk Shenzhen (~25 mnt) · Besok pagi: 🚇 Jalur 3 langsung Laojie → Stasiun Futian (12–14 mnt) atau 🚕 2 DiDi (~20 mnt dengan koper).",
+          "tip": "15-day train booking opens Tue Dec 22. Free Hyatt Place breakfast for members before your Jan 6 AM train to Hong Kong!",
+          "tip_id": "Tiket kereta dibuka Selasa 22 Des. Nikmati sarapan gratis Hyatt Place sebelum kereta pagi 6 Jan ke Hong Kong!"
         }
       ],
       "pocketSpots": [
+        { "zh": "东门老街 · 老街地铁站", "en": "Dongmen Pedestrian Street & Laojie Metro", "id": "Jalan Belanja Dongmen & Stasiun Laojie" },
         { "zh": "华强北电子市场", "en": "Huaqiangbei Electronics Market", "id": "Pasar Elektronik Huaqiangbei" },
-        { "zh": "深圳湾公园", "en": "Shenzhen Bay Coastal Park", "id": "Taman Pesisir Teluk Shenzhen" },
-        { "zh": "福田站 / 深圳北站", "en": "Futian / Shenzhen North HSR Station", "id": "Stasiun Kereta Cepat Futian / Shenzhen Utara" }
+        { "zh": "福田站 · 深圳湾公园", "en": "Futian HSR Station & Shenzhen Bay Park", "id": "Stasiun Kereta Cepat Futian & Taman Teluk Shenzhen" }
       ]
     },
     {

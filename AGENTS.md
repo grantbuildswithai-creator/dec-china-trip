@@ -54,11 +54,12 @@ China rail (12306) sells 15 days ahead, travel day counted. *(Gulangyu ferry dro
 
 ## Open threads
 
-- Hotels: **3 of 6 booked (all Fujian done!):**
+- Hotels: **4 of 6 booked:**
   - **Xiamen:** Xiamen Yilu Shuyuan Hotel (Zhongshan Rd / Siming; `厦门一鹿书院酒店`, `福建省厦门市思明区恭公路13-2-2号`).
   - **Fuzhou (booked Dec 6):** Huayue Hotel Fuzhou (Nanmendou Stn 60m; `华悦酒店(福州三坊七巷南门兜地铁站店)`, `福州市鼓楼区八一七中路11号君临盛世茶亭华商楼6层`).
   - **Quanzhou (booked Dec 6):** Yanhuo Wenling Hotel (`烟火温陵酒店(泉州古城美食街店)`, `泉州市鲤城区美食街69号3层`, on Ancient City Food Street).
-  - Remaining 3 cities unbooked: Guangzhou (3n), Shenzhen (1n, area TBD), Hong Kong (3n). Verify exact addresses against booking PDFs in Drive.
+  - **Shenzhen (booked Dec 6):** Hyatt Place Shenzhen Dongmen (World of Hyatt Cat 1; `深圳东门凯悦嘉轩酒店`, `深圳市罗湖区建设路3018号（地铁老街站H出口）` — direct Metro Line 3 to Huaqiangbei 6m & Futian HSR 12–14m).
+  - Remaining 2 cities unbooked: Guangzhou (3n), Hong Kong (3n). Verify exact addresses against booking PDFs in Drive.
 - Train numbers: need exact AM trains for Dec 30, Jan 1, Jan 5, Jan 6 and a **PM** train for Jan 2 Quanzhou→Guangzhou.
 - Sights to trim/add: Xiamen Tue Dec 29 is now set (Gulangyu dropped; south-coast cluster moved to Dec 29); Quanzhou is 1.5 days (Jan 1 PM + Jan 2 AM); Guangzhou gained a full day (3 nights); Shenzhen (Jan 5) needs sights picked.
 - Flight details: both legs recorded (see anchors). Nothing outstanding; the CX777 document itself isn't on file, only its details.

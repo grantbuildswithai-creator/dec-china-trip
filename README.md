@@ -18,7 +18,7 @@ Family trip to China after Christmas, planned by Grant Taylor and his sister-in-
 | Depart | Hong Kong, Sat Jan 9, 2027 at 09:15 — CX777 (Cathay Pacific) → Jakarta, arrives 13:20 (HKG T1 → CGK T3), Economy Light |
 | Flights | In: MF868 Xiamen Airlines, Jakarta 13:35 → Xiamen 20:05, Mon Dec 28 (direct, all 8 ticketed). Out: CX777 (above). Booking refs live in the Drive sheet, not here |
 | Entry | 240-hour visa-free transit via Xiamen (US + Indonesian passports eligible). The Shenzhen → Hong Kong train ticket (Jan 6 AM) is the onward-travel proof — buy it Dec 23, before flying |
-| Hotels | **3 of 6 booked (all Fujian locked in!):** Xiamen (Xiamen Yilu Shuyuan Hotel) · Fuzhou (Huayue Hotel Fuzhou) · Quanzhou (Yanhuo Wenling Hotel, Food St). Remaining 3 cities unbooked: Guangzhou (3n), Shenzhen (1n), Hong Kong (3n). |
+| Hotels | **4 of 6 booked:** Xiamen (Xiamen Yilu Shuyuan Hotel) · Fuzhou (Huayue Hotel Fuzhou) · Quanzhou (Yanhuo Wenling Hotel) · Shenzhen (Hyatt Place Shenzhen Dongmen, Cat 1). Remaining 2 cities unbooked: Guangzhou (3n), Hong Kong (3n). |
 
 ## Who's going — 8 people
 
@@ -68,8 +68,8 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 - **Sun Jan 3** (🛍️ City & Skyline Day) — **Beijing Road, Tianhe Shopping & Huacheng Square:** Daytime: Beijing Road (~1–1.5h) + Tianhe (天河, ~3–3.5h) clothes & electronics shopping. · Evening: Huacheng Square (花城广场, ~1.5h) for the lit-up Canton Tower skyline. *Getting around:* 🚇 Metro Line 1 (Gongyuanqian → Tiyu Xilu, ~15m) or 🚕 DiDi ~20m · 🚶 Tianhe → Huacheng Sq (~15–20m) · 🚇/🚕 ~20m back.
 - **Mon Jan 4** (🏮 Old Canton Day) — **Shamian Island → Yongqing Fang → Lychee Bay → Liurong:** Morning in Liwan (S → N, zero backtracking): leafy Shamian Island (沙面岛, ~1.5h) → walk 10–15m north to Yongqing Fang (永庆坊, ~1.5–2h) → walk 5–10m north to Lychee Bay (荔枝湾, ~1–1.5h). · Hop Metro Line 1 or DiDi back east to Six Banyan / Liurong Temple (六榕寺, ~45m), then walk back to Beijing Road. *Getting around:* 🚇 Metro L1 (Huangsha, ~15m) or 🚕 DiDi ~15m to Shamian · 🚶 Yongqing Fang (10–15m) → 🚶 Lychee Bay (5–10m) · 🚇/🚕 ~12–15m to Liurong Temple → 🚶 10–15m to hotel.
 
-**Shenzhen (深圳) — 1 night (Jan 5 (1 Night)), stay: Futian / Huaqiangbei / Nanshan (福田 / 华强北 · TBD)**
-- **Tue Jan 5** (🚄 AM Train Guangzhou → Shenzhen) — **Tech Capital, Electronics & Coastal Park:** Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min). · Idea: Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch. · Afternoon/evening idea: Shenzhen Bay Park (深圳湾公园) sunset walk or OCT Loft (华侨城创意文化园) (~1.5–2h). *Getting around:* 🚇/🚕 Hotel ↔ Huaqiangbei (~10–15m) · 🚇 Metro Line 9/1 or 🚕 DiDi (~20–25m) to Shenzhen Bay Park / OCT Loft · Next AM: 🚇/🚕 10–20m to Futian/SZ North Stn.
+**Shenzhen (深圳) — 1 night (Jan 5 (1 Night)), booked: Hyatt Place Shenzhen Dongmen (深圳东门凯悦嘉轩酒店 · 老街站H口)**
+- **Tue Jan 5** (🚄 AM Train Guangzhou → Shenzhen) — **Dongmen Street Shopping, Huaqiangbei Electronics & Coastal Park:** Quick morning high-speed train Guangzhou → Shenzhen (~30–45 min); drop bags at Hyatt Place Dongmen (right above Laojie Metro Exit H). · Huaqiangbei (华强北, ~2.5–3h) world-famous electronics markets + lunch (direct 6-min ride on Metro Line 3 to Huaxin). · Dongmen Pedestrian Street (东门老街) right outside the hotel for bargain clothes & street food, or Shenzhen Bay Park (深圳湾公园) sunset walk (~1.5–2h). *Getting around:* 🚇 Direct Metro Line 3 from Laojie → Huaxin/Huaqiangbei (~6m) · 🚇/🚕 Shenzhen Bay Park (~25m) · Next AM: 🚇 Direct Line 3 Laojie → Futian HSR (12–14m) or 🚕 2 DiDis (~20m with luggage).
 
 **Hong Kong (香港) — 3 nights (Jan 6 – Jan 9), stay: Tsim Sha Tsui (尖沙咀)**
 - **Wed Jan 6** (🚄 AM Train Shenzhen → HK) — **Cross into Hong Kong & Harbourfront Lights:** Morning high-speed train Shenzhen → Hong Kong West Kowloon (~14–18 min; immigration inside West Kowloon). · Afternoon: settle into Tsim Sha Tsui. · Evening: TST Promenade / Avenue of Stars + A Symphony of Lights at 8:00 PM (free, ~1.5–2h). *Getting around:* 🚕 West Kowloon → TST hotel: 2 taxis/Uber (~5–10m with luggage) or 15–20m walk · 🚶 TST Promenade: 10–15m walk.
@@ -94,7 +94,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 ## Open decisions / to do
 
-- [ ] Hotels — **Xiamen, Fuzhou & Quanzhou booked** (entire Fujian leg done!); pick and book remaining 3 cities (Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n)
+- [ ] Hotels — **4 of 6 booked** (Xiamen, Fuzhou, Quanzhou & Shenzhen); pick and book final 2 cities (Guangzhou 3n, Hong Kong 3n)
 - [ ] Pick exact train numbers for the updated dates — especially the **Sat Jan 2 PM** Quanzhou → Guangzhou train and **Jan 5–6** Shenzhen legs
 - [ ] Decide Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
 - [ ] Pick Shenzhen hotel area & Jan 5 sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft)
