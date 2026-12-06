@@ -649,6 +649,36 @@
       flex-shrink: 0;
     }
 
+    .hotel-dir-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .hotel-dir-card.booked {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+    }
+    .hotel-dir-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .status-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .status-pill.booked { background: #d8f3dc; color: #1b4332; }
+    .status-pill.pending { background: #fff3cd; color: #856404; }
+
     /* Print Styles for Mama & Papa Cards */
     @media print {
       .lang-switcher, #pin-gate, .hero, .nav-bar, .mp-intro, #tab-itinerary, #tab-bookings, #tab-budget { display: none !important; }
@@ -721,7 +751,7 @@
         <button class="tab-btn active" data-tab="itinerary" data-i18n="tabItinerary">🗺️ Route &amp; Day Plan</button>
         <button class="tab-btn" data-tab="bookings" data-i18n="tabBookings">⏰ Booking Windows</button>
         <button class="tab-btn" data-tab="cards" data-i18n="tabCards">🧧 Kiddo Cards</button>
-        <button class="tab-btn" data-tab="budget" data-i18n="tabBudget">🏨 Hotels &amp; 4-Room Split</button>
+        <button class="tab-btn" data-tab="budget" data-i18n="tabBudget">🏨 Hotels</button>
       </div>
       <button class="print-btn" onclick="openAndPrintCards()" data-i18n="btnPrintNav">🖨️ Print Kiddo Cards</button>
     </div>
@@ -767,19 +797,18 @@
       <div class="pocket-grid" id="pocket-grid"></div>
     </section>
 
-    <!-- TAB 4: HOTELS & 4-ROOM SPLIT -->
+    <!-- TAB 4: HOTELS -->
     <section id="tab-budget" class="panel">
       <div class="calc-grid">
         <div class="card">
-          <h2 style="font-size:20px;margin-bottom:6px;" data-i18n="budgetTitle">🏨 4-Room Hotel Budget Estimator</h2>
-          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;" data-i18n="budgetDesc">Adjust the nightly per-room USD rate as you lock in hotels for the updated night counts (4 rooms of 2). Shenzhen is ready for your pick!</p>
+          <h2 style="font-size:20px;margin-bottom:6px;" data-i18n="budgetTitle">🏨 Where We're Staying (6 Cities · 12 Nights)</h2>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:16px;" data-i18n="budgetDesc">Confirmed hotels, nights per city, and Chinese addresses for taxis. Remaining cities will update as we lock them in.</p>
           <div id="hotel-rows"></div>
         </div>
         <div class="card">
-          <h2 style="font-size:20px;margin-bottom:6px;" data-i18n="totalTitle">💰 Estimated Lodging Total</h2>
-          <div class="summary-big" id="grand-total">$0</div>
-          <p style="font-size:14px;color:var(--muted);" id="per-room-split"></p>
-          <p style="font-size:14px;color:var(--muted);margin-top:4px;" id="per-person-split"></p>
+          <h2 style="font-size:20px;margin-bottom:6px;" data-i18n="totalTitle">🛏️ Booking Progress</h2>
+          <div class="summary-big" id="hotels-progress">0 / 6</div>
+          <p style="font-size:14px;color:var(--muted);" id="hotels-nights-summary"></p>
           <hr style="border:none;border-top:1px solid var(--border);margin:18px 0;" />
           <h3 style="font-size:15px;margin-bottom:8px;" data-i18n="crewTitle">👨‍👩‍👧‍👦 The Crew (8 Travellers · 4 Rooms)</h3>
           <div class="group-chips">
@@ -815,7 +844,7 @@
         tabItinerary: '🗺️ Route & Day Plan',
         tabBookings: '⏰ Booking Windows',
         tabCards: '🧧 Kiddo Cards',
-        tabBudget: '🏨 Hotels & 4-Room Split',
+        tabBudget: '🏨 Hotels',
         btnPrintNav: '🖨️ Print Kiddo Cards',
         routeHeading: 'Interactive 6-City Rail Route (Click any city)',
         visaTitle: '🛂 240-Hour Visa-Free Transit Reminder',
@@ -824,9 +853,9 @@
         cardsTitle: '🧧 Printable Kiddo Cards',
         cardsDesc: 'Big Chinese characters + English for taxis, landmarks, and hotel addresses whenever anyone splits up from Mama & Papa. Hit Print for clean 2-up pocket cards.',
         btnPrintAll: '🖨️ Print All 6 Kiddo Cards',
-        budgetTitle: '🏨 4-Room Hotel Budget Estimator',
-        budgetDesc: 'Adjust the nightly per-room USD rate as you lock in hotels for the updated night counts (4 rooms of 2). Shenzhen is ready for your pick!',
-        totalTitle: '💰 Estimated Lodging Total',
+        budgetTitle: "🏨 Where We're Staying (6 Cities · 12 Nights)",
+        budgetDesc: 'Confirmed hotels, nights per city, and Chinese addresses for taxis. Remaining cities will update as we lock them in.',
+        totalTitle: '🛏️ Booking Progress',
         crewTitle: '👨‍👩‍👧‍👦 The Crew (8 Travellers · 4 Rooms)',
         publicReminder: '⚠️ Public repo reminder: keep confirmation numbers, PNRs, and passport details in the private Google Drive folder only.',
         nowLabel: 'Now!',
@@ -844,10 +873,9 @@
         bookedHotelLabel: '🏨 酒店地址 (Booked Hotel):',
         hotelAreaLabel: '酒店地址 (Hotel Area):',
         hotelPlaceholder: 'Write exact Chinese hotel address here once booked.',
-        roomsUnit: (n) => `${n}N × 4 rms`,
-        rateHint: 'USD / room / night',
-        perRoomSplit: (amt) => `≈ $${amt} per room (12 nights)`,
-        perPersonSplit: (amt) => `≈ $${amt} per person (all 8 travellers)`
+        statusBooked: 'Booked ✅',
+        statusToBook: 'To Book',
+        nightsBookedSummary: (bn, tn) => `${bn} of ${tn} total nights confirmed (4 rooms per city)`
       },
       id: {
         heroTitle: 'Liburan China Desember',
@@ -862,7 +890,7 @@
         tabItinerary: '🗺️ Rute & Jadwal',
         tabBookings: '⏰ Jadwal Booking',
         tabCards: '🧧 Kartu Saku',
-        tabBudget: '🏨 Hotel & Biaya 4 Kamar',
+        tabBudget: '🏨 Hotel',
         btnPrintNav: '🖨️ Cetak Kartu Saku',
         routeHeading: 'Rute Kereta 6 Kota (Klik kota mana saja)',
         visaTitle: '🛂 Pengingat Bebas Visa Transit 240 Jam',
@@ -871,9 +899,9 @@
         cardsTitle: '🧧 Kartu Saku Siap Cetak',
         cardsDesc: 'Huruf Mandarin besar + Bahasa Indonesia untuk taksi, tempat wisata, dan alamat hotel jika terpisah. Klik Cetak untuk hasil rapi 2 kartu per halaman.',
         btnPrintAll: '🖨️ Cetak Semua 6 Kartu Kota',
-        budgetTitle: '🏨 Perkiraan Biaya Hotel (4 Kamar)',
-        budgetDesc: 'Ubah tarif per kamar per malam (USD) saat hotel sudah dipesan (4 kamar isi 2 orang). Shenzhen siap dipilih!',
-        totalTitle: '💰 Total Perkiraan Hotel',
+        budgetTitle: '🏨 Daftar Hotel (6 Kota · 12 Malam)',
+        budgetDesc: 'Hotel yang sudah dipesan, jumlah malam per kota, dan alamat Mandarin untuk taksi. Kota lainnya akan diperbarui setelah dipesan.',
+        totalTitle: '🛏️ Status Pemesanan Hotel',
         crewTitle: '👨‍👩‍👧‍👦 Rombongan (8 Orang · 4 Kamar)',
         publicReminder: '⚠️ Catatan: nomor konfirmasi, kode booking, dan data paspor hanya disimpan di folder Google Drive pribadi.',
         nowLabel: 'Hari Ini!',
@@ -891,10 +919,9 @@
         bookedHotelLabel: '🏨 酒店地址 (Hotel Sudah Dipesan):',
         hotelAreaLabel: '酒店地址 (Area Hotel):',
         hotelPlaceholder: 'Tulis alamat lengkap Mandarin hotel di sini setelah dipesan.',
-        roomsUnit: (n) => `${n}M × 4 kmr`,
-        rateHint: 'USD / kamar / malam',
-        perRoomSplit: (amt) => `≈ $${amt} per kamar (12 malam)`,
-        perPersonSplit: (amt) => `≈ $${amt} per orang (total 8 orang)`
+        statusBooked: 'Sudah Dipesan ✅',
+        statusToBook: 'Belum Dipesan',
+        nightsBookedSummary: (bn, tn) => `${bn} dari ${tn} total malam sudah dipesan (4 kamar per kota)`
       }
     };
 
@@ -1082,45 +1109,33 @@
     }
 
     function renderBudget() {
-      const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
       const dict = ui();
       const rows = document.getElementById('hotel-rows');
       rows.innerHTML = cities.map(c => {
-        const rate = savedRates[c.id] ?? c.defaultRate;
+        const addrSub = currentLang === 'id' ? (c.hotelAddressId || c.hotelAddressEn) : c.hotelAddressEn;
+        const nightWord = c.nights > 1 ? dict.nightPlural : dict.nightSingular;
         return `
-          <div class="hotel-row">
-            <div>
-              <strong>${c.en} (${c.zh})</strong>
-              <div style="font-size:12px;color:var(--muted);">${t(c, 'hotelHint')}</div>
+          <div class="hotel-dir-card ${c.hotelBooked ? 'booked' : ''}">
+            <div class="hotel-dir-top">
+              <div>
+                <strong style="font-size:16px;">${c.en} (${c.zh})</strong>
+                <span style="font-size:13px;color:var(--teal);font-weight:600;margin-left:8px;">${t(c, 'dates')} · ${c.nights} ${nightWord}</span>
+              </div>
+              <span class="status-pill ${c.hotelBooked ? 'booked' : 'pending'}">${c.hotelBooked ? dict.statusBooked : dict.statusToBook}</span>
             </div>
-            <div style="font-size:13px;font-weight:600;color:var(--teal);">${dict.roomsUnit(c.nights)}</div>
-            <div>
-              <input type="number" min="0" step="5" value="${rate}" oninput="updateRate('${c.id}', this.value)" aria-label="${c.en} nightly rate per room" />
-              <div style="font-size:11px;color:var(--muted);margin-top:2px;">${dict.rateHint}</div>
-            </div>
+            <div style="font-size:14px;font-weight:600;color:var(--ink);">${t(c, 'stay')}</div>
+            ${c.hotelBooked
+              ? `<div style="font-family:'Noto Sans SC',sans-serif;font-size:13px;color:#223;">📍 ${c.hotelAddressZh}</div><div style="font-size:12px;color:var(--muted);">${addrSub}</div>`
+              : `<div style="font-size:12px;color:var(--muted);">${t(c, 'hotelHint')}</div>`
+            }
           </div>
         `;
       }).join('');
-      recalcTotal();
-    }
-
-    function updateRate(id, val) {
-      const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
-      savedRates[id] = Number(val) || 0;
-      localStorage.setItem('china_hotel_rates', JSON.stringify(savedRates));
-      recalcTotal();
-    }
-
-    function recalcTotal() {
-      const savedRates = JSON.parse(localStorage.getItem('china_hotel_rates') || '{}');
-      const dict = ui();
-      const total = cities.reduce((sum, c) => {
-        const rate = savedRates[c.id] ?? c.defaultRate;
-        return sum + (rate * 4 * c.nights);
-      }, 0);
-      document.getElementById('grand-total').textContent = '$' + total.toLocaleString();
-      document.getElementById('per-room-split').textContent = dict.perRoomSplit(Math.round(total / 4).toLocaleString());
-      document.getElementById('per-person-split').textContent = dict.perPersonSplit(Math.round(total / 8).toLocaleString());
+      const bookedCities = cities.filter(c => c.hotelBooked).length;
+      const totalNights = cities.reduce((s, c) => s + c.nights, 0);
+      const bookedNights = cities.filter(c => c.hotelBooked).reduce((s, c) => s + c.nights, 0);
+      document.getElementById('hotels-progress').textContent = `${bookedCities} / ${cities.length}`;
+      document.getElementById('hotels-nights-summary').textContent = dict.nightsBookedSummary(bookedNights, totalNights);
     }
 
     function switchTab(tabName) {
