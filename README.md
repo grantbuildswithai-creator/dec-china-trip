@@ -18,7 +18,7 @@ Family trip to China after Christmas, planned by Grant Taylor and his sister-in-
 | Depart | Hong Kong, Sat Jan 9, 2027 at 09:15 — CX777 (Cathay Pacific) → Jakarta, arrives 13:20 (HKG T1 → CGK T3), Economy Light |
 | Flights | In: MF868 Xiamen Airlines, Jakarta 13:35 → Xiamen 20:05, Mon Dec 28 (direct, all 8 ticketed). Out: CX777 (above). Booking refs live in the Drive sheet, not here |
 | Entry | 240-hour visa-free transit via Xiamen (US + Indonesian passports eligible). The Shenzhen → Hong Kong train ticket (Jan 6 AM) is the onward-travel proof — buy it Dec 23, before flying |
-| Hotels | **2 of 6 booked:** Xiamen (Xiamen Yilu Shuyuan Hotel) · Fuzhou (Huayue Hotel Fuzhou, 60m from Nanmendou Stn). Remaining 4 cities unbooked — shortlists in Drive sheet (Hotels tab). |
+| Hotels | **3 of 6 booked (all Fujian locked in!):** Xiamen (Xiamen Yilu Shuyuan Hotel) · Fuzhou (Huayue Hotel Fuzhou) · Quanzhou (Yanhuo Wenling Hotel, Food St). Remaining 3 cities unbooked: Guangzhou (3n), Shenzhen (1n), Hong Kong (3n). |
 
 ## Who's going — 8 people
 
@@ -59,7 +59,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 - **Wed Dec 30** (🚄 AM Train Xiamen → Fuzhou) — **West Lake Park → Three Lanes & Seven Alleys → Yushan:** Morning high-speed train from Xiamen to Fuzhou (~1h45). · Afternoon (NW → SE, zero backtracking): start at Fuzhou West Lake Park (西湖公园, ~1–1.5h), stroll SE into Sanfang Qixiang (三坊七巷, ~2–2.5h) historic lanes. · Finish just east across the street at Yushan Hill & White Pagoda (于山白塔, ~45m–1h). *Getting around:* 🚕 Station → Hotel: DiDi ~20m or 🚇 Metro L1 direct to Nanmendou (60m to hotel!) · 🚕/🚶 West Lake (8m DiDi) → 🚶 SE 15–20m → Sanfang Qixiang → 🚶 East across street → Yushan.
 - **Thu Dec 31 (NYE)** (🌲 Full Day in Fuzhou) — **Fudao Skywalk, Forest Park & NYE at Shangxiahang:** Morning northern outing: Fudao Entrance 3 elevated forest trail (福道3号口, ~1.5–2h) + Fuzhou National Forest Park (~2–2.5h), then afternoon rest. · New Year’s Eve evening: Shangxiahang (上下杭, ~2–2.5h) lantern-lit canals and local eats. *Getting around:* 🚕 Hotel → Fudao (15–20m DiDi) → Forest Park (20–25m DiDi) → City (25–30m DiDi) · 🚕 Shangxiahang: 10–15m DiDi each way.
 
-**Quanzhou (泉州) — 1 night (Jan 1 (1 Night)), stay: Old City near West Street / Licheng (鲤城区 · 西街)**
+**Quanzhou (泉州) — 1 night (Jan 1 (1 Night)), booked: Yanhuo Wenling Hotel (烟火温陵酒店 · 古城美食街)**
 - **Fri Jan 1** (🚄 AM Train Fuzhou → Quanzhou) — **Ancient Maritime Silk Road & West Street:** Morning high-speed train Fuzhou → Quanzhou (~1h25). · Afternoon: Kaiyuan Temple (开元寺, ~1–1.5h) with its twin stone pagodas + West Street (西街, ~2.5–3h) food & snacks. *Getting around:* 🚕 Quanzhou Stn → Old City: DiDi ~20–25 min (no metro in Quanzhou) · 🚶 West St ↔ Kaiyuan Temple: 5–10m walk.
 - **Sat Jan 2** (🚄 PM Train Quanzhou → Guangzhou) — **Morning Choice → Afternoon Train to Guangzhou:** Morning: pick either the Old Town temple arc (Yuanmiao 30–40m → Guandi 30–45m → Tianhou 30–45m; ~2–2.5h) OR Mount Qingyuan (~2–2.5h) + West Lake Park (~45m–1h). · Afternoon (PM): board high-speed train Quanzhou → Guangzhou (only PM travel leg of the trip!). *Getting around:* 🚶 Temple arc: 10–15m walk between stops (or 🚕 Qingyuan/West Lake: 15–20m DiDi) · 🚕 Hotel → Quanzhou Stn: DiDi ~20–25m.
 
@@ -94,7 +94,7 @@ Fuzhou first, then Quanzhou — keeping the preferred Fujian order, now tightene
 
 ## Open decisions / to do
 
-- [ ] Hotels — **Xiamen & Fuzhou booked** (Xiamen Yilu Shuyuan Hotel, Huayue Hotel Fuzhou); pick and book remaining 4 cities (Quanzhou 1n, Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n)
+- [ ] Hotels — **Xiamen, Fuzhou & Quanzhou booked** (entire Fujian leg done!); pick and book remaining 3 cities (Guangzhou 3n, **Shenzhen 1n**, Hong Kong 3n)
 - [ ] Pick exact train numbers for the updated dates — especially the **Sat Jan 2 PM** Quanzhou → Guangzhou train and **Jan 5–6** Shenzhen legs
 - [ ] Decide Quanzhou Sat Jan 2 morning (temples vs Mount Qingyuan)
 - [ ] Pick Shenzhen hotel area & Jan 5 sights (e.g., Huaqiangbei electronics, Shenzhen Bay Park, OCT Loft)
