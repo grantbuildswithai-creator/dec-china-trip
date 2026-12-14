@@ -6,14 +6,14 @@
   "dates_id": "Sen 28 Des 2026 – Sab 9 Jan 2027",
   "departureDate": "2026-12-28",
   "route": "Xiamen → Fuzhou → Quanzhou → Guangzhou → Shenzhen → Hong Kong",
-  "updated": "Dec 8, 2026",
-  "updated_id": "8 Des 2026",
+  "updated": "Dec 14, 2026",
+  "updated_id": "14 Des 2026",
   "nights": 12,
   "travellers": 8,
   "rooms": 4,
   "liveUrl": "https://grantbuildswithai.com/dec-china-trip/",
-  "transportRule": "Local: 2 DiDi 6-seaters for airport/station transfers with luggage · 2 DiDi Express cars or Metro/MTR for sightseeing · Walks ≤30m · Afternoon hotel rest most days",
-  "transportRule_id": "Lokal: 2 DiDi 6-kursi untuk transfer bandara/stasiun dengan koper · 2 mobil DiDi Express atau Metro/MTR untuk wisata · Jalan kaki ≤30 mnt · Istirahat sore di hotel hampir setiap hari"
+  "transportRule": "Local: 1 DiDi 6-seater + 1 DiDi Express for airport/station transfers with luggage · 2 DiDi Express cars or Metro/MTR for sightseeing · Walks ≤30m · Seniors 70+ ride free at many mainland gates & metros (show passport)",
+  "transportRule_id": "Lokal: 1 DiDi 6-kursi + 1 DiDi Express untuk transfer bandara/stasiun dengan koper · 2 mobil DiDi Express atau Metro/MTR untuk wisata · Jalan kaki ≤30 mnt · Lansia 70+ gratis di banyak gerbang & metro daratan (tunjukkan paspor)"
  },
  "cities": [
   {
@@ -25,12 +25,12 @@
    "nights": 2,
    "dates": "Dec 28 – Dec 29",
    "dates_id": "28 Des – 29 Des",
-   "stay": "Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · 中山路)",
-   "stay_id": "Xiamen Yilu Shuyuan Hotel (厦门一鹿书院酒店 · Jl. Zhongshan)",
+   "stay": "Xiamen Yilu Shuyuan Hotel (厦门一庐书院酒店 · 中山路步行街)",
+   "stay_id": "Xiamen Yilu Shuyuan Hotel (厦门一庐书院酒店 · Jl. Zhongshan)",
    "hotelBooked": true,
-   "hotelAddressZh": "厦门一鹿书院酒店 · 福建省厦门市思明区恭公路13-2-2号",
-   "hotelAddressEn": "Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gonggong Rd, Siming · verify on booking)",
-   "hotelAddressId": "Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gonggong Rd, Siming · cek ulang di bukti booking)",
+   "hotelAddressZh": "厦门一庐书院酒店(中山路步行街店) · 福建省厦门市思明区故宫路13-2-2号",
+   "hotelAddressEn": "Xiamen Yilu Shuyuan Hotel (No. 13-2-2 Gugong Rd, Siming · per family docs — verify on booking PDF)",
+   "hotelAddressId": "Xiamen Yilu Shuyuan Hotel (Jl. Gugong No. 13-2-2, Siming · sesuai dokumen keluarga — cek ulang di bukti booking)",
    "defaultRate": 87,
    "hotelHint": "Booked: Xiamen Yilu Shuyuan Hotel",
    "hotelHint_id": "Sudah Dipesan: Xiamen Yilu Shuyuan Hotel",
@@ -46,17 +46,17 @@
      "items": [
       "Direct flight Jakarta (13:35) → new Xiamen Xiang'an International Airport (20:05) on Xiamen Airlines MF868.",
       "240-hour visa-free transit border inspection at Xiang'an Airport (re-confirm terminal/port handover before flying).",
-      "Arrive Zhongshan Road (中山路) hotel ~21:45–22:15 for a quick late-night snack & stroll (~1h)."
+      "Arrive Zhongshan Road (中山路) hotel ~21:50; walk 3–5m to Zhongshan Rd & Jukou St (局口街) for satay noodles, oyster omelet & four-fruit soup until ~22:35."
      ],
      "items_id": [
       "Penerbangan langsung Jakarta (13:35) → Bandara Internasional Xiamen Xiang'an yang baru (20:05) dengan Xiamen Airlines MF868.",
       "Pemeriksaan imigrasi bebas visa transit 240 jam di Bandara Xiang'an (cek ulang info terminal sebelum berangkat).",
-      "Tiba di hotel dekat Jalan Zhongshan (中山路) sekitar 21:45–22:15, lalu makan malam ringan & jalan santai (~1 jam)."
+      "Tiba di hotel Zhongshan Road (中山路) ~21.50; jalan 3–5 mnt ke Zhongshan Rd & Jukou St (局口街) untuk mie sate, omelet tiram & sup empat buah sampai ~22.35."
      ],
-     "transport": "🚕 Xiang'an Airport → Hotel: 2 DiDi 6-seaters (~40–50m door-to-door, ~¥170–220 total) · 🚇 Metro backup (if DiDi busy): Line 3 → transfer Line 1 (Hubin East Rd / Torch Hi-Tech Park) → Zhenhai Rd (~50–60m) · Late evening: walk Zhongshan Rd.",
-     "transport_id": "🚕 Bandara Xiang'an → Hotel: 2 DiDi 6-kursi (~40–50 mnt langsung ke hotel, total ~¥170–220) · 🚇 Cadangan Metro (jika DiDi penuh): Jalur 3 → pindah Jalur 1 (Hubin East Rd / Torch Hi-Tech Park) → Zhenhai Rd (~50–60 mnt) · Malam: jalan kaki di Jl. Zhongshan.",
-     "tip": "Keep your Jan 6 Futian → Hong Kong West Kowloon train ticket + CX777 flight printout handy for border inspection.",
-     "tip_id": "Siapkan cetakan tiket kereta Futian → Hong Kong West Kowloon (6 Jan) & tiket pulang CX777 untuk pemeriksaan imigrasi."
+     "transport": "🚕 Xiang'an Airport → Hotel: 1 DiDi 6-seater + 1 DiDi Express (~45–50m door-to-door, ~¥280 total) · 🚇 Metro backup (if DiDi busy): Line 3 → transfer Line 1 (Hubin East Rd / Torch Hi-Tech Park) → Zhenhai Rd (~50–60m) · Late evening: walk Zhongshan Rd.",
+     "transport_id": "🚕 Bandara Xiang'an → Hotel: 1 DiDi 6-kursi + 1 DiDi Express (~45–50 mnt langsung ke hotel, total ~¥280) · 🚇 Cadangan Metro (jika DiDi penuh): Jalur 3 → pindah Jalur 1 (Hubin East Rd / Torch Hi-Tech Park) → Zhenhai Rd (~50–60 mnt) · Malam: jalan kaki di Jl. Zhongshan.",
+     "tip": "Keep your Jan 6 Futian → Hong Kong West Kowloon train ticket + CX777 flight printout handy for border inspection. Keep printed/saved copies of all 6 mainland hotel confirmations too.",
+     "tip_id": "Siapkan cetakan tiket kereta Futian → Hong Kong West Kowloon (6 Jan) & tiket pulang CX777 untuk pemeriksaan imigrasi. Simpan juga salinan 6 konfirmasi hotel di daratan."
     },
     {
      "date": "Tue Dec 29",
@@ -64,28 +64,28 @@
      "travel": "🥾 South-Coast Cluster",
      "travel_id": "🥾 Wisata Pesisir Selatan",
      "travelType": "am",
-     "title": "Bashi Breakfast → South Putuo → Botanical Garden → Trail, Zengcuoan & Shapowei",
-     "title_id": "Sarapan Bashi → Nanputuo → Kebun Raya → Jalur Pesisir, Zengcuoan & Shapowei",
+     "title": "Bashi Breakfast → South Putuo → Botanical Garden → Shapowei Lunch → Zengcuoan → Trail Sunset (No Midday Rest)",
+     "title_id": "Sarapan Bashi → Nanputuo → Kebun Raya → Makan Siang Shapowei → Zengcuoan → Sunset Jalur Pesisir (Tanpa Istirahat Siang)",
      "items": [
       "7:45–8:45 — Walk 8–10m to Bashi Market (八市, free walk-in) for breakfast: Manjiangao pancakes, A-Jie five-spice rolls, Mianxianhu & peanut soup.",
       "8:55–10:15 — DiDi (~10m) to South Putuo Temple (南普陀寺, free — pre-booked WeChat timed slot); pick up Nanputuo vegetarian cakes (南普陀素饼).",
-      "10:25–12:15 — Walk 6m to Xiamen Botanical Garden West Gate (厦门园林植物园西门; ¥30 adult / ¥15 student + ¥10 shuttle at the gate): Rainforest World morning mist & Succulent Zone.",
-      "12:30–1:40 — Minnan lunch near the hotel (ginger duck & vinegar pork), then afternoon hotel rest 1:45–3:45.",
-      "4:00–5:00 — Mountain-to-Sea Health Trail, Linhai Line (山海健康步道林海线) & Pangui Tower (盼归塔, free); walk down into Zengcuoan Village (曾叝垕, 5:05–6:10) for coastal snacks.",
-      "6:20–7:25 — Shapowei Art Zone (沙坡尾) & Daxue Rd for harbor lights and taro duck; finish on Zhongshan Rd (中山路) for teen clothes & souvenirs, 5m walk to the hotel."
+      "10:25–12:15 — Walk 6m to Xiamen Botanical Garden West Gate (厦门园林植物园西门): Rainforest World morning mist & Succulent Zone. Gate fares (show passports): 70+ FREE, teens ¥15, adults ¥30, + ¥10 shuttle for everyone.",
+      "12:25–2:00 — Baijiachun Ginger Duck & Shapowei （沙坡尾）: claypot ginger duck lunch, then a harbor stroll along Daxue Rd （大学路）.",
+      "2:15–3:45 — Zengcuoan Village (曾叝垕, free): coastal snacks & bargain shopping.",
+      "3:55–5:20 — Walk up to the Mountain-to-Sea Health Trail, Linhai Line (山海健康步道林海线) & Pangui Tower (盼归塔, free) for sunset ocean views; dinner & shopping on Zhongshan Rd (中山路) / Jukou St, 5m walk to the hotel by 7:20 PM. No midday hotel return today."
      ],
      "items_id": [
       "07.45–08.45 — Jalan kaki 8–10 mnt ke Pasar Bashi (八市, gratis) untuk sarapan: Manjiangao, lumpia lima rasa A-Jie, Mianxianhu & sup kacang.",
       "08.55–10.15 — DiDi (~10 mnt) ke Kuil Nanputuo (南普陀寺, gratis — slot jam sudah dipesan via WeChat); beli kue vegetarian Nanputuo (南普陀素饼).",
-      "10.25–12.15 — Jalan kaki 6 mnt ke Pintu Barat Kebun Raya Xiamen (厦门园林植物园西门; ¥30 dewasa / ¥15 pelajar + bus ¥10 di gerbang): kabut pagi Rainforest World & Zona Sukulen.",
-      "12.30–13.40 — Makan siang Minnan dekat hotel (bebek jahe & babi cuka), lalu istirahat di hotel 13.45–15.45.",
-      "16.00–17.00 — Jalur Kesehatan Mountain-to-Sea, Linhai Line (山海健康步道林海线) & Menara Pangui (盼归塔, gratis); turun jalan kaki ke Desa Zengcuoan (曾叝垕, 17.05–18.10) untuk jajanan pesisir.",
-      "18.20–19.25 — Zona Seni Shapowei (沙坡尾) & Jl. Daxue untuk lampu pelabuhan dan bebek talas; akhiri di Jl. Zhongshan (中山路) untuk baju remaja & oleh-oleh, 5 mnt jalan ke hotel."
+      "10.25–12.15 — Jalan kaki 6 mnt ke Pintu Barat Kebun Raya Xiamen (厦门园林植物园西门): kabut pagi Rainforest World & Zona Sukulen. Tarif gerbang (tunjukkan paspor): 70+ GRATIS, remaja ¥15, dewasa ¥30, + bus ¥10 untuk semua.",
+      "12.25–14.00 — Baijiachun Ginger Duck & Shapowei （沙坡尾）: makan siang bebek jahe claypot, lalu jalan-jalan di pelabuhan sepanjang Jl. Daxue （大学路）.",
+      "14.15–15.45 — Desa Zengcuoan (曾叝垕, gratis): jajanan pesisir & belanja murah.",
+      "15.55–17.20 — Jalan naik ke Jalur Kesehatan Mountain-to-Sea, Linhai Line (山海健康步道林海线) & Menara Pangui (盼归塔, gratis) untuk sunset di atas laut; makan malam & belanja di Jl. Zhongshan (中山路) / Jukou, 5 mnt jalan ke hotel pukul 19.20. Hari ini tanpa kembali ke hotel di siang hari."
      ],
-     "transport": "🚶 Hotel → Bashi (8–10m) · 🚕 2 DiDi Express cars between sights (~¥22–36 per hop) · 🚶 Botanical Garden is a 6m walk from South Putuo.",
-     "transport_id": "🚶 Hotel → Bashi (8–10 mnt) · 🚕 2 mobil DiDi Express antar tempat wisata (~¥22–36 per perjalanan) · 🚶 Kebun Raya hanya 6 mnt jalan kaki dari Nanputuo.",
-     "tip": "South Putuo Temple is free but needs a timed reservation on the WeChat mini-program (南普陀寺预约) 3–7 days ahead with all 8 passports — book ~Dec 22–26. Botanical Garden tickets are bought at the gate; arrive before 11:00 for the rainforest mist.",
-     "tip_id": "Kuil Nanputuo gratis tapi wajib reservasi jam via mini-program WeChat (南普陀寺预约) 3–7 hari sebelumnya dengan 8 paspor — pesan ~22–26 Des. Tiket Kebun Raya dibeli di gerbang; datang sebelum 11.00 untuk kabut hutan hujan."
+     "transport": "🚶 Hotel → Bashi (8–10m) · 🚕 2 DiDi Express cars between sights (~¥24–36 per hop) · 🚶 Botanical Garden is a 6m walk from South Putuo.",
+     "transport_id": "🚶 Hotel → Bashi (8–10 mnt) · 🚕 2 mobil DiDi Express antar tempat wisata (~¥24–36 per perjalanan) · 🚶 Kebun Raya hanya 6 mnt jalan kaki dari Nanputuo.",
+     "tip": "South Putuo Temple is free but needs a timed reservation on the WeChat mini-program (南普陀寺预约) 3–7 days ahead with all 8 passports — book ~Dec 22–26. Carry physical passports today: Mama & Papa (70+) enter the Botanical Garden free.",
+     "tip_id": "Kuil Nanputuo gratis tapi wajib reservasi jam via mini-program WeChat (南普陀寺预约) 3–7 hari sebelumnya dengan 8 paspor — pesan ~22–26 Des. Bawa paspor fisik hari ini: Mama & Papa (70+) masuk Kebun Raya gratis."
     }
    ],
    "pocketSpots": [
@@ -131,24 +131,28 @@
      "travel": "🚄 AM Train Xiamen → Fuzhou",
      "travel_id": "🚄 Kereta Pagi Xiamen → Fuzhou",
      "travelType": "am",
-     "title": "Arrive Fuzhou → Yushan → Xichan Temple → West Lake & Night Market",
-     "title_id": "Tiba di Fuzhou → Yushan → Kuil Xichan → Danau Barat & Pasar Malam",
+     "title": "Arrive Fuzhou → Yushan → Xichan Temple → Fudao Skywalk → West Lake → Sanfang Qixiang Dinner",
+     "title_id": "Tiba di Fuzhou → Yushan → Kuil Xichan → Fudao Skywalk → Danau Barat → Makan Malam Sanfang Qixiang",
      "items": [
-      "Morning bullet train Xiamen Station → Fuzhou Station (~8:35–10:30, ~1h55); Metro Line 1 direct (5 stops) to Nanmendou Station, drop bags at Huayue Hotel.",
-      "11:15–12:30 — Walk 8m east to Yushan Scenic Area (于山) & White Pagoda (白塔, free); lunch by the hotel (Fuzhou fish balls, meat swallows & lychee pork).",
-      "Rest 1:35–2:45, then 3:00–4:10 — Xichan Temple (西禅古寺; ¥20 adult / ¥10 student at the gate, last entry 16:30).",
-      "4:20–5:20 — West Lake Park (西湖公园, free) sunset stroll; evening bargain shopping on Taijiang Pedestrian St & Zhongting St, then Daming Food Street (达明美食街) dinner via Dongjiekou — back at the hotel by 8:00 PM."
+      "Morning bullet train Xiamen Station → Fuzhou Station (~8:35–10:30, ~1h55); Metro Line 1 direct (5 stops) to Nanmendou — drop bags at Huayue Hotel and pre-check in. (70+ ride FREE on Fuzhou Metro via the staffed gate — show passport.)",
+      "11:25–12:30 — Yushan Scenic Area （于山） & White Pagoda （白塔） flat morning stroll; 12:35–2:00 lunch at Antailou Restaurant （安泰楼）: Fuzhou snacks, fish balls, meat swallows & lychee pork.",
+      "2:10–3:20 — Xichan Temple （西禅古寺； gate fares: 70+ FREE / teens ¥10 / adults ¥20): temple gardens, Bao'en Pagoda and the koi ponds.",
+      "3:30–4:25 — Fudao Skywalk, Gate 3 （福道）: step-free elevated forest ramp past the spiral walkway.",
+      "4:35–5:35 — West Lake Park （西湖公园） flat lakeside walk as the twilight lights turn on.",
+      "5:45–7:45 — Sanfang Qixiang （三坊七巷） lantern-lit alleys; dinner of meat-skin wontons and fish balls in the lanes."
      ],
      "items_id": [
-      "Kereta cepat pagi Stasiun Xiamen → Stasiun Fuzhou (~08.35–10.30, ~1 jam 55 mnt); Metro Jalur 1 langsung (5 stasiun) ke Nanmendou, simpan koper di Hotel Huayue.",
-      "11.15–12.30 — Jalan kaki 8 mnt ke timur ke Kawasan Yushan (于山) & Pagoda Putih (白塔, gratis); makan siang dekat hotel (bakso ikan Fuzhou, daging walet & babi leci).",
-      "Istirahat 13.35–14.45, lalu 15.00–16.10 — Kuil Xichan (西禅古寺; ¥20 dewasa / ¥10 pelajar di gerbang, masuk terakhir 16.30).",
-      "16.20–17.20 — Jalan santai sunset di Taman Danau Barat (西湖公园, gratis); malam belanja murah di Jl. Taijiang & Zhongting, lalu makan malam di Daming Food Street (达明美食街) via Dongjiekou — kembali ke hotel pukul 20.00."
+      "Kereta cepat pagi Stasiun Xiamen → Stasiun Fuzhou (~08.35–10.30, ~1j55); Metro Jalur 1 langsung (5 stasiun) ke Nanmendou — titip koper di Huayue Hotel dan pra-check-in. (Usia 70+ GRATIS di Metro Fuzhou via gerbang petugas — tunjukkan paspor.)",
+      "11.25–12.30 — Kawasan Yushan （于山） & Pagoda Putih （白塔） jalan pagi santai; 12.35–14.00 makan siang di Restoran Antailou （安泰楼）: jajanan Fuzhou, bakso ikan, meat swallow & babi leci.",
+      "14.10–15.20 — Kuil Xichan （西禅古寺； tarif gerbang: 70+ GRATIS / remaja ¥10 / dewasa ¥20): taman kuil, Pagoda Bao'en dan kolam koi.",
+      "15.30–16.25 — Fudao Skywalk, Pintu 3 （福道）: jalur hutan melayang tanpa tangga melewati jalan spiral.",
+      "16.35–17.35 — Taman Danau Barat （西湖公园） jalan datar tepi danau saat lampu senja menyala.",
+      "17.45–19.45 — Sanfang Qixiang （三坊七巷） gang-gang berlampion; makan malam wonton kulit daging dan bakso ikan di gangnya."
      ],
-     "transport": "🚕 Xiamen Hotel → Xiamen Stn (厦门站): 2 DiDi 6-seaters (~12–15m) · 🚇 Fuzhou Stn → Hotel: Metro L1 direct to Nanmendou (5 stops, ~15m; hotel 60m away) · 🚕 DiDi pickups use the 君临盛世茶亭华商楼 pin (50m south of the hotel corner).",
-     "transport_id": "🚕 Hotel Xiamen → Stasiun Xiamen (厦门站): 2 DiDi 6-kursi (~12–15 mnt) · 🚇 Stasiun Fuzhou → Hotel: Metro L1 langsung ke Nanmendou (5 stasiun, ~15 mnt; hotel 60m) · 🚕 Titik jemput DiDi memakai pin 君临盛世茶亭华商楼 (50m selatan sudut hotel).",
-     "tip": "15-day train booking opens Wed Dec 16 on 12306. Xichan Temple tickets are bought at the gate — no reservation needed.",
-     "tip_id": "Pemesanan tiket kereta (15 hari sebelum berangkat) dibuka Rabu 16 Des di 12306. Tiket Kuil Xichan dibeli di gerbang — tanpa reservasi."
+     "transport": "🚕 Xiamen Hotel → Xiamen Stn （厦门站）: 1 DiDi 6-seater + 1 DiDi Express (~12–15m) · 🚇 Fuzhou Stn → Hotel: Metro L1 direct to Nanmendou (5 stops, ~15m; hotel 60m away) · 🚕 2 DiDi Express cars between Xichan Temple, Fudao Gate 3 and West Lake · 🚶 Sanfang Qixiang is a 10m walk back to the hotel.",
+     "transport_id": "🚕 Hotel Xiamen → Stasiun Xiamen （厦门站）: 1 DiDi 6-kursi + 1 DiDi Express (~12–15 mnt) · 🚇 Stasiun Fuzhou → Hotel: Metro L1 langsung ke Nanmendou (5 stasiun, ~15 mnt; hotel 60m) · 🚕 2 mobil DiDi Express antar Kuil Xichan, Fudao Pintu 3 dan Danau Barat · 🚶 Sanfang Qixiang hanya 10 mnt jalan kaki kembali ke hotel.",
+     "tip": "15-day train booking opens Wed Dec 16 on 12306. Xichan Temple tickets are at the gate (70+ free with passport); Fudao Gate 3 is step-free. No hotel rest today — lunch is the sit-down break.",
+     "tip_id": "Pemesanan kereta dibuka Rabu 16 Des di 12306. Tiket Kuil Xichan dibeli di gerbang (70+ gratis dengan paspor); Fudao Pintu 3 tanpa tangga. Hari ini tanpa istirahat di hotel — makan siang adalah jeda duduknya."
     },
     {
      "date": "Thu Dec 31 (NYE)",
@@ -156,24 +160,28 @@
      "travel": "🌲 Full Day in Fuzhou",
      "travel_id": "🌲 Seharian di Fuzhou",
      "travelType": "am",
-     "title": "Forest Park & Fudao Skywalk → NYE Festival Loop",
-     "title_id": "Taman Hutan & Fudao → Rute Festival Malam Tahun Baru",
+     "title": "Gushan Cable Car & Yongquan Temple → Forest Park → Shangxiahang & Minjiang NYE",
+     "title_id": "Kereta Gantung Gushan & Kuil Yongquan → Taman Hutan → Shangxiahang & NYE Minjiang",
      "items": [
-      "8:00–9:45 — Fuzhou National Forest Park (福州国家森林公园, free): Millennium Banyan Tree and morning forest air.",
-      "10:00–11:15 — Fudao Skywalk (福道): enter Gate 3 (Meifeng Hill Park) and walk the elevated treetop trail out Gate 5; lunch on Xihong Rd.",
-      "12:45–4:45 — Long afternoon hotel rest before the big night.",
-      "5:00–9:00 PM NYE loop: Sanfang Qixiang (三坊七巷) lanterns & Heart-Shaped Banyan → Metro south to Shangxiahang (上下杭) lantern canals → Minjiang Heart (闽江之心) 3D light show → walk Jiefang Bridge to Yantai Mountain (烟台山) NYE festival markets & live music → Metro L1 back to Nanmendou by ~9:20 PM."
+      "7:15–7:50 — Breakfast at Guanya Plaza / Nanmendou eateries: wok-edge rice crepes, fish balls & soy milk.",
+      "8:20–9:20 — Gushan Cable Car & Plum Garden （鼓山）: ride up for city panoramas and early winter plum blossoms; 9:20–10:50 Yongquan Temple & Lingyuan Cave （涌泉寺 / 灵源洞）: mountain temple and ancient cliff carvings; cable car back down 10:50–11:25.",
+      "11:30–12:35 — Fuzhou National Forest Park （福州国家森林公园， free): sightseeing cart to the Millennium Banyan Tree.",
+      "12:55–1:45 — Sit-down lunch at Guanya Plaza / Wuyi Square (stir-fried rice noodles & lychee pork); hotel rest 1:50–4:50 (3 hrs before NYE).",
+      "5:00–6:30 — Shangxiahang Historic District （上下杭）: red-lantern canals and an early Fuzhou dinner.",
+      "6:35–9:30 — Heart of Minjiang （闽江之心） 3D riverfront light show, then stroll across Jiefang Bridge to Yantai Mountain （烟台山） NYE festival markets & music."
      ],
      "items_id": [
-      "08.00–09.45 — Taman Hutan Nasional Fuzhou (福州国家森林公园, gratis): Pohon Beringin Seribu Tahun dan udara hutan pagi.",
-      "10.00–11.15 — Fudao Skywalk (福道): masuk Pintu 3 (Taman Bukit Meifeng) dan jalan di jalur atas pohon keluar Pintu 5; makan siang di Jl. Xihong.",
-      "12.45–16.45 — Istirahat panjang di hotel sebelum malam besar.",
-      "17.00–21.00 Rute Malam Tahun Baru: lampion Sanfang Qixiang (三坊七巷) & Beringin Hati → Metro ke selatan ke kanal lampion Shangxiahang (上下杭) → pertunjukan cahaya 3D Minjiang Heart (闽江之心) → jalan menyeberangi Jembatan Jiefang ke festival Gunung Yantai (烟台山) → Metro L1 kembali ke Nanmendou ~21.20."
+      "07.15–07.50 — Sarapan di kedai Guanya Plaza / Nanmendou: crepes beras wajan, bakso ikan & susu kedelai.",
+      "08.20–09.20 — Kereta Gantung Gushan & Taman Plum （鼓山）: naik untuk panorama kota dan bunga plum awal musim dingin; 09.20–10.50 Kuil Yongquan & Gua Lingyuan （涌泉寺 / 灵源洞）: kuil gunung dan ukiran tebing kuno; kereta gantung turun 10.50–11.25.",
+      "11.30–12.35 — Taman Hutan Nasional Fuzhou （福州国家森林公园， gratis): kereta wisata ke Pohon Beringin Seribu Tahun.",
+      "12.55–13.45 — Makan siang di Guanya Plaza / Wuyi Square (bihun goreng & babi leci); istirahat di hotel 13.50–16.50 (3 jam sebelum NYE).",
+      "17.00–18.30 — Kawasan Bersejarah Shangxiahang （上下杭）: kanal lampion merah dan makan malam Fuzhou lebih awal.",
+      "18.35–21.30 — Pertunjukan lampu 3D tepi sungai Heart of Minjiang （闽江之心）, lalu jalan menyeberangi Jembatan Jiefang ke Gunung Yantai （烟台山） untuk pasar festival & musik NYE."
      ],
-     "transport": "🚕 2 DiDi Express cars to Forest Park (~25m) → Fudao Gate 3 (~15m) · Evening: 🚶 + 🚇 Metro L1 hops (Dongjiekou ↔ Dadao ↔ Shangteng, 3 stops each).",
-     "transport_id": "🚕 2 mobil DiDi Express ke Taman Hutan (~25 mnt) → Fudao Pintu 3 (~15 mnt) · Malam: 🚶 + 🚇 Metro L1 (Dongjiekou ↔ Dadao ↔ Shangteng, masing-masing 3 stasiun).",
-     "tip": "Everything today is free and walk-in — Forest Park, Fudao, Sanfang Qixiang, Shangxiahang and Yantai Mountain need no tickets or reservations.",
-     "tip_id": "Semua tempat hari ini gratis dan walk-in — Taman Hutan, Fudao, Sanfang Qixiang, Shangxiahang dan Gunung Yantai tanpa tiket atau reservasi."
+     "transport": "🚕 2 DiDi Express cars to the Gushan cable car base (~20m) and on to Forest Park · 🚇 Evening Metro L1 hops (Dongjiekou ↔ Dadao ↔ Shangteng, 3 stops each) · 🚶 Jiefang Bridge crossing on foot.",
+     "transport_id": "🚕 2 mobil DiDi Express ke stasiun bawah kereta gantung Gushan (~20 mnt) dan lanjut ke Taman Hutan · 🚇 Malam hari Metro L1 (Dongjiekou ↔ Dadao ↔ Shangteng, masing-masing 3 stasiun) · 🚶 Menyeberangi Jembatan Jiefang jalan kaki.",
+     "tip": "Gushan cable car is a paid ride (tickets at the base station); Yongquan Temple, Forest Park, Shangxiahang and Yantai Mountain are free and walk-in. Seniors 70+ ride Fuzhou Metro free all trip via the staffed gate.",
+     "tip_id": "Kereta gantung Gushan berbayar (tiket di stasiun bawah); Kuil Yongquan, Taman Hutan, Shangxiahang dan Gunung Yantai gratis dan walk-in. Lansia 70+ naik Metro Fuzhou gratis selama perjalanan via gerbang petugas."
     }
    ],
    "pocketSpots": [
@@ -222,19 +230,19 @@
      "title": "Guanyue & Tianhou Temples → Kaiyuan Temple → Luoyang Bridge & West Street",
      "title_id": "Kuil Guanyue & Tianhou → Kuil Kaiyuan → Jembatan Luoyang & Jalan Barat",
      "items": [
-      "Morning bullet train Fuzhou → Quanzhou (~9:15–10:15, ~55m); 2 DiDi 6-seaters (~20–25m) to Yanhuo Wenling Hotel on Food Street.",
-      "11:00–12:30 — Flat walk south to Tonghuai Guanyue Temple (通淮关岳庙) & Quanzhou Tianhou Temple (天后宫, both free); Food Street lunch (Mianxianhu & ginger duck).",
-      "Rest 1:40–3:30, then 3:45–4:50 — Kaiyuan Temple (开元寺, free; enter before the 17:00 cutoff) & the Twin Pagodas.",
-      "5:15–6:15 — Luoyang Bridge (洛阳桥, free) at sunset, the 1,000-year-old stone sea bridge; evening back on West Street (西街), Bell Tower & Food Street for supper (Runbing, mochi, four-fruit soup)."
+      "Morning bullet train Fuzhou → Quanzhou (~9:15–10:15, ~55m); 1 × 6-seat + 1 × 4-seat Express (~22m, ~¥65) to Yanhuo Wenling Hotel on Food Street.",
+      "11:00–12:30 — Flat walk south to Tonghuai Guanyue Temple （通淮关岳庙） & Quanzhou Tianhou Temple （天后宫， both free); 12:35–1:35 lunch at Sidan Ginger Duck Flagship （斯丹姜母鸭）: aged-ginger braised duck.",
+      "Rest 1:40–3:30, then 3:45–5:05 — Kaiyuan Temple （开元寺， free) & the Twin Pagodas, with a West Street snack stop (taro cake, spring rolls).",
+      "5:15–6:15 — Luoyang Bridge （洛阳桥， free) at sunset, the 1,000-year-old stone sea bridge; 6:40–8:20 dinner at Jianlaifa Restaurant （建来发）: crispy vinegar pork, taro ribs & salty rice."
      ],
      "items_id": [
-      "Kereta cepat pagi Fuzhou → Quanzhou (~09.15–10.15, ~55 mnt); 2 DiDi 6-kursi (~20–25 mnt) ke Hotel Yanhuo Wenling di Jalan Kuliner.",
-      "11.00–12.30 — Jalan kaki datar ke selatan ke Kuil Guanyue (通淮关岳庙) & Kuil Tianhou (天后宫, keduanya gratis); makan siang di Jalan Kuliner (Mianxianhu & bebek jahe).",
-      "Istirahat 13.40–15.30, lalu 15.45–16.50 — Kuil Kaiyuan (开元寺, gratis; masuk sebelum tutup 17.00) & Pagoda Kembar.",
-      "17.15–18.15 — Jembatan Luoyang (洛阳桥, gratis) saat sunset, jembatan batu laut berusia 1.000 tahun; malam kembali ke Jalan Barat (西街), Menara Lonceng & Jalan Kuliner untuk makan malam (Runbing, mochi, sup empat buah)."
+      "Kereta cepat pagi Fuzhou → Quanzhou (~09.15–10.15, ~55 mnt); 1 × 6-kursi + 1 × 4-kursi Express (~22 mnt, ~¥65) ke Yanhuo Wenling Hotel di Food Street.",
+      "11.00–12.30 — Jalan datar ke selatan ke Kuil Tonghuai Guanyue （通淮关岳庙） & Kuil Tianhou Quanzhou （天后宫， keduanya gratis); 12.35–13.35 makan siang di Sidan Ginger Duck Flagship （斯丹姜母鸭）: bebek jahe tua.",
+      "Istirahat 13.40–15.30, lalu 15.45–17.05 — Kuil Kaiyuan （开元寺， gratis) & Pagoda Kembar, plus jajanan West Street (kue talas, lumpia).",
+      "17.15–18.15 — Jembatan Luoyang （洛阳桥， gratis) saat sunset, jembatan batu laut berusia 1.000 tahun; 18.40–20.20 makan malam di Restoran Jianlaifa （建来发）: babi cuka renyah, iga talas & nasi asin."
      ],
-     "transport": "🚕 Quanzhou Stn → Hotel: 2 DiDi 6-seaters (~20–25m; no metro in Quanzhou) · 🚶 Old City temples on foot · 🚌 ¥2 Xiaobai electric cart or 15m walk to Kaiyuan Temple · 🚕 Luoyang Bridge ~22–25m DiDi each way.",
-     "transport_id": "🚕 Stasiun Quanzhou → Hotel: 2 DiDi 6-kursi (~20–25 mnt; tidak ada metro di Quanzhou) · 🚶 Kuil Kota Tua jalan kaki · 🚌 Mobil listrik Xiaobai ¥2 atau jalan 15 mnt ke Kuil Kaiyuan · 🚕 Jembatan Luoyang DiDi ~22–25 mnt PP.",
+     "transport": "🚕 Quanzhou Stn → Hotel: 1 × 6-seat + 1 × 4-seat Express (~22m; no metro in Quanzhou) · 🚶 Old City temples on foot · 🚌 ¥2 Xiaobai electric cart or 15m walk to Kaiyuan Temple · 🚕 Luoyang Bridge ~22–25m DiDi each way.",
+     "transport_id": "🚕 Stasiun Quanzhou → Hotel: 1 × Express 6-kursi + 1 × Express 4-kursi (~22 mnt; tidak ada metro di Quanzhou) · 🚶 Kuil Kota Tua jalan kaki · 🚌 Mobil listrik Xiaobai ¥2 atau jalan 15 mnt ke Kuil Kaiyuan · 🚕 Jembatan Luoyang DiDi ~22–25 mnt PP.",
      "tip": "15-day train booking opens Fri Dec 18 on 12306. Kaiyuan Temple is free but last entry is 17:00 — the 3:45 PM slot keeps it relaxed.",
      "tip_id": "Pemesanan tiket kereta dibuka Jumat 18 Des di 12306. Kuil Kaiyuan gratis tapi masuk terakhir 17.00 — jadwal 15.45 membuatnya santai."
     },
@@ -247,17 +255,19 @@
      "title": "West Lake Park → Farewell Lunch → PM Train to Guangzhou",
      "title_id": "Taman Danau Barat → Makan Siang Perpisahan → Kereta Sore ke Guangzhou",
      "items": [
-      "9:00–10:45 — Check out and store bags at reception; Quanzhou West Lake Park (西湖公园, free) flat lakeside walk.",
-      "11:00–12:45 — Farewell lunch back on Food Street (Quanzhou beef steak & salty rice); pick up the stored bags.",
-      "1:00–1:30 — 2 DiDi 6-seaters to Quanzhou Station; ~2:30 PM direct bullet train → Guangzhou East (广州东站, ~4–4.5h) — the only PM intercity leg of the trip."
+      "8:00–8:50 — Breakfast at Shuimen Guozai Mianxianhu （水门国仔面线糊）: silky vermicelli soup with crispy vinegar pork; check out and store bags at reception.",
+      "9:00–10:45 — Quanzhou West Lake Park （西湖公园， free) relaxed flat lakeside walk.",
+      "11:00–12:45 — Early lunch back on Ancient City Food Street (sticky-rice dumplings & noodles); pick up the stored bags.",
+      "1:00–1:30 — 1 × 6-seat + 1 × 4-seat Express to Quanzhou Station; ~2:30 PM direct bullet train → Guangzhou East （广州东站， ~4–4.5h) — the only PM intercity leg of the trip."
      ],
      "items_id": [
-      "09.00–10.45 — Check-out dan titip koper di resepsionis; jalan santai datar di Taman Danau Barat Quanzhou (西湖公园, gratis).",
-      "11.00–12.45 — Makan siang perpisahan di Jalan Kuliner (steak sapi Quanzhou & nasi asin); ambil koper yang dititipkan.",
-      "13.00–13.30 — 2 DiDi 6-kursi ke Stasiun Quanzhou; kereta cepat langsung ~14.30 → Guangzhou East (广州东站, ~4–4,5 jam) — satu-satunya kereta antarkota sore di perjalanan ini."
+      "08.00–08.50 — Sarapan di Shuimen Guozai Mianxianhu （水门国仔面线糊）: sup bihun halus dengan babi cuka renyah; check-out dan titip koper di resepsionis.",
+      "09.00–10.45 — Taman Danau Barat Quanzhou （西湖公园， gratis) jalan datar santai tepi danau.",
+      "11.00–12.45 — Makan siang awal kembali di Ancient City Food Street (pangsit nasi ketan & mie); ambil koper titipan.",
+      "13.00–13.30 — 1 × 6-kursi + 1 × 4-kursi Express ke Stasiun Quanzhou; kereta cepat langsung ~14.30 → Guangzhou East （广州东站， ~4–4,5 jam) — satu-satunya rute antarkota sore di perjalanan ini."
      ],
-     "transport": "🚕 2 DiDi Express cars to West Lake Park (~10–12m) and back · 🚕 Hotel → Quanzhou Stn: 2 DiDi 6-seaters (~20–25m with luggage).",
-     "transport_id": "🚕 2 mobil DiDi Express ke Taman Danau Barat (~10–12 mnt) PP · 🚕 Hotel → Stasiun Quanzhou: 2 DiDi 6-kursi (~20–25 mnt dengan koper).",
+     "transport": "🚕 2 DiDi Express cars to West Lake Park (~10–12m) and back · 🚕 Hotel → Quanzhou Stn: 1 × 6-seat + 1 × 4-seat Express (~20–25m with luggage).",
+     "transport_id": "🚕 2 mobil DiDi Express ke Taman Danau Barat (~10–12 mnt) PP · 🚕 Hotel → Stasiun Quanzhou: 1 × Express 6-kursi + 1 × Express 4-kursi (~20–25 mnt dengan koper).",
      "tip": "Booking opens Sat Dec 19 — aim for the ~14:30 departure arriving Guangzhou East ~19:00.",
      "tip_id": "Pemesanan dibuka Sabtu 19 Des — incar keberangkatan ~14.30 tiba di Guangzhou East ~19.00."
     }
@@ -289,12 +299,12 @@
    "nights": 3,
    "dates": "Jan 2 – Jan 4",
    "dates_id": "2 Jan – 4 Jan",
-   "stay": "Grand Hyatt Guangzhou (广州富力君悦大酒店 · 珠江新城)",
-   "stay_id": "Grand Hyatt Guangzhou (广州富力君悦大酒店 · Zhujiang New Town)",
+   "stay": "Split stay: Yuezhi Light Hotel (Jan 2, near Guangzhou East) → Grand Hyatt Guangzhou (Jan 3–5, Zhujiang New Town)",
+   "stay_id": "Menginap berganti: Yuezhi Light Hotel (2 Jan, dekat Guangzhou East) → Grand Hyatt Guangzhou (3–5 Jan, Zhujiang New Town)",
    "hotelBooked": true,
    "defaultRate": 54,
-   "hotelHint": "Booked: Grand Hyatt Guangzhou",
-   "hotelHint_id": "Sudah Dipesan: Grand Hyatt Guangzhou",
+   "hotelHint": "Split stay: Yuezhi Light Hotel (Jan 2) + Grand Hyatt Guangzhou (Jan 3–5)",
+   "hotelHint_id": "Menginap berganti: Yuezhi Light Hotel (2 Jan) + Grand Hyatt Guangzhou (3–5 Jan)",
    "days": [
     {
      "date": "Sat Jan 2",
@@ -302,20 +312,22 @@
      "travel": "🚄 Arr PM from Quanzhou",
      "travel_id": "🚄 Tiba Sore dari Quanzhou",
      "travelType": "pm",
-     "title": "Arrive Guangzhou East → Huacheng Square & Canton Tower Night View",
-     "title_id": "Tiba di Guangzhou East → Alun-Alun Huacheng & Menara Canton di Malam Hari",
+     "title": "Arrive Guangzhou East → Yuezhi Light Hotel Laundry Night & Dim Sum #1",
+     "title_id": "Tiba di Guangzhou East → Malam Laundry Yuezhi Light Hotel & Dim Sum #1",
      "items": [
-      "Afternoon bullet train from Quanzhou arrives Guangzhou East Station (广州东站) ~7:00 PM; 2 DiDi 6-seaters (~12–15m) to Grand Hyatt Guangzhou in Zhujiang New Town.",
-      "7:45–9:30 PM — Dinner downstairs at Huachenghui (花城汇), then Huacheng Square (花城广场) & Haixinsha (海心沙) for front-row night views of Canton Tower (广州塔) — all on foot from the hotel."
+      "Afternoon bullet train from Quanzhou arrives Guangzhou East Station (广州东站) ~7:00 PM; 1 DiDi 6-seater + 1 DiDi Express (~10m, ~¥35) to Yuezhi Light Hotel (悦至轻居酒店(广州东站燕塘地铁站店), Block A, No. 1 Xinghua Rd, Tianhe — by Yantang Metro).",
+      "Laundry night: hand laundry to the front desk on arrival with the note — checking out tomorrow 7:45 AM, please wash, dry & return to the room tonight (明天早上7:45退房，麻烦今晚洗烘好送回房间). Free laundry at this hotel.",
+      "Evening — Dim Sum #1 dinner near the Yuezhi Light Hotel after dropping the laundry."
      ],
      "items_id": [
-      "Kereta cepat sore dari Quanzhou tiba di Stasiun Guangzhou East (广州东站) ~19.00; 2 DiDi 6-kursi (~12–15 mnt) ke Grand Hyatt Guangzhou di Zhujiang New Town.",
-      "19.45–21.30 — Makan malam di Huachenghui (花城汇) di bawah hotel, lalu Alun-Alun Huacheng (花城广场) & Haixinsha (海心沙) untuk melihat Menara Canton (广州塔) menyala di malam hari — semua jalan kaki dari hotel."
+      "Kereta cepat sore dari Quanzhou tiba di Stasiun Guangzhou East (广州东站) ~19.00; 1 DiDi 6-kursi + 1 DiDi Express (~10 mnt, ~¥35) ke Yuezhi Light Hotel (悦至轻居酒店(广州东站燕塘地铁站店), Blok A, Jl. Xinghua No. 1, Tianhe — dekat Metro Yantang).",
+      "Malam laundry: serahkan cucian ke resepsionis saat tiba dengan catatan — besok check-out 07.45, mohon cuci, keringkan & kembalikan ke kamar malam ini (明天早上7:45退房，麻烦今晚洗烘好送回房间). Laundry gratis di hotel ini.",
+      "Malam — makan malam Dim Sum #1 dekat Yuezhi Light Hotel setelah menyerahkan laundry."
      ],
-     "transport": "🚕 Guangzhou East Stn → Grand Hyatt: 2 DiDi 6-seaters (~12–15m) · 🚶 Huacheng Square & Haixinsha are a short walk from the hotel.",
-     "transport_id": "🚕 Stasiun Guangzhou East → Grand Hyatt: 2 DiDi 6-kursi (~12–15 mnt) · 🚶 Alun-Alun Huacheng & Haixinsha dekat, jalan kaki dari hotel.",
-     "tip": "Beijing Road moves to Jan 3 daytime — tonight stays on foot in Zhujiang New Town after the long train day.",
-     "tip_id": "Jalan Beijing pindah ke siang hari 3 Jan — malam ini cukup jalan kaki di Zhujiang New Town setelah perjalanan kereta yang panjang."
+     "transport": "🚕 Guangzhou East Stn → Yuezhi Light Hotel: 1 DiDi 6-seater + 1 DiDi Express (~10m) · 🚇 Yantang Station (L3/L6) is the hotel's metro.",
+     "transport_id": "🚕 Stasiun Guangzhou East → Yuezhi Light Hotel: 1 DiDi 6-kursi + 1 DiDi Express (~10 mnt) · 🚇 Stasiun Yantang (L3/L6) adalah metro hotel ini.",
+     "tip": "Tonight is a transit + laundry night only — Huacheng Square & the Grand Hyatt start tomorrow. Grand Hyatt address for Jan 3–5: No. 12 Zhujiang West Rd, Zhujiang New Town.",
+     "tip_id": "Malam ini hanya transit + laundry — Alun-Alun Huacheng & Grand Hyatt mulai besok. Alamat Grand Hyatt untuk 3–5 Jan: Jl. Zhujiang West No. 12, Zhujiang New Town."
     },
     {
      "date": "Sun Jan 3",
@@ -323,24 +335,28 @@
      "travel": "🛍️ City & Skyline Day",
      "travel_id": "🛍️ Belanja & Pemandangan Kota",
      "travelType": "am",
-     "title": "Dim Sum → Shamian & Shisanhang → Yongqing Fang, Beijing Road & Dafo Temple",
-     "title_id": "Dim Sum → Shamian & Shisanhang → Yongqing Fang, Jalan Beijing & Kuil Dafo",
+     "title": "Move to Grand Hyatt → Yuexiu & Six Banyan → Shamian → Yongqing Fang → Onelink & Jewelry Center → Tao Tao Ju Dim Sum #2",
+     "title_id": "Pindah ke Grand Hyatt → Yuexiu & Enam Beringin → Shamian → Yongqing Fang → Onelink & Pusat Perhiasan → Dim Sum #2 Tao Tao Ju",
      "items": [
-      "8:30–9:35 — Morning dim sum feast #1, 5m walk: Dian Dou De (点都德) or Tao Tao Ju (陶陶居) Zhujiang New Town — red rice rolls, har gow, siu mai & egg tarts.",
-      "9:45–1:15 — Shamian Island (沙面岛, free), then walk 10m NE to Shisanhang Wholesale Market / New China Plaza (十三行新中国大厦, closes ~1:30 PM — floors 1–3 for teen/women's fashion) & Shangxiajiu Pedestrian Street (上下九) with lunch.",
-      "Rest 1:30–3:45 at the Grand Hyatt, then 4:00–6:15 — Yongqing Fang (永庆坊) & Moon Bridge, walk 5m north to Lychee Bay (荔枝湾) lantern canals.",
-      "6:30–8:30 PM — Beijing Road (北京路) & Dafo Temple (大佛寺, free — golden roofs lit at 7:00 PM) + Huifu East Food Street; back at the hotel by 9:00 PM."
+      "7:45–8:10 — Collect the clean laundry, check out; 1 DiDi 6-seater + 1 DiDi Express (~15m, ~¥45) to Grand Hyatt Guangzhou — store bags at reception. 8:15–9:15 breakfast at Yinji Rice Noodle Roll （银记肠粉）: freshly steamed rice rolls & congee.",
+      "9:25–11:10 — Yuexiu Park （越秀公园， free) & the Five Rams Statue, then Temple of the Six Banyan Trees （六榕寺， free) & Flower Pagoda courtyard.",
+      "11:20–1:10 — Shamian Island （沙面岛， free) shaded avenues; lunch at Wu Cai Ji: bamboo-pole wonton noodles.",
+      "1:15–3:00 — Yongqing Fang （永庆坊） & Lychee Bay （荔枝湾） Xiguan canals; try double-skin milk pudding.",
+      "3:00–4:15 — Onelink International Plaza: 1-piece gifts, toys, stationery & home trinkets. 4:15–5:15 Taikang Yangzhong Jewelry Center: 1-piece costume jewelry & hair accessories.",
+      "5:15–7:30 — Tao Tao Ju (Beijing Rd) Dim Sum #2 dinner + Dafo Temple （大佛寺） illuminated at 7:00 PM; back at the Grand Hyatt 7:35–8:00 to check into rooms."
      ],
      "items_id": [
-      "08.30–09.35 — Pesta dim sum pagi #1, jalan kaki 5 mnt: Dian Dou De (点都德) atau Tao Tao Ju (陶陶居) Zhujiang New Town — cheung fun merah, hakao, siomai & tart telur.",
-      "09.45–13.15 — Pulau Shamian (沙面岛, gratis), lalu jalan 10 mnt ke Pasar Grosir Shisanhang / New China Plaza (十三行新中国大厦, tutup ~13.30 — lantai 1–3 untuk fashion remaja/wanita) & Jl. Shangxiajiu (上下九) plus makan siang.",
-      "Istirahat 13.30–15.45 di Grand Hyatt, lalu 16.00–18.15 — Yongqing Fang (永庆坊) & Jembatan Bulan, jalan 5 mnt ke utara ke kanal lampion Lychee Bay (荔枝湾).",
-      "18.30–20.30 — Jalan Beijing (北京路) & Kuil Dafo (大佛寺, gratis — atap emas menyala pukul 19.00) + Jalan Kuliner Huifu East; kembali ke hotel pukul 21.00."
+      "07.45–08.10 — Ambil laundry bersih, check-out; 1 DiDi 6-kursi + 1 DiDi Express (~15 mnt, ~¥45) ke Grand Hyatt Guangzhou — titip koper di resepsionis. 08.15–09.15 sarapan di Yinji Rice Noodle Roll （银记肠粉）: cheung fun kukus segar & bubur.",
+      "09.25–11.10 — Taman Yuexiu （越秀公园， gratis) & Patung Lima Kambing, lalu Kuil Enam Beringin （六榕寺， gratis) & halaman Pagoda Bunga.",
+      "11.20–13.10 — Pulau Shamian （沙面岛， gratis) jalanan rindang; makan siang di Wu Cai Ji: mie wonton bambu.",
+      "13.15–15.00 — Yongqing Fang （永庆坊） & Lychee Bay （荔枝湾） kanal Xiguan; coba puding susu double-skin.",
+      "15.00–16.15 — Onelink International Plaza: hadiah satuan, mainan, alat tulis & pernak-pernik rumah. 16.15–17.15 Taikang Yangzhong Jewelry Center: perhiasan imitasi satuan & aksesori rambut.",
+      "17.15–19.30 — Makan malam Dim Sum #2 di Tao Tao Ju (Jl. Beijing) + Kuil Dafo （大佛寺） menyala pukul 19.00; kembali ke Grand Hyatt 19.35–20.00 untuk check-in kamar."
      ],
-     "transport": "🚇 Metro L5 → L1 to Huangsha or 🚕 2 DiDi cars (~20m) to Shamian · 🚶 Shisanhang is a 10m walk · 🚕 Yongqing Fang (~22m) and Beijing Rd (~15m) by DiDi.",
-     "transport_id": "🚇 Metro L5 → L1 ke Huangsha atau 🚕 2 mobil DiDi (~20 mnt) ke Shamian · 🚶 Shisanhang jalan kaki 10 mnt · 🚕 Yongqing Fang (~22 mnt) dan Jalan Beijing (~15 mnt) naik DiDi.",
-     "tip": "Shisanhang closes around 1:30 PM — it is deliberately scheduled late morning. Everything else today is free and walk-in.",
-     "tip_id": "Shisanhang tutup sekitar 13.30 — sengaja dijadwalkan menjelang siang. Semua tempat lain hari ini gratis dan walk-in."
+     "transport": "🚕 Yuezhi → Grand Hyatt: 1 DiDi 6-seater + 1 DiDi Express (~15m) · 🚕 2 DiDi Express cars between the old-town stops (Yuexiu, Shamian, Yongqing Fang, Onelink, Beijing Rd).",
+     "transport_id": "🚕 Yuezhi → Grand Hyatt: 1 DiDi 6-kursi + 1 DiDi Express (~15 mnt) · 🚕 2 mobil DiDi Express antar tempat wisata kota tua (Yuexiu, Shamian, Yongqing Fang, Onelink, Jl. Beijing).",
+     "tip": "Dim sum count: #1 was Jan 2 night near Yuezhi, #2 tonight at Tao Tao Ju, #3 tomorrow at Grandview. Onelink and Taikang sell single pieces — no minimum wholesale quantities. No hotel rest today.",
+     "tip_id": "Hitungan dim sum: #1 tadi malam dekat Yuezhi, #2 malam ini di Tao Tao Ju, #3 besok di Grandview. Onelink dan Taikang menjual satuan — tanpa minimum grosir. Hari ini tanpa istirahat di hotel."
     },
     {
      "date": "Mon Jan 4",
@@ -348,24 +364,28 @@
      "travel": "🏮 Old Canton Day",
      "travel_id": "🏮 Wisata Kota Tua Kanton",
      "travelType": "am",
-     "title": "Dim Sum → Six Banyan & Yuexiu Park → Zhanxi/Baima → Tianhe Malls",
-     "title_id": "Dim Sum → Kuil Enam Beringin & Taman Yuexiu → Zhanxi/Baima → Mal Tianhe",
+     "title": "Shopping Circuit: Leather City → Baima → Huimei → Kinbo → Fashion Tianhe → Dim Sum #3",
+     "title_id": "Sirkuit Belanja: Leather City → Baima → Huimei → Kinbo → Fashion Tianhe → Dim Sum #3",
      "items": [
-      "8:30–9:45 — Morning dim sum feast #2 at historic Guangzhou Restaurant (广州酒家) or Beiyuan (北园酒家): boat congee & crispy milk fritters.",
-      "10:00–11:00 — Temple of the Six Banyan Trees (六榆寺, free; closes 16:30) & Flower Pagoda; walk 10m north into Yuexiu Park (越秀公园, free) & the Five Rams Sculpture (11:10–12:30).",
-      "12:40–2:15 — Zhanxi & Baima Wholesale Markets (站西服装城 / 白马服装市场) for fashion, sneakers, bags & suitcases, with lunch; rest 2:30–4:30 at the hotel.",
-      "4:45–8:30 PM — Walk 10m north along Huacheng Square to Fashion Tianhe (时尚天河), Grandview Mall (正佳广场) & Teemall (天河城) for shopping & dinner; walk back by 8:45 PM."
+      "8:00–9:00 — Included hotel breakfast at the Grand Hyatt.",
+      "9:00–10:45 — Yuexiu Zhonggang Leather City: 1-piece genuine leather handbags, wallets & casual bags.",
+      "10:55–12:10 — Baima Clothing Market: mid-to-premium adult coats, knitwear & structured apparel.",
+      "12:15–2:10 — Huimei Int'l Fashion City: quick 6F lunch, then modern youth & women's casuals (B1–5F). 2:15–3:30 Kinbo Fashion City: menswear, hoodies, streetwear & export casuals.",
+      "3:35–5:55 — Fashion Tianhe Commercial Square: stash bags in B1 lockers, fixed-price clothes with fitting rooms. Teen option 10:00–6:00: Grandview Mall & Wawawa (7F) via APM Line — arcade/VR games, ice skating & indoor browsing before dinner.",
+      "6:00–7:30 — Reunite at Dian Dou De (Grandview Mall 3F) for Dim Sum #3 dinner (red rice sausage & rice rolls); 7:35–9:15 drop bags at the Grand Hyatt and stroll Huacheng Square & Haixinsha with Canton Tower views."
      ],
      "items_id": [
-      "08.30–09.45 — Pesta dim sum pagi #2 di Guangzhou Restaurant (广州酒家) yang bersejarah atau Beiyuan (北园酒家): bubur perahu & susu goreng renyah.",
-      "10.00–11.00 — Kuil Enam Beringin (六榆寺, gratis; tutup 16.30) & Pagoda Bunga; jalan 10 mnt ke utara ke Taman Yuexiu (越秀公园, gratis) & Patung Lima Kambing (11.10–12.30).",
-      "12.40–14.15 — Pasar Grosir Zhanxi & Baima (站西服装城 / 白马服装市场) untuk fashion, sepatu, tas & koper, plus makan siang; istirahat 14.30–16.30 di hotel.",
-      "16.45–20.30 — Jalan kaki 10 mnt ke utara menyusuri Alun-Alun Huacheng ke Fashion Tianhe (时尚天河), Grandview Mall (正佳广场) & Teemall (天河城) untuk belanja & makan malam; kembali jalan kaki pukul 20.45."
+      "08.00–09.00 — Sarapan hotel termasuk di Grand Hyatt.",
+      "09.00–10.45 — Yuexiu Zhonggang Leather City: tas tangan kulit asli satuan, dompet & tas kasual.",
+      "10.55–12.10 — Pasar Pakaian Baima: mantel dewasa menengah-premium, rajutan & pakaian terstruktur.",
+      "12.15–14.10 — Huimei Int'l Fashion City: makan siang cepat di Lt. 6, lalu pakaian kasual remaja & wanita modern (B1–5F). 14.15–15.30 Kinbo Fashion City: pakaian pria, hoodie, streetwear & kasual ekspor.",
+      "15.35–17.55 — Fashion Tianhe Commercial Square: titip tas di loker B1, pakaian harga pas dengan kamar pas. Opsi remaja 10.00–18.00: Grandview Mall & Wawawa (Lt. 7) via APM Line — arcade/VR, ice skating & jalan-jalan indoor sebelum makan malam.",
+      "18.00–19.30 — Berkumpul lagi di Dian Dou De (Grandview Mall Lt. 3) untuk makan malam Dim Sum #3 (sosis nasi merah & cheung fun); 19.35–21.15 titip tas di Grand Hyatt dan jalan santai di Alun-Alun Huacheng & Haixinsha dengan pemandangan Menara Canton."
      ],
-     "transport": "🚕 2 DiDi Express cars for the old-town loop (~¥24–50 per hop) · 🚶 Yuexiu Park and the evening Tianhe malls are walks.",
-     "transport_id": "🚕 2 mobil DiDi Express untuk rute kota tua (~¥24–50 per perjalanan) · 🚶 Taman Yuexiu dan mal Tianhe di malam hari cukup jalan kaki.",
-     "tip": "Pack tonight — tomorrow is a late-morning train to Shenzhen, no early start.",
-     "tip_id": "Kemas koper malam ini — besok kereta ke Shenzhen menjelang siang, tidak perlu bangun pagi."
+     "transport": "🚕 2 DiDi Express cars between the wholesale markets · 🚇 APM Line for the Grandview teen option · 🚶 Huacheng Square is a walk from the Grand Hyatt.",
+     "transport_id": "🚕 2 mobil DiDi Express antar pasar grosir · 🚇 APM Line untuk opsi remaja Grandview · 🚶 Alun-Alun Huacheng cukup jalan kaki dari Grand Hyatt.",
+     "tip": "No afternoon rest today — it's the full shopping circuit. Pack tonight: early breakfast + ~08:30 train to Shenzhen tomorrow.",
+     "tip_id": "Hari ini tanpa istirahat sore — sirkuit belanja penuh. Kemas koper malam ini: sarapan pagi + kereta ~08.30 ke Shenzhen besok."
     }
    ],
    "pocketSpots": [
@@ -412,54 +432,56 @@
     {
      "date": "Tue Jan 5",
      "date_id": "Sel 5 Jan",
-     "travel": "🚄 AM Train Guangzhou → Shenzhen",
-     "travel_id": "🚄 Kereta Pagi Guangzhou → Shenzhen",
+     "travel": "🚄 AM Train Guangzhou East → Shenzhen (~08:30)",
+     "travel_id": "🚄 Kereta Pagi Guangzhou East → Shenzhen (~08.30)",
      "travelType": "am",
-     "title": "Arrive Shenzhen → Huaqiangbei → Lianhuashan & Civic Center → Dongmen Night Street",
-     "title_id": "Tiba di Shenzhen → Huaqiangbei → Lianhuashan & Civic Center → Jalan Malam Dongmen",
+     "title": "Early Train → Huaqiangbei → Shenzhen Bay Park → Lianhuashan & Citizen Center → Dongmen",
+     "title_id": "Kereta Pagi → Huaqiangbei → Taman Teluk Shenzhen → Lianhuashan & Citizen Center → Dongmen",
      "items": [
-      "Late-morning intercity train Guangzhou East → Shenzhen Station (深圳站 / Luohu, ~11:00–12:05, ~1h05); short hop to Hyatt Place Dongmen + lunch.",
-      "2:15–4:15 — Huaqiangbei Electronics Market & SEG Plaza (华强北 / 赛格广场, free walk-in), Metro Line 1 to Huaqiang Rd Station.",
-      "4:30–6:00 — Lianhuashan Park (莲花山公园, free): paved walk to Summit Plaza for the Ping An Finance Center sunset skyline; walk down to Civic Center Plaza (市民中心) for the Futian CBD night lights.",
-      "7:30–9:00 — Dongmen Pedestrian Street (东门老街) right outside the hotel: bargain shopping & street food.",
-      "Evening option — Futian CBD Light Show (市民中心灯光秀): dozens of skyscrapers light up in sync, ~15-min shows at 19:00 / 20:00 / 21:00 (Nov–Mar), free. ⚠️ CAVEAT: the show runs Fri / Sat / public holidays only — Tue Jan 5 is none of those, so it almost certainly will NOT run that night. The plaza + Lianhuashan skyline walk above stands either way."
+      "6:45–7:40 — Included hotel breakfast at the Grand Hyatt; check out.",
+      "7:45–8:05 — 1 DiDi 6-seater + 1 DiDi Express to Guangzhou East; ~8:30–9:35 direct intercity train → Shenzhen Station （深圳站）.",
+      "9:35–10:15 — Metro Line 1 (2 stops) to Hyatt Place Dongmen: drop bags and pick up the pre-ordered JD.com electronics parcels. (70+ ride FREE on Shenzhen Metro via the staffed gate — show passport.)",
+      "10:25–12:25 — Huaqiangbei (SEG & Electronic World, free walk-in): laser tape measures, tools, phone cases & tech gadgets; 12:30–1:40 sit-down Hakka/Cantonese lunch at Maoye Dept. Store / Century Place, right in Huaqiangbei.",
+      "1:50–3:30 — Shenzhen Bay Park （深圳湾公园， free): flat, breezy oceanfront boardwalk.",
+      "3:45–6:45 — Lianhuashan Park & Citizen Center （莲花山公园 / 市民中心， free): lower-plaza stroll as the Futian CBD skyline lights up at dusk.",
+      "6:45–8:45 — 1234SPACE & Dongmen Street: dinner, evening browsing, and testing the JD.com NAS in the room."
      ],
      "items_id": [
-      "Kereta antarkota menjelang siang Guangzhou East → Stasiun Shenzhen (深圳站 / Luohu, ~11.00–12.05, ~1 jam 5 mnt); perjalanan singkat ke Hyatt Place Dongmen + makan siang.",
-      "14.15–16.15 — Pasar Elektronik Huaqiangbei & SEG Plaza (华强北 / 赛格广场, gratis), Metro Jalur 1 ke Stasiun Huaqiang Rd.",
-      "16.30–18.00 — Taman Lianhuashan (莲花山公园, gratis): jalan beraspal ke Summit Plaza untuk skyline sunset Ping An Finance Center; turun jalan kaki ke Alun-Alun Civic Center (市民中心) untuk lampu malam CBD Futian.",
-      "19.30–21.00 — Jalan Dongmen (东门老街) tepat di depan hotel: belanja murah & jajanan kaki lima.",
-      "Opsi malam — Pertunjukan Cahaya CBD Futian (市民中心灯光秀): puluhan gedung menyala serentak, ~15 mnt pukul 19.00 / 20.00 / 21.00 (Nov–Mar), gratis. ⚠️ CATATAN: pertunjukan hanya Jumat / Sabtu / hari libur — Selasa 5 Jan bukan salah satunya, jadi kemungkinan besar TIDAK ada pertunjukan malam itu. Jalan skyline alun-alun + Lianhuashan di atas tetap berjalan apa pun yang terjadi."
+      "06.45–07.40 — Sarapan hotel termasuk di Grand Hyatt; check-out.",
+      "07.45–08.05 — 1 DiDi 6-kursi + 1 DiDi Express ke Guangzhou East; kereta antarkota langsung ~08.30–09.35 → Stasiun Shenzhen （深圳站）.",
+      "09.35–10.15 — Metro Jalur 1 (2 stasiun) ke Hyatt Place Dongmen: titip koper dan ambil paket elektronik JD.com yang sudah dipesan. (Usia 70+ GRATIS di Metro Shenzhen via gerbang petugas — tunjukkan paspor.)",
+      "10.25–12.25 — Huaqiangbei (SEG & Electronic World, gratis): meteran laser, perkakas, casing ponsel & gadget; 12.30–13.40 makan siang Hakka/Kanton di Maoye Dept. Store / Century Place, tepat di Huaqiangbei.",
+      "13.50–15.30 — Taman Teluk Shenzhen （深圳湾公园， gratis): boardwalk datar tepi laut yang sejuk.",
+      "15.45–18.45 — Taman Lianhuashan & Citizen Center （莲花山公园 / 市民中心， gratis): jalan santai di alun-alun bawah saat skyline CBD Futian menyala senja.",
+      "18.45–20.45 — 1234SPACE & Jalan Dongmen: makan malam, jalan-jalan malam, dan menguji NAS JD.com di kamar."
      ],
-     "transport": "🚕 Guangzhou East: 2 DiDi 6-seaters from the Grand Hyatt (~12–15m) · 🚇 Shenzhen Station → Hotel: Metro L1 to Laojie or 2 DiDi 6-seaters (~6–8m) · 🚇 Metro hops for Huaqiangbei (L1) and Lianhuashan/Civic Center (L3/L2).",
-     "transport_id": "🚕 Guangzhou East: 2 DiDi 6-kursi dari Grand Hyatt (~12–15 mnt) · 🚇 Stasiun Shenzhen → Hotel: Metro L1 ke Laojie atau 2 DiDi 6-kursi (~6–8 mnt) · 🚇 Metro untuk Huaqiangbei (L1) dan Lianhuashan/Civic Center (L3/L2).",
-     "tip": "15-day train booking for both Shenzhen legs opens Tue Dec 22 (Guangzhou → Shenzhen) and Wed Dec 23 (Futian → Hong Kong).",
-     "tip_id": "Pemesanan tiket kereta 15 hari sebelumnya untuk dua rute Shenzhen dibuka Selasa 22 Des (Guangzhou → Shenzhen) dan Rabu 23 Des (Futian → Hong Kong)."
+     "transport": "🚕 Guangzhou East: 1 DiDi 6-seater + 1 DiDi Express from the Grand Hyatt (~12–15m) · 🚇 Shenzhen Metro hops: L1 (hotel/Huaqiangbei), L1→L9 (Shenzhen Bay Park), L9/L11→L3 (Lianhuashan/Citizen Center), L3 back to Laojie.",
+     "transport_id": "🚕 Guangzhou East: 1 DiDi 6-kursi + 1 DiDi Express dari Grand Hyatt (~12–15 mnt) · 🚇 Metro Shenzhen: L1 (hotel/Huaqiangbei), L1→L9 (Taman Teluk Shenzhen), L9/L11→L3 (Lianhuashan/Citizen Center), L3 kembali ke Laojie.",
+     "tip": "15-day train booking opens Tue Dec 22 for this leg. The Futian CBD light SHOW runs Fri / Sat / public holidays only — Tue Jan 5 is none of those, so tonight is the Civic Center + Lianhuashan skyline walk, not the show.",
+     "tip_id": "Pemesanan tiket kereta dibuka Selasa 22 Des untuk rute ini. Pertunjukan cahaya CBD Futian hanya Jumat / Sabtu / hari libur — Selasa 5 Jan bukan salah satunya, jadi malam ini adalah jalan skyline Civic Center + Lianhuashan, bukan pertunjukannya."
     },
     {
      "date": "Wed Jan 6",
      "date_id": "Rab 6 Jan",
-     "travel": "🚄 PM Train Futian → Hong Kong",
-     "travel_id": "🚄 Kereta Siang Futian → Hong Kong",
-     "travelType": "pm",
-     "title": "Luohu Commercial City → Shenzhen Bay Park → 14-Min Train to Hong Kong",
-     "title_id": "Luohu Commercial City → Taman Teluk Shenzhen → Kereta 14 Menit ke Hong Kong",
+     "travel": "🚄 AM Train Futian → Hong Kong (~10:00)",
+     "travel_id": "🚄 Kereta Pagi Futian → Hong Kong (~10.00)",
+     "travelType": "am",
+     "title": "Hotel Breakfast → 14-Minute Morning Train to Hong Kong",
+     "title_id": "Sarapan Hotel → Kereta Pagi 14 Menit ke Hong Kong",
      "items": [
-      "9:30–11:30 — Store bags at the hotel; Luohu Commercial City (罗湖商业城, free walk-in) for glasses, bags & tailored clothes (Metro L1, 2 stops).",
-      "11:45–1:30 — Shenzhen Bay Park (深圳湾公园, free): flat oceanfront boardwalk, winter seagulls & views across to Hong Kong, with a coastal lunch.",
-      "1:45–2:30 — Collect bags; 2 DiDi vans (~15m) to Futian Station (福田站).",
-      "~3:00–3:14 PM — High-speed train Futian → Hong Kong West Kowloon (香港西九龙站), just 14 minutes; immigration is co-located inside West Kowloon Station."
+      "8:00–8:50 — Included hotel breakfast at Hyatt Place Dongmen; check out.",
+      "8:55–9:20 — 1 DiDi 6-seater + 1 DiDi Express (~22m, ~¥58) to Futian Station (福田站).",
+      "~10:00–10:15 — High-speed train Futian → Hong Kong West Kowloon (香港西九龙站), just 14 minutes; immigration is co-located inside West Kowloon Station."
      ],
      "items_id": [
-      "09.30–11.30 — Titip koper di hotel; Luohu Commercial City (罗湖商业城, gratis) untuk kacamata, tas & jahit baju (Metro L1, 2 stasiun).",
-      "11.45–13.30 — Taman Teluk Shenzhen (深圳湾公园, gratis): boardwalk datar tepi laut, burung camar musim dingin & pemandangan ke Hong Kong, plus makan siang tepi pantai.",
-      "13.45–14.30 — Ambil koper; 2 van DiDi (~15 mnt) ke Stasiun Futian (福田站).",
-      "~15.00–15.14 — Kereta cepat Futian → Hong Kong West Kowloon (香港西九龙站), hanya 14 menit; imigrasi satu atap di dalam Stasiun West Kowloon."
+      "08.00–08.50 — Sarapan hotel termasuk di Hyatt Place Dongmen; check-out.",
+      "08.55–09.20 — 1 DiDi 6-kursi + 1 DiDi Express (~22 mnt, ~¥58) ke Stasiun Futian (福田站).",
+      "~10.00–10.15 — Kereta cepat Futian → Hong Kong West Kowloon (香港西九龙站), hanya 14 menit; imigrasi satu atap di dalam Stasiun West Kowloon."
      ],
-     "transport": "🚇 Metro L1 hotel → Luohu (2 stops) · 🚇 L1 → L9 to Shenzhen Bay Park Stn Exit D2 · 🚕 2 DiDi vans to Futian Station (~15m) · 🚄 Futian → West Kowloon (14m).",
-     "transport_id": "🚇 Metro L1 hotel → Luohu (2 stasiun) · 🚇 L1 → L9 ke Stasiun Shenzhen Bay Park Pintu D2 · 🚕 2 van DiDi ke Stasiun Futian (~15 mnt) · 🚄 Futian → West Kowloon (14 mnt).",
-     "tip": "This Futian → West Kowloon ticket is the 240-hour visa-free onward proof — buy it Wed Dec 23 and carry it (with the CX777 booking) at Xiamen check-in on Dec 28.",
-     "tip_id": "Tiket Futian → West Kowloon ini adalah bukti perjalanan keluar wajib bebas visa transit 240 jam — beli Rabu 23 Des dan bawa (beserta booking CX777) saat check-in di Xiamen 28 Des."
+     "transport": "🚕 Hotel → Futian Station: 1 DiDi 6-seater + 1 DiDi Express (~22m) · 🚄 Futian → West Kowloon (14m).",
+     "transport_id": "🚕 Hotel → Stasiun Futian: 1 DiDi 6-kursi + 1 DiDi Express (~22 mnt) · 🚄 Futian → West Kowloon (14 mnt).",
+     "tip": "This Futian → West Kowloon ticket is the 240-hour visa-free onward proof — buy it Wed Dec 23 and carry it (with the CX777 booking + all 6 hotel confirmations) at Xiamen check-in on Dec 28.",
+     "tip_id": "Tiket Futian → West Kowloon ini adalah bukti perjalanan keluar wajib bebas visa transit 240 jam — beli Rabu 23 Des dan bawa (beserta booking CX777 + 6 konfirmasi hotel) saat check-in di Xiamen 28 Des."
     }
    ],
    "pocketSpots": [
@@ -504,77 +526,87 @@
     {
      "date": "Wed Jan 6",
      "date_id": "Rab 6 Jan",
-     "travel": "🚄 PM Train Futian → West Kowloon",
-     "travel_id": "🚄 Kereta Siang Futian → West Kowloon",
-     "travelType": "pm",
-     "title": "Arrive Hong Kong → Causeway Bay & Ding Ding Tram",
-     "title_id": "Tiba di Hong Kong → Causeway Bay & Trem Ding Ding",
+     "travel": "🚄 AM Train Futian → West Kowloon (~10:00)",
+     "travel_id": "🚄 Kereta Pagi Futian → West Kowloon (~10.00)",
+     "travelType": "am",
+     "title": "Arrive via Austin MTR → Tai Kwun → Victoria Peak Sunset (Bus 15)",
+     "title_id": "Tiba via MTR Austin → Tai Kwun → Sunset Victoria Peak (Bus 15)",
      "items": [
-      "Arrive Hong Kong West Kowloon ~3:14 PM on the 14-minute Futian train; clear co-located immigration inside the station.",
-      "2 HK taxis via the Cross-Harbour Tunnel (~18–22m) to Hyatt Centric Victoria Harbour, North Point (MTR Exit A1).",
-      "5:15–7:00 — MTR (3 stops) to Causeway Bay: Times Square & SOGO, plus a ride on the Ding Ding double-decker tram (HK$3, tap Octopus).",
-      "7:15–8:45 — Cantonese roast goose & shrimp wonton noodle dinner in Causeway Bay / North Point; back at the hotel by 9:00 PM."
+      "~10:20–11:35 — Clear co-located immigration at West Kowloon (B2); buy 6 Adult On-Loan Octopus cards (HK$200 each) and top up the 2 Elder Octopus cards at the station. Route A to the hotel, MTR only (zero taxis): walk ~300m to Austin Station → Tuen Ma Line (2 stops) to Hung Hom → East Rail Line (1 stop) to Admiralty → Island Line (4 stops) to North Point Exit A1 → 120m walk to Hyatt Centric Victoria Harbour; store bags.",
+      "11:45–12:55 — Arrival lunch at Java Road Cooked Food Centre (2F), North Point: macaroni soup, congee & HK milk tea.",
+      "1:00–2:45 — Check into rooms & afternoon hotel rest break.",
+      "3:00–4:45 — MTR Island Line direct to Central (Exit D2); ride the Mid-Levels Escalator up into Tai Kwun (大館, free) for an afternoon courtyard stroll.",
+      "5:00–7:00 — Citybus 15 from Exchange Square Bus Terminus (~HK$13 adult; Elder Octopus concession for Mama & Papa; upper deck front row) to Victoria Peak: free Peak Galleria sky deck + flat Lugard Road for the ~5:53 PM sunset and the skyline lighting up.",
+      "7:05–8:45 — Citybus 15 down to Central; dinner at Tsim Chai Kee (沾仔記, 98 Wellington St) wonton noodles; MTR back to North Point by 9:00 PM."
      ],
      "items_id": [
-      "Tiba di Hong Kong West Kowloon ~15.14 dengan kereta Futian 14 menit; imigrasi satu atap di dalam stasiun.",
-      "2 taksi HK via Terowongan Cross-Harbour (~18–22 mnt) ke Hyatt Centric Victoria Harbour, North Point (MTR Pintu A1).",
-      "17.15–19.00 — MTR (3 stasiun) ke Causeway Bay: Times Square & SOGO, plus naik trem tingkat Ding Ding (HK$3, tap Octopus).",
-      "19.15–20.45 — Makan malam angsa panggang Kanton & mie wonton udang di Causeway Bay / North Point; kembali ke hotel pukul 21.00."
+      "~10.20–11.35 — Imigrasi satu atap di West Kowloon (B2); beli 6 kartu Octopus Dewasa On-Loan (HK$200/kartu) dan isi ulang 2 kartu Elder Octopus di stasiun. Rute A ke hotel, hanya MTR (tanpa taksi): jalan ~300m ke Stasiun Austin → Tuen Ma Line (2 stasiun) ke Hung Hom → East Rail Line (1 stasiun) ke Admiralty → Island Line (4 stasiun) ke North Point Pintu A1 → jalan 120m ke Hyatt Centric Victoria Harbour; titip koper.",
+      "11.45–12.55 — Makan siang kedatangan di Java Road Cooked Food Centre (Lt. 2), North Point: sup makaroni, bubur & teh susu HK.",
+      "13.00–14.45 — Check-in kamar & istirahat sore di hotel.",
+      "15.00–16.45 — MTR Island Line langsung ke Central (Pintu D2); naik Eskalator Mid-Levels ke Tai Kwun (大館, gratis) untuk jalan santai di halamannya.",
+      "17.00–19.00 — Citybus 15 dari Terminal Bus Exchange Square (~HK$13 dewasa; konsesi Elder Octopus untuk Mama & Papa; dek atas baris depan) ke Victoria Peak: dek langit gratis Peak Galleria + jalan datar Lugard Road untuk sunset ~17.53 dan lampu skyline.",
+      "19.05–20.45 — Citybus 15 turun ke Central; makan malam mie wonton di Tsim Chai Kee (沾仔記, 98 Wellington St); MTR kembali ke North Point pukul 21.00."
      ],
-     "transport": "🚄 Futian → West Kowloon (14m) · 🚕 West Kowloon → North Point hotel: 2 taxis via Cross-Harbour Tunnel (~18–22m, ~HK$170–210 total) · 🚇 MTR Island Line to Causeway Bay (3 stops).",
-     "transport_id": "🚄 Futian → West Kowloon (14 mnt) · 🚕 West Kowloon → hotel North Point: 2 taksi via Terowongan Cross-Harbour (~18–22 mnt, total ~HK$170–210) · 🚇 MTR Island Line ke Causeway Bay (3 stasiun).",
-     "tip": "Every Hong Kong attraction on this trip is walk-in / tap Octopus — zero advance attraction tickets needed.",
-     "tip_id": "Semua atraksi Hong Kong di perjalanan ini walk-in / tap Octopus — tidak ada tiket atraksi yang perlu dipesan lebih dulu."
+     "transport": "🚇 100% public transport — zero taxis in Hong Kong: MTR West Kowloon/Austin → North Point · 🚌 Citybus 15 Central ↔ The Peak · Octopus everywhere (buy/top up at West Kowloon on arrival).",
+     "transport_id": "🚇 100% transportasi umum — tanpa taksi di Hong Kong: MTR West Kowloon/Austin → North Point · 🚌 Citybus 15 Central ↔ The Peak · Octopus di mana-mana (beli/isi ulang di West Kowloon saat tiba).",
+     "tip": "Elder Octopus pays off all trip: concession fares on MTR & buses (A11 airport bus ~HK$21 senior vs HK$41.90 adult), Ding Ding tram HK$1.20, and the Star Ferry is FREE for seniors. Keep both Elder cards after the trip — no inactivity fees.",
+     "tip_id": "Elder Octopus sangat berguna sepanjang perjalanan: tarif konsesi di MTR & bus (bus bandara A11 ~HK$21 lansia vs HK$41,90 dewasa), trem Ding Ding HK$1,20, dan Star Ferry GRATIS untuk lansia. Simpan kedua kartu Elder setelah perjalanan — tanpa biaya tidak aktif."
     },
     {
      "date": "Thu Jan 7",
      "date_id": "Kam 7 Jan",
-     "travel": "🚌 Lantau Day · Bus 23 to the Big Buddha",
-     "travel_id": "🚌 Hari Lantau · Bus 23 ke Big Buddha",
+     "travel": "🛍️ Mong Kok & Causeway Bay Day",
+     "travel_id": "🛍️ Hari Mong Kok & Causeway Bay",
      "travelType": "am",
-     "title": "Tian Tan Buddha & Po Lin Monastery → Star Ferry, TST Lights & Temple Street",
-     "title_id": "Big Buddha & Biara Po Lin → Star Ferry, Lampu TST & Temple Street",
+     "title": "Mong Kok Markets → Long Rest → Causeway Bay & Ding Ding Tram",
+     "title_id": "Pasar Mong Kok → Istirahat Panjang → Causeway Bay & Trem Ding Ding",
      "items": [
-      "8:45–10:30 — MTR Island Line → Tung Chung Line to Tung Chung (Exit B), then New Lantao Bus 23 (HK$21.50/adult, tap Octopus, ~45m) up to Ngong Ping Village. No cable car, no reservation.",
-      "10:30–12:30 — Tian Tan Buddha (天坛大佛, free walk-in; 268 steps to the terrace or view it from the flat plaza) & Po Lin Monastery (宝莲禅寺, free) + lunch in Ngong Ping.",
-      "Bus 23 + MTR back to the hotel by ~2:30 PM; afternoon rest 2:30–4:30.",
-      "5:00–8:15 — Star Ferry to Tsim Sha Tsui: TST Promenade & Avenue of Stars, dinner in TST, and the 8:00 PM A Symphony of Lights (free); finish at Temple Street Night Market (8:25–9:20), MTR back to North Point by 9:50 PM."
+      "8:30–9:45 — Included hotel breakfast at Hyatt Centric Victoria Harbour.",
+      "MTR to Mong Kok (~22m); 10:55–11:25 Kam Wah Cafe: pineapple buns with butter & HK milk tea.",
+      "11:30–1:45 — Sneaker Street （波鞋街） & Ladies' Market （女人街， free) + roast meat lunch nearby in Mong Kok.",
+      "1:45–4:45 — Back to North Point for a 3-hour afternoon hotel rest break.",
+      "5:00–7:15 — Causeway Bay: Times Square & SOGO, plus a ride on the Ding Ding double-decker tram (HK$3.30 adult / HK$1.20 senior on Elder Octopus).",
+      "7:15–8:45 — Joy Hing Roasted Meat (Wan Chai): char siu & roast goose over rice for dinner."
      ],
      "items_id": [
-      "08.45–10.30 — MTR Island Line → Tung Chung Line ke Tung Chung (Pintu B), lalu Bus New Lantao 23 (HK$21,50/dewasa, tap Octopus, ~45 mnt) naik ke Desa Ngong Ping. Tanpa kereta gantung, tanpa reservasi.",
-      "10.30–12.30 — Tian Tan Buddha (天坛大佛, gratis walk-in; 268 anak tangga ke teras atau lihat dari alun-alun datar) & Biara Po Lin (宝莲禅寺, gratis) + makan siang di Ngong Ping.",
-      "Bus 23 + MTR kembali ke hotel ~14.30; istirahat sore 14.30–16.30.",
-      "17.00–20.15 — Star Ferry ke Tsim Sha Tsui: Promenade TST & Avenue of Stars, makan malam di TST, dan pertunjukan lampu Symphony of Lights pukul 20.00 (gratis); akhiri di Pasar Malam Temple Street (20.25–21.20), MTR kembali ke North Point pukul 21.50."
+      "08.30–09.45 — Sarapan hotel termasuk di Hyatt Centric Victoria Harbour.",
+      "MTR ke Mong Kok (~22 mnt); 10.55–11.25 Kam Wah Cafe: roti nanas mentega & teh susu HK.",
+      "11.30–13.45 — Sneaker Street （波鞋街） & Ladies' Market （女人街， gratis) + makan siang daging panggang di dekatnya di Mong Kok.",
+      "13.45–16.45 — Kembali ke North Point untuk istirahat sore 3 jam di hotel.",
+      "17.00–19.15 — Causeway Bay: Times Square & SOGO, plus naik trem tingkat Ding Ding (HK$3,30 dewasa / HK$1,20 lansia dengan Elder Octopus).",
+      "19.15–20.45 — Joy Hing Roasted Meat (Wan Chai): nasi char siu & angsa panggang untuk makan malam."
      ],
-     "transport": "🚇 North Point → Central → Hong Kong Stn → Tung Chung · 🚌 Bus 23 Tung Chung ↔ Ngong Ping (~45m each way) · ⛴ Star Ferry Central → TST (8m) · 🚇 MTR back to North Point.",
-     "transport_id": "🚇 North Point → Central → Stasiun Hong Kong → Tung Chung · 🚌 Bus 23 Tung Chung ↔ Ngong Ping (~45 mnt PP) · ⛴ Star Ferry Central → TST (8 mnt) · 🚇 MTR kembali ke North Point.",
-     "tip": "The Buddha and monastery are free and walk-in — the only cost is Bus 23 + MTR on Octopus. No Peak Tram tickets anywhere on this trip.",
-     "tip_id": "Big Buddha dan biara gratis dan walk-in — satu-satunya biaya adalah Bus 23 + MTR dengan Octopus. Tidak ada tiket Peak Tram di perjalanan ini."
+     "transport": "🚇 MTR North Point ↔ Mong Kok (~22m) · 🚇 MTR to Causeway Bay (3 stops) + 🚋 Ding Ding tram · 🚇 MTR to Wan Chai for dinner.",
+     "transport_id": "🚇 MTR North Point ↔ Mong Kok (~22 mnt) · 🚇 MTR ke Causeway Bay (3 stasiun) + 🚋 trem Ding Ding · 🚇 MTR ke Wan Chai untuk makan malam.",
+     "tip": "Lantau / Big Buddha moves to tomorrow (Jan 8) — by Ngong Ping 360 cable car this time, not Bus 23.",
+     "tip_id": "Lantau / Big Buddha pindah ke besok (8 Jan) — kali ini dengan kereta gantung Ngong Ping 360, bukan Bus 23."
     },
     {
      "date": "Fri Jan 8",
      "date_id": "Jum 8 Jan",
-     "travel": "🛍️ Final Shopping Day",
-     "travel_id": "🛍️ Hari Belanja Terakhir",
+     "travel": "🚠 Lantau Day · Ngong Ping 360 Cable Car",
+     "travel_id": "🚠 Hari Lantau · Kereta Gantung Ngong Ping 360",
      "travelType": "am",
-     "title": "Victoria Peak by Bus 15 → Tai Kwun & Central → Mong Kok Markets",
-     "title_id": "Victoria Peak Naik Bus 15 → Tai Kwun & Central → Pasar Mong Kok",
+     "title": "Ngong Ping 360 & Tian Tan Buddha → Rest → TST Promenade & Symphony of Lights",
+     "title_id": "Ngong Ping 360 & Tian Tan Buddha → Istirahat → Promenade TST & Symphony of Lights",
      "items": [
-      "9:00–10:00 — Classic cha chaan teng breakfast in North Point / Causeway Bay: pineapple bun with butter, macaroni soup & silk-stocking milk tea.",
-      "10:15–12:45 — Citybus 15 from Exchange Square, Central (~HK$13, tap Octopus; upper deck front row) up to Victoria Peak: free Peak Galleria sky deck + flat Lugard Road walk — no Peak Tram.",
-      "1:00–2:15 — Bus 15 down to Central: Tai Kwun (大馆, free) & the Mid-Levels Escalator, with Tsim Chai Kee wonton noodles for lunch; afternoon rest at the hotel 2:30–4:30.",
-      "5:00–8:30 — Mong Kok: Sneaker Street (波鞋街) & Ladies' Market (女人街) + Cantonese roast-meats farewell dinner; MTR back to North Point by 9:05 PM. Pack tonight for the early flight."
+      "7:30–8:45 — Included hotel breakfast at Hyatt Centric Victoria Harbour.",
+      "MTR to Tung Chung, then Ngong Ping 360 cable car up; 10:00–12:30 Tian Tan Buddha （天坛大佛， free) & Po Lin Monastery （宝莲禅寺， free) + lunch in Ngong Ping Village.",
+      "12:30–1:50 — Cable car back down + MTR to North Point; hotel rest 1:50–4:45.",
+      "4:50–8:15 — MTR to Central → Star Ferry across the harbor at sunset (HK$5 adult; FREE for seniors on Elder Octopus) → TST Promenade & Avenue of Stars + 8:00 PM A Symphony of Lights (free).",
+      "8:25–9:35 — Temple Street Night Market （庙街夜市， free) & Mak Man Kee Noodle: shrimp wonton noodles for dinner. Pack tonight for the early flight."
      ],
      "items_id": [
-      "09.00–10.00 — Sarapan cha chaan teng klasik di North Point / Causeway Bay: roti nanas mentega, sup makaroni & teh susu stocking sutra.",
-      "10.15–12.45 — Citybus 15 dari Exchange Square, Central (~HK$13, tap Octopus; dek atas baris depan) naik ke Victoria Peak: dek langit gratis Peak Galleria + jalan datar Lugard Road — tanpa Peak Tram.",
-      "13.00–14.15 — Bus 15 turun ke Central: Tai Kwun (大馆, gratis) & Eskalator Mid-Levels, dengan mie wonton Tsim Chai Kee untuk makan siang; istirahat sore di hotel 14.30–16.30.",
-      "17.00–20.30 — Mong Kok: Sneaker Street (波鞋街) & Ladies' Market (女人街) + makan malam perpisahan daging panggang Kanton; MTR kembali ke North Point pukul 21.05. Kemas koper malam ini untuk penerbangan pagi."
+      "07.30–08.45 — Sarapan hotel termasuk di Hyatt Centric Victoria Harbour.",
+      "MTR ke Tung Chung, lalu kereta gantung Ngong Ping 360 naik; 10.00–12.30 Tian Tan Buddha （天坛大佛， gratis) & Biara Po Lin （宝莲禅寺， gratis) + makan siang di Desa Ngong Ping.",
+      "12.30–13.50 — Kereta gantung turun + MTR ke North Point; istirahat di hotel 13.50–16.45.",
+      "16.50–20.15 — MTR ke Central → Star Ferry menyeberangi pelabuhan saat sunset (HK$5 dewasa; GRATIS untuk lansia dengan Elder Octopus) → Promenade TST & Avenue of Stars + pertunjukan lampu Symphony of Lights pukul 20.00 (gratis).",
+      "20.25–21.35 — Pasar Malam Temple Street （庙街夜市， gratis) & Mak Man Kee Noodle: mie wonton udang untuk makan malam. Kemas koper malam ini untuk penerbangan pagi."
      ],
-     "transport": "🚇 MTR to Central · 🚌 Citybus 15 Exchange Square ↔ The Peak · 🚇 MTR to Mong Kok (~22m) · Sat Jan 9 airport: 🚌 Citybus A11 from North Point Ferry Pier Terminus (1m walk from hotel, ~55m direct to HKG T1).",
-     "transport_id": "🚇 MTR ke Central · 🚌 Citybus 15 Exchange Square ↔ The Peak · 🚇 MTR ke Mong Kok (~22 mnt) · Bandara Sab 9 Jan: 🚌 Citybus A11 dari Terminal Feri North Point (jalan 1 mnt dari hotel, ~55 mnt langsung ke HKG T1).",
-     "tip": "Departure Sat Jan 9 (CX777 at 09:15): Citybus A11 from North Point Ferry Pier Terminus — it is the first stop, so seats and luggage racks are guaranteed. Leave ~3.5h before the flight.",
-     "tip_id": "Keberangkatan Sab 9 Jan (CX777 jam 09.15): Citybus A11 dari Terminal Feri North Point — ini pemberhentian pertama, jadi kursi dan rak koper pasti tersedia. Berangkat ~3,5 jam sebelum penerbangan."
+     "transport": "🚇 MTR North Point → Tung Chung + 🚠 Ngong Ping 360 cable car · 🚇 MTR to Central + ⛴ Star Ferry to TST · Sat Jan 9 airport: 🚌 Citybus A11 from North Point Ferry Pier Terminus (1m walk from hotel, ~65–75m direct to HKG T1).",
+     "transport_id": "🚇 MTR North Point → Tung Chung + 🚠 kereta gantung Ngong Ping 360 · 🚇 MTR ke Central + ⛴ Star Ferry ke TST · Bandara Sab 9 Jan: 🚌 Citybus A11 dari Terminal Feri North Point (jalan 1 mnt dari hotel, ~65–75 mnt langsung ke HKG T1).",
+     "tip": "Ngong Ping 360 replaces the old Bus 23 plan: the cable car is a paid ticket (the Buddha and monastery stay free) and queues build late morning — worth booking timed tickets online ahead; it's also weather-dependent and closes in high winds or thunderstorms. Departure Sat Jan 9 (CX777 09:15): included hotel breakfast early, then Citybus A11 from North Point Ferry Pier Terminus (first stop, seats guaranteed), leave ~3.5h before the flight.",
+     "tip_id": "Ngong Ping 360 menggantikan rencana Bus 23 lama: kereta gantung berbayar (Buddha dan biara tetap gratis) dan antrean menumpuk menjelang siang — sebaiknya pesan tiket berjadwal online lebih dulu; juga tergantung cuaca dan tutup saat angin kencang atau badai petir. Keberangkatan Sab 9 Jan (CX777 09.15): sarapan hotel termasuk pagi-pagi, lalu Citybus A11 dari Terminal Feri North Point (pemberhentian pertama, kursi pasti tersedia), berangkat ~3,5 jam sebelum penerbangan."
     }
    ],
    "pocketSpots": [
@@ -647,8 +679,8 @@
   },
   {
    "id": "b5",
-   "title": "Train: Guangzhou East → Shenzhen Station (Tue Jan 5, ~11:00)",
-   "title_id": "Kereta: Guangzhou East → Stasiun Shenzhen (Sel 5 Jan, ~11.00)",
+   "title": "Train: Guangzhou East → Shenzhen Station (Tue Jan 5, ~08:30)",
+   "title_id": "Kereta: Guangzhou East → Stasiun Shenzhen (Sel 5 Jan, ~08.30)",
    "opens": "2026-12-22",
    "time": "15-day rail drop (NEW leg)",
    "time_id": "Buka 15 hari sebelumnya (rute BARU)",
@@ -657,8 +689,8 @@
   },
   {
    "id": "b6",
-   "title": "Train: Futian → Hong Kong West Kowloon (Wed Jan 6 PM, ~15:00)",
-   "title_id": "Kereta: Futian → Hong Kong West Kowloon (Rab 6 Jan Siang, ~15.00)",
+   "title": "Train: Futian → Hong Kong West Kowloon (Wed Jan 6 AM, ~10:00)",
+   "title_id": "Kereta: Futian → Hong Kong West Kowloon (Rab 6 Jan Pagi, ~10.00)",
    "opens": "2026-12-23",
    "time": "Visa-free transit onward proof — show at Xiamen check-in Dec 28!",
    "time_id": "Bukti keluar wajib bebas visa transit 240 jam — tunjukkan saat check-in Xiamen 28 Des!",
